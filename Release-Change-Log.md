@@ -1,0 +1,16 @@
+## sgn-209.0 IN PROGRESS
+
+* Requires Catalyst::Plugin::Assets
+
+* Refactors related stock section of stock detail page https://github.com/solgenomics/sgn/pull/1070
+* Adds trial barcoding https://github.com/solgenomics/sgn/pull/1071
+* Adds raw missing data percent to trial raw data table https://github.com/solgenomics/sgn/pull/1045
+* Refactor GS Module to use Dataset https://github.com/solgenomics/sgn/pull/1048
+* CSS can be added for a single page, using Catalyst::Plugin::Assets https://github.com/solgenomics/sgn/pull/1084
+
+## sgn-208.0
+
+* Requires db patch 00077
+
+* Includes SeedLot page accessible at /breeders/seedlots
+
