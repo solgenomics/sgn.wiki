@@ -1,4 +1,4 @@
-## sgn-209.0 IN PROGRESS
+### sgn-209.0 IN PROGRESS
 
 * Requires Catalyst::Plugin::Assets
 
@@ -8,9 +8,9 @@
 * Refactor GS Module to use Dataset https://github.com/solgenomics/sgn/pull/1048
 * CSS can be added for a single page, using Catalyst::Plugin::Assets https://github.com/solgenomics/sgn/pull/1084
 
-## sgn-208.0
+### sgn-208.0
 
 * Requires db patch 00077
 
-* Includes SeedLot page accessible at /breeders/seedlots
+* Includes SeedLot concept https://github.com/solgenomics/sgn/pull/1043
 
