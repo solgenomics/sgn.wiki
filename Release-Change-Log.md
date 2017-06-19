@@ -8,10 +8,10 @@
 * Fixes accession uniquenames in genotype downloads https://github.com/solgenomics/sgn/pull/1085
 * Refactor GS Module to use Dataset https://github.com/solgenomics/sgn/pull/1048
 * CSS can be added for a single page, using Catalyst::Plugin::Assets https://github.com/solgenomics/sgn/pull/1084
+* Generate plots, plants and accessions barcode from trial detail page:https://github.com/solgenomics/sgn/pull/1086
 
 ### sgn-208.0
 
 * Requires db patch 00077
 
 * Includes SeedLot concept https://github.com/solgenomics/sgn/pull/1043
-
