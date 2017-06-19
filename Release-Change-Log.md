@@ -3,7 +3,7 @@
 * Requires Catalyst::Plugin::Assets
 
 * Refactors related stock section of stock detail page https://github.com/solgenomics/sgn/pull/1070
-* Adds trial barcoding https://github.com/solgenomics/sgn/pull/1071
+* Adds trial barcoding https://github.com/solgenomics/sgn/pull/1071 https://github.com/solgenomics/sgn/pull/1074
 * Adds raw missing data percent to trial raw data table https://github.com/solgenomics/sgn/pull/1045
 * Refactor GS Module to use Dataset https://github.com/solgenomics/sgn/pull/1048
 * CSS can be added for a single page, using Catalyst::Plugin::Assets https://github.com/solgenomics/sgn/pull/1084
