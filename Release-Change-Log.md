@@ -9,6 +9,7 @@
 * Refactor GS Module to use Dataset https://github.com/solgenomics/sgn/pull/1048
 * CSS can be added for a single page, using Catalyst::Plugin::Assets https://github.com/solgenomics/sgn/pull/1084
 * Generate plots, plants and accessions barcode from trial detail page:https://github.com/solgenomics/sgn/pull/1086
+* Fast PCA https://github.com/solgenomics/sgn/pull/1072
 
 ### sgn-208.0
 
