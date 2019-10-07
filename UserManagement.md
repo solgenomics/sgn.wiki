@@ -22,6 +22,12 @@ In Catalyst, the logged in user is available from `$c->user()`. To obtain user d
 ```
 $c->user()->get_object()->get_first_name()." ".$c->user()->get_object()->get_last_name();
 ```
+To test if the user has a specific role, the `has_role()` function can be used:
+```
+if ($c->user()->has_role("curator")) { 
+  do_powerful_stuff();
+}
+```
 
 
 ## Web interface
@@ -36,5 +42,4 @@ The following web interfaces are available:
 The user functionality is implemented in `SGN::Controller::AJAX::User`. 
 
 ## Command-line interface
-
 
