@@ -1,4 +1,5 @@
-# breedbase_docs
+# Breedbase Developer's Documentation
+
 Documentation for Breedbase Developers Wiki
 
 ## Installation
