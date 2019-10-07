@@ -12,3 +12,8 @@ A location is created as an entry of the `nd_geolocation` table with associated 
 
 ## Web interface
 An interactive map can be used to add, edit, delete, and view locations. Apart from the interactive map, an Excel file can be uploaded to add locations in bulk. 
+
+## Command-line interface
+
+
+## Dependencies
