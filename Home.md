@@ -11,6 +11,8 @@ Documentation for Breedbase Developers Wiki
 
 ## [Database description](breedbase_developers_guide_database_description)
 
+- [User management](breedbase_developers_guide_user_management)
+
 - [Lists](breedbase_developers_guide_lists)
 
 - [Datasets](breedbase_developers_guide_datasets)
@@ -62,3 +64,5 @@ Documentation for Breedbase Developers Wiki
 ## Updating the User Manual
 
 ## Implementing and running tests
+
+
