@@ -8,7 +8,7 @@ Breedbase contains a system for managing users, their authentication information
 
 The user information is stored in a schema called `sgn_schema`, with the main table being `sp_person`, which contains username, password, first and last name, and similar information.
 
-The password is stored with `pg_crypt` encryption, including salt (using 
+The password is stored with `pg_crypt` encryption, including salt (using `gen_salt('bf')`).
 
 Roles can be defined in the `sp_roles` tables and associated to users through the `sp_person_roles` table. The system has 4 standard roles defined that are required for basic operation: 
 - `curator`, the super user 
