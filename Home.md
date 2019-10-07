@@ -20,7 +20,7 @@ Documentation for Breedbase Developers Wiki
 
 - [Wizard](breedbase_developers_guide_wizard)
 
-## [Germplasm](breedbase_developers_guide_germplasm)
+## [Germplasm](Germplasm)
 
 - [Stocks](breedbase_developers_guide_stocks)
 - [Crosses and pedigrees](breedbase_developers_guide_crosses_and_pedigrees)
