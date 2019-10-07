@@ -57,7 +57,7 @@ The user functionality is implemented in the controllers `SGN::Controller::User`
 ## Command-line interface
 
 # Dependencies
-## Database
+## Postgres
 - `pg_crypto` extension
 
 ## Perl
