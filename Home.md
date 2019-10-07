@@ -8,48 +8,48 @@ Documentation for Breedbase Developers Wiki
 
 ## Database setup
 
-## [Database description](breedbase_developers_guide_database_description)
+## [Database description](DatabaseDescription)
 
-- [User management](breedbase_developers_guide_user_management)
-- [Lists](breedbase_developers_guide_lists)
-- [Datasets](breedbase_developers_guide_datasets)
+- [User management](UserManagement)
+- [Lists](Lists)
+- [Datasets](Datasets)
 
-## [Ontologies](breedbase_developers_guide_ontologies)
+## [Ontologies](Ontologies)
 
-## [Searches](breedbase_developers_guide_searches)
+## [Searches](Searches)
 
-- [Wizard](breedbase_developers_guide_wizard)
+- [Wizard](Wizard)
 
 ## [Germplasm](Germplasm)
 
-- [Stocks](breedbase_developers_guide_stocks)
-- [Crosses and pedigrees](breedbase_developers_guide_crosses_and_pedigrees)
+- [Stocks](Stocks)
+- [Crosses and pedigrees](CrossesAndPedigrees)
 - [Seedlots](Seedlots)
 
-## [Trials](breedbase_developers_guide_trials)
+## [Trials](Trials)
 
 - [Breeding programs](BreedingPrograms)
-- [Locations](breedbase_developers_guide_locations)
-- [Phenotype data](breedbase_developers_guide_phenotypes)
-- [NIRS data](breedbase_developers_guide_nirs_data)
-- [Labeldesigner](breedbase_developers_guide_labeldesigner)
+- [Locations](Locations)
+- [Phenotype data](Phenotypes)
+- [NIRS data](NirsData)
+- [Labeldesigner](LabelDesigner)
 
 ## [Images](Images)
 
 ## Tools
 
-- [Analyses](breedbase_developers_guide_analyses)
-- [Blast](breedbase_developers_guide_blast)
-- [MixedModels](breedbase_developers_guide_mixedmodels)
-- [SolGS](breedbase_developers_guide_solgs)
-- [GWAS](breedbase_developers_guide_gwas)
-- [Processing Drone Imagery](breedbase_developers_guide_drone_imagery)
+- [Analyses](Analyses)
+- [Blast](Blast)
+- [MixedModels](MixedModels)
+- [SolGS](SolGS)
+- [GWAS](GWAS)
+- [Processing Drone Imagery](DroneImagery)
 
-## [Genotyping data](breedbase_developers_guide_genotyping)
-- [Genotyping plates](breedbase_developers_guide_genotyping_plates)
-- [Genotyping protocols](breedbase_developers_guide_genotyping_protocols)
+## [Genotyping data](Genotyping)
+- [Genotyping plates](GenotypingPlates)
+- [Genotyping protocols](GenotypingProtocols)
 
-## [Brapi Implementation](breedbase_developers_guide_brapi_implementation)
+## [Brapi Implementation](BrapiImplementation)
 
 ## Updating the User Manual
 
