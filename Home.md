@@ -7,17 +7,17 @@ Documentation for Breedbase Developers Wiki
 
 ## Database setup
 
-## Ontologies
+## [Ontologies](breedbase_developers_guide_ontologies)
 
 ## [Wizard](breedbase_developers_guide_wizard)
 
-## Phenotype data
+## [Phenotype data](breedbase_developers_guide_phenotypes)
 
 ## [Images](breedbase_developers_guide_images)
 
 ## [Crosses](breedbase_developers_guide_crosses)
 
-## NIRS data
+## [NIRS data](breedbase_developers_guide_nirs_data)
 
 ## [Genotyping data](breedbase_developers_guide_genotyping)
 
