@@ -56,3 +56,11 @@ The user functionality is implemented in `SGN::Controller::AJAX::User`.
 
 ## Command-line interface
 
+# Dependencies
+## Database
+- `pg_crypto` extension
+
+## Perl
+- `Catalyst::Authentication::User`
+
+
