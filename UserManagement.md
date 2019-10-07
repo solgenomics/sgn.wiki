@@ -52,7 +52,7 @@ The following web interfaces are available:
 
 There is also a web interface for curators to create new users. The curator form also allows for the user type to be set. A user generated account will always be of type `user` and will have to be upgraded later, after careful examination of the user account.
 
-The user functionality is implemented in `SGN::Controller::AJAX::User`. 
+The user functionality is implemented in the controllers `SGN::Controller::User` and `SGN::Controller::AJAX::User`, based on `CXGN::People::Person` and other second-level objects.
 
 ## Command-line interface
 
