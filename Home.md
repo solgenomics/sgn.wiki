@@ -7,6 +7,8 @@ Documentation for Breedbase Developers Wiki
 
 ## Database setup
 
+## [Database structure](breedbase_developers_guide_database_structure)
+
 ## [Ontologies](breedbase_developers_guide_ontologies)
 
 ## [Wizard](breedbase_developers_guide_wizard)
