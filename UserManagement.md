@@ -18,6 +18,12 @@ Roles can be defined in the `sp_roles` tables and associated to users through th
 
 For each breeding program, and additional role is defined, usually with the breeding program short name. These breeding program specific roles are used to enforce breeding program level authorizations.
 
+In Catalyst, the logged in user is available from `$c->user()`. To obtain user data, the `get_object()` function can be called on the returned user object. It returns a `CXGN::People::Person` object. For example, to obtain the first name and the last name of a user:
+```
+$c->user()->get_object()->get_first_name()." ".$c->user()->get_object()->get_last_name();
+```
+
+
 ## Web interface
 
 The following web interfaces are available:
@@ -27,7 +33,8 @@ The following web interfaces are available:
 - user password reset
 - login
 
-## Command-line interface
+The user functionality is implemented in `SGN::Controller::AJAX::User`. 
 
+## Command-line interface
 
 
