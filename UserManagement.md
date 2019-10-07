@@ -2,7 +2,7 @@
 
 ## Overview
 
-Breedbase contains a system for managing users, their authentication information, their roles (authorization information) and meta information, such as user generated lists and datasets.
+Breedbase contains a system for managing user accounts, authentication information, roles (authorization information) and meta information, such as the information in user generated lists and datasets.
 
 ## Implementation
 
@@ -62,5 +62,4 @@ The user functionality is implemented in `SGN::Controller::AJAX::User`.
 
 ## Perl
 - `Catalyst::Authentication::User`
-
 
