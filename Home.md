@@ -17,11 +17,9 @@ Documentation for Breedbase Developers Wiki
 
 ## [Germplasm management](breedbase_developers_guide_germplasm_management)
 
-### [Crosses](breedbase_developers_guide_crosses)
+### [Crosses and pedigrees](breedbase_developers_guide_crosses_and_pedigrees)
 
 ### [Seedlots](breedbase_developers_guide_seedlots)
-
-### [Pedigrees](breedbase_developers_guide_pedigrees)
 
 ## [Trials](breedbase_developers_guide_trials)
 
