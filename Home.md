@@ -21,6 +21,8 @@ Documentation for Breedbase Developers Wiki
 
 ## [Genotyping data](breedbase_developers_guide_genotyping)
 
+## [Processing Drone Imagery](breedbase_developers_guide_drone_imagery)
+
 ## Updating the User Manual
 
 ## Implementing and running tests
