@@ -22,6 +22,10 @@ User defined lists are stored in the `list` table, with the individual list elem
 
 User defined datasets are stored in the `sp_dataset` table. The dataset info is stored as a `jsonb` string.
 
+Forum topics are stored in `forum_topic` and individual forum posts are stored in `forum_post`.
+
+A DBIx::Class interface is available for the sgn_people schema at `CXGN::People::Schema`.
+
 In Catalyst, the logged in user is available from `$c->user()`. To obtain user data, the `get_object()` function can be called on the returned user object. It returns a `CXGN::People::Person` object. For example, to obtain the first name and the last name of a user:
 ```
 $c->user()->get_object()->get_first_name()." ".$c->user()->get_object()->get_last_name();
