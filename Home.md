@@ -9,6 +9,10 @@ Documentation for Breedbase Developers Wiki
 
 ## [Database description](breedbase_developers_guide_database_description)
 
+### [Lists](breedbase_developers_guide_lists)
+
+### [Datasets](breedbase_developers_guide_datasets)
+
 ## [Ontologies](breedbase_developers_guide_ontologies)
 
 ## [Searches](breedbase_developers_guide_searches)
@@ -22,6 +26,10 @@ Documentation for Breedbase Developers Wiki
 ### [Seedlots](breedbase_developers_guide_seedlots)
 
 ## [Trials](breedbase_developers_guide_trials)
+
+### [Breeding programs](breedbase_developers_guide_breeding_programs)
+
+### [Locations](breedbase_developers_guide_locations)
 
 ### [Phenotype data](breedbase_developers_guide_phenotypes)
 
