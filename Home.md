@@ -34,7 +34,7 @@ Documentation for Breedbase Developers Wiki
 - [NIRS data](breedbase_developers_guide_nirs_data)
 - [Labeldesigner](breedbase_developers_guide_labeldesigner)
 
-## [Images](breedbase_developers_guide_images)
+## [Images](Images)
 
 ## Tools
 
