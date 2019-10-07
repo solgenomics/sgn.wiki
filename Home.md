@@ -11,15 +11,37 @@ Documentation for Breedbase Developers Wiki
 
 ## [Ontologies](breedbase_developers_guide_ontologies)
 
-## [Wizard](breedbase_developers_guide_wizard)
+## [Searches](breedbase_developers_guide_searches)
 
-## [Phenotype data](breedbase_developers_guide_phenotypes)
+### [Wizard](breedbase_developers_guide_wizard)
+
+## [Germplasm management](breedbase_developers_guide_germplasm_management)
+
+### [Crosses](breedbase_developers_guide_crosses)
+
+### [Seedlots](breedbase_developers_guide_seedlots)
+
+### [Pedigrees](breedbase_developers_guide_pedigrees)
+
+## [Trials](breedbase_developers_guide_trials)
+
+### [Phenotype data](breedbase_developers_guide_phenotypes)
+
+### [NIRS data](breedbase_developers_guide_nirs_data)
+
+### [Labeldesigner](breedbase_developers_guide_labeldesigner)
 
 ## [Images](breedbase_developers_guide_images)
 
-## [NIRS data](breedbase_developers_guide_nirs_data)
+## Tools
 
-## [Crosses](breedbase_developers_guide_crosses)
+### [Blast](breedbase_developers_guide_blast)
+
+### [MixedModels](breedbase_developers_guide_mixedmodels)
+
+### [SolGS](breedbase_developers_guide_solgs)
+
+### [GWAS](breedbase_developers_guide_gwas)
 
 ## [Genotyping data](breedbase_developers_guide_genotyping)
 
@@ -30,4 +52,3 @@ Documentation for Breedbase Developers Wiki
 ## Updating the User Manual
 
 ## Implementing and running tests
-
