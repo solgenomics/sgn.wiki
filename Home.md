@@ -23,6 +23,8 @@ Documentation for Breedbase Developers Wiki
 
 ## [Processing Drone Imagery](breedbase_developers_guide_drone_imagery)
 
+## [Brapi Implementation](breedbase_developers_guide_brapi_implementation)
+
 ## Updating the User Manual
 
 ## Implementing and running tests
