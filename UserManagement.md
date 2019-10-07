@@ -28,6 +28,8 @@ The following web interfaces are available:
 
 - user password reset
 
+- login
+
 ## Command-line interface
 
 
