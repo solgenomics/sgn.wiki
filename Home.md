@@ -9,7 +9,7 @@ Documentation for Breedbase Developers Wiki
 
 ## Ontologies
 
-## Wizard
+## [Wizard](breedbase_developers_guide_wizard)
 
 ## Phenotype data
 
