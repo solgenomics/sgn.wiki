@@ -2,7 +2,7 @@
 
 ## Overview
 
-Breedbase contains a system for managing users, their authentication information, their roles (authorization information) and meta information, such as their lists and datasets.
+Breedbase contains a system for managing users, their authentication information, their roles (authorization information) and meta information, such as user generated lists and datasets.
 
 ## Implementation
 
