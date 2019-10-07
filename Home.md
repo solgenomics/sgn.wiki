@@ -24,7 +24,7 @@ Documentation for Breedbase Developers Wiki
 
 - [Stocks](breedbase_developers_guide_stocks)
 - [Crosses and pedigrees](breedbase_developers_guide_crosses_and_pedigrees)
-- [Seedlots](breedbase_developers_guide_seedlots)
+- [Seedlots](Seedlots)
 
 ## [Trials](breedbase_developers_guide_trials)
 
