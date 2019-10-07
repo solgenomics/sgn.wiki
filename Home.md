@@ -15,9 +15,11 @@ Documentation for Breedbase Developers Wiki
 
 ## [Images](breedbase_developers_guide_images)
 
+## [Crosses] (breedbase_developers_guide_crosses)
+
 ## NIRS data
 
-## Gentoyping data
+## [Genotyping data](breedbase_developers_guide_genotyping)
 
 ## Updating the User Manual
 
