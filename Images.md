@@ -2,7 +2,7 @@
 
 ## Overview
 
-Breedbase has a common system for dealing with all images that are being stored with different object types.
+Breedbase has a centralized system for dealing with all images that are being stored with different object types.
 
 
 ## Implementation
