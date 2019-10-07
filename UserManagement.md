@@ -18,6 +18,10 @@ Roles can be defined in the `sp_roles` tables and associated to users through th
 
 For each breeding program, and additional role is defined, usually with the breeding program short name. These breeding program specific roles are used to enforce breeding program level authorizations.
 
+User defined lists are stored in the `list` table, with the individual list elements stored in the `list_item` table.
+
+User defined datasets are stored in the `sp_dataset` table. The dataset info is stored as a `jsonb` string.
+
 In Catalyst, the logged in user is available from `$c->user()`. To obtain user data, the `get_object()` function can be called on the returned user object. It returns a `CXGN::People::Person` object. For example, to obtain the first name and the last name of a user:
 ```
 $c->user()->get_object()->get_first_name()." ".$c->user()->get_object()->get_last_name();
@@ -28,6 +32,7 @@ if ($c->user()->has_role("curator")) {
   do_powerful_stuff();
 }
 ```
+
 
 
 ## Web interface
