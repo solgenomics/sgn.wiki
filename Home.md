@@ -22,6 +22,7 @@ Documentation for Breedbase Developers Wiki
 
 ## [Germplasm](breedbase_developers_guide_germplasm)
 
+- [Stocks](breedbase_developers_guide_stocks)
 - [Crosses and pedigrees](breedbase_developers_guide_crosses_and_pedigrees)
 - [Seedlots](breedbase_developers_guide_seedlots)
 
