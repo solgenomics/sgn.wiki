@@ -41,7 +41,6 @@ if ($c->user()->has_role("curator")) {
 
 The login is performed though a RESTful interface at `/ajax/user/login/`. It takes two parameters, a username and password. A successful login returns a login token. The token is stored in the `sgn_people.sp_person` table in the `cookie_string` field, along with a timestamp (`last_access_time` field). The timestamp is updated every time the user accesses a web page. If the last_access_time is larger than 2 hours, the token is invalidated.
 
-
 ## Web interface
 
 The following web interfaces are available:
@@ -50,6 +49,8 @@ The following web interfaces are available:
 - user account editing
 - user password reset
 - login
+
+There is also a web interface for curators to create new users. The curator form also allows for the user type to be set. A user generated account will always be of type `user` and will have to be upgraded later, after careful examination of the user account.
 
 The user functionality is implemented in `SGN::Controller::AJAX::User`. 
 
