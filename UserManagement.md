@@ -24,7 +24,7 @@ User defined datasets are stored in the `sp_dataset` table. The dataset info is 
 
 Forum topics are stored in `forum_topic` and individual forum posts are stored in `forum_post`.
 
-A DBIx::Class interface is available for the sgn_people schema at `CXGN::People::Schema`.
+A DBIx::Class interface is available for the sgn_people schema at `CXGN::People::Schema`. Most functionality is available through the second-level `CXGN::People::Person` object (in the `cxgn-corelibs` repo).
 
 In Catalyst, the logged in user is available from `$c->user()`. To obtain user data, the `get_object()` function can be called on the returned user object. It returns a `CXGN::People::Person` object. For example, to obtain the first name and the last name of a user:
 ```
@@ -37,6 +37,9 @@ if ($c->user()->has_role("curator")) {
 }
 ```
 
+## Login and authentication
+
+The login is performed though a RESTful interface at `/ajax/user/login/`. It takes two parameters, a username and password. A successful login returns a login token. The token is stored in the `sgn_people.sp_person` table in the `cookie_string` field, along with a timestamp (`last_access_time` field). The timestamp is updated every time the user accesses a web page. If the last_access_time is larger than 2 hours, the token is invalidated.
 
 
 ## Web interface
