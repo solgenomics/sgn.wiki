@@ -13,7 +13,7 @@ Documentation for Breedbase Developers Wiki
 
 ## Phenotype data
 
-## Images
+## [Images](breedbase_developers_guide_images)
 
 ## NIRS data
 
