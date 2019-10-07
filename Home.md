@@ -46,6 +46,8 @@ Documentation for Breedbase Developers Wiki
 - [Processing Drone Imagery](breedbase_developers_guide_drone_imagery)
 
 ## [Genotyping data](breedbase_developers_guide_genotyping)
+- [Genotyping plates](breedbase_developers_guide_genotyping_plates)
+- [Genotyping protocols](breedbase_developers_guide_genotyping_protocols)
 
 ## [Brapi Implementation](breedbase_developers_guide_brapi_implementation)
 
