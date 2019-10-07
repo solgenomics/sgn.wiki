@@ -28,7 +28,7 @@ Documentation for Breedbase Developers Wiki
 
 ## [Trials](breedbase_developers_guide_trials)
 
-- [Breeding programs](breedbase_developers_guide_breeding_programs)
+- [Breeding programs](BreedingPrograms)
 - [Locations](breedbase_developers_guide_locations)
 - [Phenotype data](breedbase_developers_guide_phenotypes)
 - [NIRS data](breedbase_developers_guide_nirs_data)
