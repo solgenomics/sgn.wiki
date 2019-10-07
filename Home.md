@@ -15,7 +15,7 @@ Documentation for Breedbase Developers Wiki
 
 ## [Images](breedbase_developers_guide_images)
 
-## [Crosses] (breedbase_developers_guide_crosses)
+## [Crosses](breedbase_developers_guide_crosses)
 
 ## NIRS data
 
