@@ -23,11 +23,8 @@ For each breeding program, and additional role is defined, usually with the bree
 The following web interfaces are available:
 
 - user account creation
-
 - user account editing
-
 - user password reset
-
 - login
 
 ## Command-line interface
