@@ -1,10 +1,10 @@
-= User Management
+# User Management
 
-== Overview
+## Overview
 
 Breedbase contains a system for managing users, their authentication information, their roles (authorization information) and meta information, such as their lists and datasets.
 
-== Implementation
+## Implementation
 
 The user information is stored in a schema called `sgn_schema`, with the main table being `sp_person`, which contains username, password, first and last name, and similar information.
 
