@@ -6,7 +6,7 @@ Breedbase contains a system for managing users, their authentication information
 
 ## Implementation
 
-The user information is stored in a schema called `sgn_schema`, with the main table being `sp_person`, which contains username, password, first and last name, and similar information.
+The user information is stored in a schema called `sgn_people`, with the main table being `sp_person`, which contains username, password, first and last name, and similar information.
 
 The password is stored encrypted with the `crypt` function, including salt (using `gen_salt('bf')`).
 
