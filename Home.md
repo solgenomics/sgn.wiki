@@ -4,8 +4,8 @@ Documentation for Breedbase Developers Wiki
 
 ## Installation
 
-- Basic Docker setup
-- Basic Catalyst config
+- [Basic Docker setup](BasicDockerSetup)
+- [Basic Catalyst config](BasicCatalystConfig)
 
 ## Database setup
 
@@ -40,6 +40,7 @@ Documentation for Breedbase Developers Wiki
 
 ## Tools
 
+- [Slurm Setup](SlurmIntegration)
 - [Analyses](Analyses)
 - [Blast](Blast)
 - [MixedModels](MixedModels)
