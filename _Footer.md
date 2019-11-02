@@ -1,1 +1,1 @@
-[Breedbase](https://breedbase.org/img/Breedbase_HighRes.png | width=200)
+[Breedbase](https://breedbase.org/img/Breedbase_HighRes.png| width=200)
