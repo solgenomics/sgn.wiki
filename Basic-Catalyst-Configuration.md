@@ -1,4 +1,4 @@
-# Basic Catalyst Config
+## Overview
 
 If running with docker, a basic Catalyst config template is provided in the breedbase_dockerfile repo, sgn_local.conf.template:
 
