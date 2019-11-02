@@ -1,6 +1,6 @@
 # Overview 
 
-Field trials are a central concept in Breedbase, and provide a structure for linking phenotypic observations to the experimental layout to the germplasm information. A field layout represents the germplasm tested in the experiment under a specific experimental design. 
+Field trials are a central concept in Breedbase, and provide a structure for linking phenotypic observations to the experimental layout to the germplasm information. A field layout represents the germplasm tested in the experiment under a specific experimental design. Usually, the field layout is created, based on a given randomization method that is deemed appropriate, using the field creation and randomization methods in Breedbase, and then the trial is planted according to the design obtained.
 
 # User Interface 
 
