@@ -16,7 +16,7 @@ cluster_host www-data@cluster.sgn.cornell.edu
 
 The cluster host has to be specially configured to be able to run jobs:
 
-- It is important that the cluster host be accessed as the same user as the website is run on. 
+- It is important that the cluster host be accessed as the same user as the website is run on, which by default is ```www-data```. 
 
 - The cluster and the virtual machine need to mount the same ```cluster_shared_tmp_dir``` (in ```sgn_local.conf```).
 
