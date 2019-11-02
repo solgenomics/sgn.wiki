@@ -40,5 +40,7 @@ static_content_url  /static_content
 
 ```
 
-If the correct directories and files are mounted into the docker (with the correct permissions, mostly ```www-data```, then the only items that need to be edited in this file are ```dbname```, ```dbhost```, and ```dbpass```, as well as the ```add_comp_root``` path to add a mason dir containing customized mason components for the user interface.
+If the correct directories and files are mounted into the docker (with the correct permissions; the should mostly be owned by ```www-data```), then the only items that need to be edited in this file are ```dbname```, ```dbhost```, and ```dbpass```, as well as the ```add_comp_root``` path to add a mason dir containing customized mason components for the user interface. Refer to the ```breedbase_dockerfile``` documentation for which directories need to be mounted inside the docker for data to be stored permanently on the host system.
+
+
 
