@@ -12,13 +12,15 @@ backend RemoteSlurm
 cluster_host www-data@cluster.sgn.cornell.edu
 ```
 
-It is important that the cluster host be accessed as the same user as the website is run on. 
+The cluster host has to be specially configured to be able to run jobs:
 
-The cluster and the virtual machine need to mount the same ```cluster_shared_tmp_dir``` (in ```sgn_local.conf```).
+- It is important that the cluster host be accessed as the same user as the website is run on. 
 
-The user needs to be able to login through ````ssh```, using host keys. (For example, for ```www-data```, the host keys need to be setup in ```/var/www/.ssh/id_rsa``` on the web server, and ```/var/www/.ssh/authorized_keys``` on the cluster host.
+- The cluster and the virtual machine need to mount the same ```cluster_shared_tmp_dir``` (in ```sgn_local.conf```).
 
-The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables).
+- The user needs to be able to login through ````ssh```, using host keys. (For example, for ```www-data```, the host keys need to be setup in ```/var/www/.ssh/id_rsa``` on the web server, and ```/var/www/.ssh/authorized_keys``` on the cluster host.
+
+- The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables).
 
 
 
