@@ -26,9 +26,9 @@ The design type specifies the calculation and randomization to be performed on t
 
 - The Westcott design requires a list of germplasm, two germplasm names to use as checks, the number columns, and the number of columns between the two checks. 
 
-# Implementation
-
 After providing the design parameters, Breedbase will calculate the design using R libraries, including ‘agricolae’. A Perl library called R::YapRI (https://metacpan.org/pod/R::YapRI) is used to interface with R, providing in-memory translation of data objects between Perl and R. The calculated layout is then interactively drawn on Breedbase and the researcher can review the layout before saving it into the database; it is possible to redo randomizations in this step. During this review process, though uptional, it is possible to add field management factors to the field trial; more on field management factors is in the following section. The review process will also warn whether the designed layout is larger than the specified field size if the plot length, plot width, and field size were provided.
+
+## Uploading of field layouts
 
 The second method for creating field trials in Breedbase is by uploading an Excel spreadsheet. This method is useful for uploading experiments that have previously been performed and for uploading experiments for which Breedbase cannot calculate the design. Both methods produce the same result. During upload of the Excel spreadsheet it is also possible to include field management factors as additional columns in the spreadsheet. Also, during upload of the Excel spreadsheet it is possible to indicate the seedlots that were planted in specific plots; when seedlots are provided, a transaction between the seedlot and plot is created to subtract the specified number or weight of seed from the seedlot.
 
