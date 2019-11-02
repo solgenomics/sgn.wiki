@@ -6,7 +6,9 @@ The ```slurm``` system is used by Breedbase for running analysis and other jobs 
 
 However, by default, slurm runs the jobs on the localhost. The config file is included in the ```breedbase_dockerfile``` repo.
 
-Breedbase can also run the jobs on another host. The ```sgn_local.conf``` has to be modified in the following way:
+## Implementation and configuration
+
+To configure Breedbase to run jobs on another host, the ```sgn_local.conf``` file has to be modified in the following way:
 ```
 backend RemoteSlurm
 cluster_host www-data@cluster.sgn.cornell.edu
@@ -23,7 +25,6 @@ The cluster host has to be specially configured to be able to run jobs:
 - The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables).
 
 - the cluster host needs a copy of the full Breedbase system installed. In the future, hopefully this can be achieved using a docker container, but not yet.
-
 
 
 
