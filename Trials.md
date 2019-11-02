@@ -10,7 +10,9 @@ To begin designing a new field trial in Breedbase, a breeding program, location,
 
 The design type specifies the calculation and randomization to be performed on the distribution of germplasm in the field experiment and must be one of the following: completely randomized, complete block, alpha lattice, lattice, augmented, modified augmented design, nursery/greenhouse, split plot, partially replicated, or Westcott design. Next, design type parameters must be provided depending on the design type specified. 
 
-- For the completely randomized design, only a list of germplasm and the number of replicates is required. For the complete block design, only a list of germplasm and the number of blocks is required. 
+- For the completely randomized design, only a list of germplasm and the number of replicates is required. 
+
+- For the complete block design, only a list of germplasm and the number of blocks is required. 
 
 - The alpha lattice design requires a list of germplasm, the number of replicates, and the block size, while the lattice design requires only a list of germplasm and the number of replicates. 
 
