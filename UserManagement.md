@@ -1,5 +1,3 @@
-# User Management
-
 ## Overview
 
 Breedbase contains a system for managing user accounts, authentication information, roles (authorization information) and meta information, such as the information in user generated lists and datasets.
