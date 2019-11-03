@@ -24,7 +24,7 @@ The cluster host has to be specially configured to be able to run jobs:
 
 - The user needs to be able to login through ```ssh```, using host keys. (For example, for ```www-data```, the host keys need to be setup in ```/var/www/.ssh/id_rsa``` on the web server, and ```/var/www/.ssh/authorized_keys``` on the cluster host).
 
-- The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables).
+- The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables). Critically, a script that checks the status of the slurm jobs, ```check_slurm_job.pl``` (in the ```cxgn-corelibs/bin``` directory, needs to be in the ```$PATH``` so it can be executed by the slurm system.
 
 - the cluster host needs a copy of the full Breedbase system installed. In the future, hopefully this can be achieved using a docker container, but not yet.
 
