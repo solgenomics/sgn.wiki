@@ -1,6 +1,6 @@
 # Overview
 
-The ```slurm``` system is used by Breedbase for running analysis and other jobs that may benefit from more computing power than the local virtual machine can provide.
+Breedbase uses the ```slurm``` system for running analysis and other jobs that may benefit from more computing power than the local virtual machine can provide.
 
 # Implementation and configuration
 
@@ -27,7 +27,6 @@ The cluster host has to be specially configured to be able to run jobs:
 - The environment should be setup in ```/var/www/.ssh/environment``` on the cluster host (for example, ```$PATH``` and ```$PERL5LIB``` variables).
 
 - the cluster host needs a copy of the full Breedbase system installed. In the future, hopefully this can be achieved using a docker container, but not yet.
-
 
 
 
