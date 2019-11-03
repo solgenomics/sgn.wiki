@@ -50,7 +50,7 @@
 - [Genotyping plates](GenotypingPlates)
 - [Genotyping protocols](GenotypingProtocols)
 
-## [Brapi Implementation](BrapiImplementation)
+## [Brapi Implementation](Brapi-Implementation)
 
 ## Updating the User Manual
 
