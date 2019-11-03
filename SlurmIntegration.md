@@ -8,7 +8,7 @@ The ```slurm``` system is used by Breedbase for running analysis and other jobs 
 
 The ```slurm``` system used in Breedbase is based on the Debian packages ```slurm-llnl``` and ```libslurm-perl```, which provides the ```Slurm.pm``` object which is used for querying the status of Slurm jobs.
 
-By default, slurm runs the jobs on the localhost. The config file is included in the ```breedbase_dockerfile``` repo. It assumes a host name of ```localhost```, so if the host name is different, this needs to be reflected in the ```/etc/slurm-llnl/slurm.conf``` file.
+By default, slurm runs the jobs on the localhost. The config file is included in the ```breedbase_dockerfile``` repo. It assumes a host name of ```localhost```, so if the host name is different, this needs to be reflected in the ```/etc/slurm-llnl/slurm.conf``` file in several locations.
 
 Importantly, the parameter ```SelectType``` needs to be set to ```select/cons_res```, and the ```SelectTypeParameter``` needs to be set to ```CR_CORE```. Defaults will not run more than one job per node. The number of cores needs to be set at the end of the config file. Setting more cores than available on the machine will render slurm non-functional.
 
