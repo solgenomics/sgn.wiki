@@ -4,7 +4,7 @@ Documentation for Breedbase Developers Wiki
 
 ## Installation
 
-- [Basic Docker setup](BasicDockerSetup)
+- [Basic Docker setup](Basic-Docker-Setup)
 - [Basic Catalyst Configuration](Basic-Catalyst-Configuration)
 
 ## Database setup
