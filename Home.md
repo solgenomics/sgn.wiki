@@ -11,7 +11,7 @@ Documentation for Breedbase Developers Wiki
 
 ## [Database description](DatabaseDescription)
 
-- [User management](UserManagement)
+- [User management](User-Management)
 - [Lists](Lists)
 - [Datasets](Datasets)
 
