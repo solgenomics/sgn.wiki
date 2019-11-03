@@ -1,6 +1,6 @@
 # Overview
 
-To organize breeding data, the maintenance of lists is crucially important: for example, a breeder may want to keep a list of selections, a list of accessions for planting, or a list of plots of interest. 
+In the breeding process, the maintenance of lists is crucially important: for example, a breeder may want to keep a list of selected accessions, a list of accessions for planting, or a list of plots of interest. 
 
 Breedbase has a built-in list manager that can accommodate some of these use cases. In addition, lists in Breedbase are used like variables to feed data into different tools.
 
