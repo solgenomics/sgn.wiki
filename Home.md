@@ -40,7 +40,7 @@ Documentation for Breedbase Developers Wiki
 
 ## Tools
 
-- [Slurm Setup](SlurmIntegration)
+- [Slurm Setup](Slurm-Configuration)
 - [Analyses](Analyses)
 - [Blast](Blast)
 - [MixedModels](MixedModels)
