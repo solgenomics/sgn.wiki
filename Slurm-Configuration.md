@@ -1,10 +1,8 @@
-# Slurm setup
-
-## Overview
+# Overview
 
 The ```slurm``` system is used by Breedbase for running analysis and other jobs that may benefit from more computing power than the local virtual machine can provide.
 
-## Implementation and configuration
+# Implementation and configuration
 
 The ```slurm``` system used in Breedbase is based on the Debian packages ```slurm-llnl``` and ```libslurm-perl```, which provides the ```Slurm.pm``` object which is used for querying the status of Slurm jobs.
 
