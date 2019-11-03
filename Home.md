@@ -1,7 +1,5 @@
 # Breedbase Developers' Documentation
 
-Documentation for Breedbase Developers Wiki
-
 ## Installation
 
 - [Basic Docker setup](Basic-Docker-Setup)
