@@ -10,3 +10,6 @@ The use of lists requires the user to be logged in. The list link appears on the
 
 Clicking on the `lists` link brings up the list pane, which lists all the available lists for that user in the system, gives their type, number of elements, etc., and buttons for each list to perform some actions, for example, downloading the list, editing the list, or deleting the list.
 
+## Using lists as variables
+
+A number of tools, such as the generation of new field layouts, require that a list of accessions be provided. In Breedbase, such lists are provided directly by the list manager. For example, the field layout tools shows all the current lists for the user in a drop down menu by name, and the user can simply select a list from the menu. 
