@@ -1,1 +1,1 @@
-We plant to use gff files to annotate
+We plan to use gff files to annotate
