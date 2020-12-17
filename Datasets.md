@@ -1,0 +1,1 @@
+User defined datasets are stored in the sp_dataset table. The dataset info is stored as a jsonb string.
