@@ -1,1 +1,1 @@
-User defined datasets are stored in the sp_dataset table. The dataset info is stored as a jsonb string.
+User defined datasets are stored in the sgn_people.sp_dataset table. The dataset info is stored as a jsonb string.
