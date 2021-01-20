@@ -38,7 +38,7 @@
 
 ## Tools
 
-- [Creating new tools on Breedbase] (Creating-New-Tools)
+- [Creating new tools on Breedbase](Creating-New-Tools)
 - [Slurm Setup](Slurm-Configuration)
 - [Analyses](Analyses)
 - [Blast](Blast)
