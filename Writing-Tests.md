@@ -1,6 +1,5 @@
-[[PageOutline]]
 
-= How To Write SGN Tests =
+# How To Write SGN Tests
 
 There are different types of tests:
 
