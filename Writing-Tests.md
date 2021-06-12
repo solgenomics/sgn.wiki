@@ -90,7 +90,7 @@ done_testing;
 
 ## How to Write Unit tests using the Database Fixture 
 
-These tests should be in {{{t/unit_fixture/}}}. Some unit tests will require a database backend. It is preferable to use the database fixture as the test database. To use the fixture, include the following code at the beginning of your test script:
+These tests should be in ```t/unit_fixture/```. Some unit tests will require a database backend. It is preferable to use the database fixture as the test database. To use the fixture, include the following code at the beginning of your test script:
 
 ```
 use lib 't/lib';
@@ -104,22 +104,22 @@ Perldoc of ``` SGN::Test::Fixture ``` has more details on its usage.
 
 ## How To Write Integration Tests
 
-All integration tests should be written based on the Selenium2 framework. The should be in {{{t/selenium2/}}}.
+All integration tests should be written based on the Selenium2 framework. The should be in ```t/selenium2/```.
 
 The Selenium2 framework has two components: The testing scripts and libraries, and the Selenium2 !WebDriver, which connects to the browser and needs to be running for the tests to work. 
 
 Download the WebDriver from [http://docs.seleniumhq.org/download/].
 
-The recommended location for the web driver jar files are in {{{~/cxgn/selenium2/}}}
+The recommended location for the web driver jar files are in ```~/cxgn/selenium2/```
 
-Start the WebDriver using {{{ java -jar selenium-server-standalone-2.25.0.jar }}} before starting the tests.
+Start the WebDriver using ``` java -jar selenium-server-standalone-2.25.0.jar ``` before starting the tests.
 
 To write tests, first read the POD of SGN::Test::WWW::WebDriver int he sgn repo with
 ```
 perldoc t/lib/SGN/Test/WWW/WebDriver.pm
 ```
 
-Note that the preferred location for the actual test files is in {{{ ~/sgn/t/selenium2/}}}
+Note that the preferred location for the actual test files is in ``` ~/sgn/t/selenium2/```
 
 An example test may look like this:
 ```
@@ -147,6 +147,3 @@ $t->while_logged_in_as("submitter", sub {
 
 ```
 
-
-
-OldIntegrationTestingUsingMechanize
