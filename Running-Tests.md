@@ -1,4 +1,8 @@
-## Running the tests
+# Running Breedbase testing suite
+
+## Using Docker
+
+## Running the tests in a virtual machine
 
  * The selenium2, fixture-based tests should be run using ```t/test_fixture.pl``` script. 
  * It expects the fixture in ```t/data/fixture/cxgn_fixture.sql``` by default.
