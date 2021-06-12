@@ -38,7 +38,7 @@
  #####Selenium version 1 tests
   * the old selenium tests have been moved to t/legacy/selenium
  
-
+## General info about writing tests in Perl
 An introduction to the philosophy of testing in Perl can be found [http://search.cpan.org/dist/perl-5.10.0/lib/Test/Tutorial.pod here]
 
 Some general guidelines:
@@ -57,7 +57,7 @@ Some general guidelines:
  * If you write a test using the fixture, but the fixture contains no corresponding data, the data needs to be added to the fixture (talk to Lukas). 
  * test using the fixture have to be run using the ```t/test_fixture.pl``` script.
 
-
+## More on ```t/test_fixture.pl```
 
 ## How To Write Unit Tests
 
