@@ -31,15 +31,15 @@
   * Tests can access the Javascript interpolated structure of a web page
   * are run using ```t/test_fixture.pl```
 
- #### Old tests, no longer used
- ##### Validation tests
+ ### Old tests, no longer used
+ #### Validation tests
   * the old validation tests have been moved to t/legacy/validate. They should still be run, but require an intact SGN database (such as cxgn-test).
  * Tests that verify that web requests don't blow up (return a 500/etc) and that HTML/JSON/etc is valid
- #####Selenium version 1 tests
+ ####Selenium version 1 tests
   * the old selenium tests have been moved to t/legacy/selenium
  
 ## General info about writing tests in Perl
-An introduction to the philosophy of testing in Perl can be found [http://search.cpan.org/dist/perl-5.10.0/lib/Test/Tutorial.pod here]
+An introduction to the philosophy of testing in Perl can be found [here](http://search.cpan.org/dist/perl-5.10.0/lib/Test/Tutorial.pod)
 
 Some general guidelines:
 
