@@ -13,6 +13,7 @@
  * are stored under ```t/unit_fixture/<test_name>.t```
  * test Perl classes that interact with the database
  * are run using ```t/test_fixture.pl```. 
+ * Unit fixture tests are based on the ```SGN::Test::Fixture``` class, which instantiates a fixture database and has accessors for different types of database handles and schemas.
 
  ### Integration tests 
  * Integration tests test how different units cooperate
@@ -39,9 +40,9 @@
   * the old selenium tests have been moved to t/legacy/selenium
  
 ## General info about writing tests in Perl
-An introduction to the philosophy of testing in Perl can be found [here](http://search.cpan.org/dist/perl-5.10.0/lib/Test/Tutorial.pod)
+An introduction to the philosophy of testing in Perl can be found [here](http://search.cpan.org/dist/perl-5.10.0/lib/Test/Tutorial.pod).
 
-Some general guidelines:
+### General guidelines:
 
  * The test script lives in a folder "t/" in the root directory of the component (`perllib/t`, `sgn/t`, etc).  In general, the directory structure inside t/ mirrors the directory structure of the component.
  * The test script should be based on Test::More or Test::Most.  Use Test::Warn if you have warnings.  Use Test::Exception to test exceptions and die messages.
