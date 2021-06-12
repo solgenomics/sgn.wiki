@@ -10,7 +10,7 @@
  * Download selenium standalone server from here http://www.seleniumhq.org/download/
  * The selenium server needs to be started using {{{java -jar selenium-server-standalone-X.XX.jar }}}
 
-## Step by Step Guide to Running Tests
+### Step by Step Guide to Running Tests in VM
 
  * cd /dir/where/downloaded/selenium_standalone_jar
  * To run Selenium with the browser visible during tests: java -jar selenium-standalone-server-2.53.1.jar
