@@ -57,6 +57,8 @@
 
 ## Updating the User Manual
 
-## Implementing and running tests
+## [Writing Tests](Writing-Tests)
+
+## [Running Tests](Running-Tests)
 
 
