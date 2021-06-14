@@ -61,9 +61,9 @@ An introduction to the philosophy of testing in Perl can be found [here](http://
 ## More on ```t/test_fixture.pl```
 The main script to run tests is ```t/test_fixture.pl``` in the ```sgn``` repo. It creates a fixture database from the fixture dump, runs missing db patches on the fixture, starts a test server, and runs the tests. It bases the configuration on sgn_test.conf.
 Some popular options include:
-* --noserver Don't run the server
-* --nocleanup Don't clean up the fixture database or logfile
-* --noparallel Don't run in parallel mode
+* ```--noserver``` Don't run the server
+* ```--nocleanup``` Don't clean up the fixture database or logfile
+* ```--noparallel``` Don't run in parallel mode
 
 ## How To Write Unit Tests
 
