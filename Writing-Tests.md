@@ -44,7 +44,7 @@ An introduction to the philosophy of testing in Perl can be found [here](http://
 
 ### General guidelines:
 
- * The test script lives in a folder "t/" in the root directory of the component (`perllib/t`, `sgn/t`, etc).  Inside the t/ directory, the first level of directories defines the type of test (```unit```, ```unit_fixture```, ```unit_mech```, or ```selenium2```). In general, the subdirectories inside the different test type directories mirror the directory structure of the components.
+ * The test script lives in a folder ```t/``` in the root directory of the component (`perllib/t`, `sgn/t`, etc).  Inside the t/ directory, the first level of directories defines the type of test (```unit```, ```unit_fixture```, ```unit_mech```, or ```selenium2```). In general, the subdirectories inside the different test type directories mirror the directory structure of the components.
  * The test script should be based on Test::More or Test::Most.  Use Test::Warn if you have warnings.  Use Test::Exception to test exceptions and die messages.
  * The test script does not take any parameters.
  * If the test needs file-based test data, include them in the t/data/
@@ -75,7 +75,7 @@ You can create a new unit test and start editing it with the new_sgn_file comman
 new_sgn_file perl_unit_test.t mytest.t
 ```
 
-where mytest.t will be the name of the newly created test. If you are testing SGN::Foo::Bar, then you should probably call the test t/SGN/Foo/Bar.t, so it is easy to find. 
+where ```mytest.t``` will be the name of the newly created test. If you are testing SGN::Foo::Bar, then you should probably call the test ```t/SGN/Foo/Bar.t```, so it is easy to find. 
 
 Here is an example:
 ```
