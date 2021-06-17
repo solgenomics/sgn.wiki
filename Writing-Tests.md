@@ -67,7 +67,7 @@ Some popular options include:
 * ```--noparallel``` Don't run in parallel mode
 
 The environment variable ```$SGN_CONF_FILE``` can be used to specify a different testing configuration file than sgn_test.conf. 
-The environment variable ```TEST_DB_NAME``` can be used to specify an already existing test database.
+The environment variable ```$TEST_DB_NAME``` can be used to specify an already existing test database.
 
 ## How To Write Unit Tests
 
