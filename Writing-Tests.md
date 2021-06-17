@@ -50,6 +50,7 @@ An introduction to the philosophy of testing in Perl can be found [here](http://
  * If the test needs file-based test data, include them in the t/data/
  * Use the `diag` function of Test::More to produce diagnostic output for when a test fails.  However, do not produce this output for normal successful test runs!
  * The last argument to most testing functions is what to print when a test runs. Make this output useful for debugging failing tests.
+ * **Important** A test should not leave changed fixture database behind. Either clean up by deleting items that the test created, or wrap the test in a $dbh->start_work() ...  $dbh->rollback() block (or use other ways to execute transactions).
 
 ## Using the fixture
 
