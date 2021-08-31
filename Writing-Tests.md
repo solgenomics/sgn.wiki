@@ -157,3 +157,11 @@ $t->while_logged_in_as("submitter", sub {
 
 ```
 
+## Running selenium test using docker ##
+
+The selenium tests, including all the other test suites, can be run using docker-compose using the docker-compose.test.yml file in the breedbase_dockerfile repo:
+
+```
+docker-compose -f docker-compose.test.yml 
+```
+
