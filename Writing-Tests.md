@@ -122,7 +122,7 @@ Download the WebDriver from [http://docs.seleniumhq.org/download/].
 
 The recommended location for the web driver jar files are in ```~/cxgn/selenium2/```
 
-Start the WebDriver using ``` java -jar selenium-server-standalone-2.25.0.jar ``` before starting the tests.
+Start the WebDriver using ``` java -jar selenium-server-standalone-3.141.59.jar ``` before starting the tests.
 
 To write tests, first read the POD of SGN::Test::WWW::WebDriver int he sgn repo with
 ```
