@@ -36,6 +36,9 @@
 
 ## [Images](Images)
 
+- [Image Introduction](Images)
+- [Automated Image Analysis](ImageAnalysis)
+
 ## Tools
 
 - [Creating new tools on Breedbase](Creating-New-Tools)
