@@ -14,8 +14,13 @@ The analysis services are currently defined in ``` mason/tools/image_analysis.ma
 
 ## Backend implementation
 
+### JSON call format
+
 The JSON structure of the call is defined as follows:
 
-{{{ ...add here... }}}
+``` ...add here... ```
 
+### JSON return format
+
+``` ...add here... ```
 
