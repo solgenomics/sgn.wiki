@@ -10,7 +10,7 @@ The user interface to submit images to analysis is available on Breedbase at the
 
 Querying of images and submission to an analysis of choice is available. 
 
-The analysis services are currently defined in {{{ mason/tools/image_analysis.mas }}}. This should be refactored into an entry in {{{ sgn_local.conf }}}.
+The analysis services are currently defined in ``` mason/tools/image_analysis.mas ```. This should be refactored into an entry in ``` sgn_local.conf ```.
 
 ## Backend implementation
 
