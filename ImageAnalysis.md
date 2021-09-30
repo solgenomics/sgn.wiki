@@ -6,7 +6,7 @@ Images stored in Breedbase can be subjected to automated analyses using a standa
 
 ## User interface
 
-The user interface to submit images to analysis is available on Breedbase at the URL {{{ /tools/image_analysis }}}. 
+The user interface to submit images to analysis is available on Breedbase at the URL ``` /tools/image_analysis ```. 
 
 Querying of images and submission to an analysis of choice is available. 
 
