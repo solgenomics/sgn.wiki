@@ -16,11 +16,29 @@ The analysis services are currently defined in ``` mason/tools/image_analysis.ma
 
 ### JSON call format
 
-The JSON structure of the call is defined as follows:
+The structure of the call is defined as follows:
 
-``` ...add here... ```
+```
+my $resp = $ua->post(
+      "http://unet.mcrops.org/api",
+      Content_Type => 'form-data',
+      Content => [
+          image => [
+            '/home/production/volume/public/images/image_files_test/5b/73/32/47/f52d22ee4227e1c9049ef4b8/image-3.png',
+            Content_Type => 'image/png'
+          ],
+      ]
+    );
+```
 
 ### JSON return format
 
-``` ...add here... ```
+```
+{
+               'image_name' => 'Sr9GHXyXCN_nrVV13r.JPG',
+               'trait_value' => '33.75',
+               'image_link' => 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
+               'trait_name' => 'CBSDpct | CO_334:0002078'
+};
+```
 
