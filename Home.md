@@ -18,6 +18,13 @@
 ## [Searches](Searches)
 
 - [Wizard](Wizard)
+- [Accession Search](AccessionSearch)
+- [Trial Search](TrialSearch)
+- [Image Search](ImageSearch)
+- [People Search](PeopleSearch)
+- [Genotyping Searches](GenotypingSearches)
+- [Trait Search](TraitSearch)
+
 
 ## [Germplasm](Germplasm)
 
