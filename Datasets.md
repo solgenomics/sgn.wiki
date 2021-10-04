@@ -6,7 +6,7 @@ A special data type, called "Datasets", is available to create fine-grained defi
 
 ## User interfaces for Datasets
 
-Datasets are usually generated in the Wizard. In the Wizard, up to 4 dimensions can be selected, and among these dimensions, individual items can be selected, to specify, for example, accessions that have been grown in certain locations and seasons. The Dataset specifies the intersection of all the dimensions and selected items.
+Datasets are usually generated in the Wizard. In the Wizard, up to 4 dimensions can be selected, and among these dimensions, individual items can be selected, to specify, for example, accessions that have been grown in certain locations and seasons. The Dataset specifies the intersection of all the dimensions and selected items, and can calculate any of the unspecified dimensions.
 
 ## Database implementation
 
