@@ -16,7 +16,7 @@ User defined datasets are stored in the sgn_people.sp_dataset table. The dataset
 
 The major Perl class to deal with Datasets is ```CXGN::Dataset```. 
 
-```CXGN::Dataset``` contains accessors to define the dimensions and the items in each dimension. 
+```CXGN::Dataset``` contains accessors to define the dimensions and the items in each dimension. The accessors are simply named for the dimension they represent, such as ```years```, ```locations```, etc.
 
 The dataset can retrieve any other dimension that corresponds to the selected criteria using the ```retrieve_``` functions. For example, ```retrieve_years``` will retrieve all the years that are in the dataset. This will work if years have previously been defined as a dimensions with specific items (years) in it, but it will also work if it has not been been selected as a dimension. In that case, the dimension will be calculated to match all the selected dimensions. For example, if a list of locations has been selected and a list of accessions, the ```retrieve_years``` call will retrieve only years in which the given accessions have been on fields in the given locations.
 
