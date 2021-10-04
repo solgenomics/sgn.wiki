@@ -12,5 +12,15 @@ The user interface for the wizard is available at the URL ```/breeder/search```.
 
 The Wizard is a d3 application that queries the backend wit the help of the ```SGN::Controller::AJAX::BreederSearch``` class. For most of the queries, the Wizard will delegate to the ```CXGN::BreederSearch``` class, which can retrieve the information for any dimension, given a list of dimensions and a selection of items in each of the dimensions.
 
+## Wizard and Datasets
+
+The Wizard allows the selection to be saved in the database, known as a ```Dataset```.
+
+These datasets are named by the user and can be used in various tools across the Breedbase site.
+
+
+
+
+
 
 
