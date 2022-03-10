@@ -14,7 +14,8 @@
  * test Perl classes that interact with the database
  * are run using ```t/test_fixture.pl```. 
  * Unit fixture tests are based on the ```SGN::Test::Fixture``` class, which instantiates a fixture database and has accessors for different types of database handles and schemas.
- * each unit_fixture test should remove all the elements it has added and change all the elements back to what they were before if anything has been changed (renamed etc) in the database after the test is completed. This can be achieved by calling the ```clean_up_db``` function in the fixture object (```SGN::Test::Fixture```)
+ * each unit_fixture test should remove all the elements it has added and change all the elements back to what they were before after the test is completed. This can be achieved by calling the ```clean_up_db``` function in the fixture object (```SGN::Test::Fixture```). The tests should also change anything back to the initial state if anything has been renamed etc. in the test.
+ * Deletion of objects from the fixture is not recommended. To test deletion, add and object, then remove it.
 
  ### Integration tests 
  * Integration tests test how different units cooperate
