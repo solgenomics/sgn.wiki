@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Wizard is one of the main querying tools in Breedbase, as it allows to create fine-grained selections of data in the database. The Wizard can be considered a "universal" querying interface that should work for a large majority of tools on Breedbase. It is very flexible
+The Wizard is one of the main querying tools in Breedbase, as it allows to create fine-grained selections of data in the database. The Wizard can be considered a "universal" querying interface that should work for a large majority of tools on Breedbase. It is very flexible.
 
 ## User interface
 
@@ -11,9 +11,9 @@ The user interface for the wizard is available at the URL ```/breeder/search```.
 The Wizard also allows direct downloads from data associated with the selected data, using the links in the lower right corner. Trial data, phenotypic data, and genotypic data can be downloaded; small dialogs appear through which parameters can be entered to filter the downloaded information.
 
 
-## Frontend and ackend implementation
+## Frontend and Backend implementation
 
-The Wizard is a d3 application that queries the backend wit the help of the ```SGN::Controller::AJAX::BreederSearch``` class. For most of the queries, the Wizard will delegate to the ```CXGN::BreederSearch``` class, which can retrieve the information for any dimension, given a list of dimensions and a selection of items in each of the dimensions.
+The Wizard is a d3 application that queries the backend with the help of the ```SGN::Controller::AJAX::BreederSearch``` class. For most of the queries, the Wizard will delegate to the ```CXGN::BreederSearch``` class, which can retrieve the information for any dimension, given a list of dimensions and a selection of items in each of the dimensions.
 
 ## Wizard and lists
 
