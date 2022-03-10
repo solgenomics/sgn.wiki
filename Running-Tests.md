@@ -16,6 +16,11 @@ To run selenium tests in the docker, you can use the ```docker-compose.test.yml`
    SGN_TEST_SERVER=breedbase_web:3010
    SGN_REMOTE_SERVER_ADDR=selenium
 ```
+To debug selenium tests, a VNC viewer can be used, which should be started on the host system. 
+```
+   gvncviewer localhost
+```
+The default password is ```secret```. ```gvncviewer``` can be installed using ```apt install gvncviewer```.
 
 ### Running test automatically
 
