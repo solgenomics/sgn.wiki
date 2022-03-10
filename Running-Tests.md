@@ -2,6 +2,8 @@
 
 ## Using Docker
 
+### Running tests manually
+
 The ```t/unit```, ```t/unit_fixture```, and ```t/unit_mech``` tests can be run directly from inside the breedbase_web docker, using the ```t/test_fixture.pl``` script, for example:
 ```
 perl t/test_fixture.pl t/unit_fixture
@@ -15,6 +17,11 @@ To run selenium tests in the docker, you can use the ```docker-compose.test.yml`
    SGN_REMOTE_SERVER_ADDR=selenium
 ```
 
+### Running test automatically
+
+GitHub should be configured using an action such that it runs a test every time a pull request is generated. 
+
+For details of the configuration, see ```.github/workflows/test.yml``` file.
 
 
 ## Running the tests in a virtual machine
