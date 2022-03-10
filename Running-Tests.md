@@ -2,6 +2,21 @@
 
 ## Using Docker
 
+The ```t/unit```, ```t/unit_fixture```, and ```t/unit_mech``` tests can be run directly from inside the breedbase_web docker, using the ```t/test_fixture.pl``` script, for example:
+```
+perl t/test_fixture.pl t/unit_fixture
+```
+will run all the fixture tests.
+
+To run selenium tests in the docker, you can use the ```docker-compose.test.yml``` file and instantiate that system. It will run all the appropriate tests and the selenium tests, based on the selenium docker. You can also include the selenium docker in any other appropriate ```docker-compose.yml``` file, for example, your development setup, which allows you to run the selenium tests interactively during development. The breedbase_web docker needs the following environment variables set for the selenium docker to work:
+```
+   #assuming web docker is called breedbase_web and selenium docker selenium:
+   SGN_TEST_SERVER=breedbase_web:3010
+   SGN_REMOTE_SERVER_ADDR=selenium
+```
+
+
+
 ## Running the tests in a virtual machine
 
  * The selenium2, fixture-based tests should be run using ```t/test_fixture.pl``` script. 
