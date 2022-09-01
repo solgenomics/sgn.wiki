@@ -35,9 +35,18 @@ The loaded ontology has to be indexed for certain features, such as the ontology
 perl gmod_make_cvtermpath.pl -c cvname -v -D breedbase_db -H breedbase_db -u postgres -p password
 
 ```
-The variables can have associated limits, which will be exported to the Fieldbook app. There are two main types of variables, categorical and numeric. Numeric variables can have lower and upper limits, whereas categorical variables can specify the category names.
+The variables can have associated limits, which will be exported to the Fieldbook app. There are two main types of variables, categorical and numeric. Numeric variables can have lower and upper limits, whereas categorical variables can specify the category names. 
+
+This metadata can be specified in the an excel file (.xls) file with the following columns:
+
+```
+trait_name trait_format trait_default_value trait_minimum trait_maximum trait_categories trait_details
+```
 
 
+```
+perl load_trait_props.pl 
+```
 
 
 
