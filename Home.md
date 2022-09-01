@@ -62,10 +62,10 @@
 - [Genotyping protocols](GenotypingProtocols)
 
 ## [Bulk loading of data](BulkDataLoading)
-- [Ontologies] (LoadingOntologies)
-- [Accessions] (LoadingAccessions)
-- [Locations] (LoadingLocations)
-- [Trials] (LoadingTrials)
+- [Ontologies](LoadingOntologies)
+- [Accessions](LoadingAccessions)
+- [Locations](LoadingLocations)
+- [Trials](LoadingTrials)
 
 ## [Reference Sequence Annotation](Reference-Sequence-Annotation)
 
