@@ -50,7 +50,7 @@ perl load_trait_props.pl -H breedbase_db -D breedbase -I inputfile.xls
 
 ```
 
-## Displaying Ontologies on the website
+# Displaying Ontologies on the website
 
 Not all ontologies in the system are displayed in the ontology browser on the website by default. 
 
@@ -60,7 +60,7 @@ The ontologies that are supposed to be displayed have to be configured in the ``
 onto_root_namespaces  GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), COMP (Composed Variables)
 ```
 
-### Post-composing vocabularies
+# Post-composing vocabularies
 
 To create combinations of terms between two parent ontologies, such as combinations of trait variables with time terms, post-composed terms can be defined.
 
