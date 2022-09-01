@@ -43,7 +43,7 @@ This metadata can be specified in the an excel file (.xls) file with the followi
 trait_name trait_format trait_default_value trait_minimum trait_maximum trait_categories trait_details
 ```
 
-
+The loading script is in the ```sgn``` repository, under ```bin/``` :
 
 ```
 perl load_trait_props.pl -H breedbase_db -D breedbase -I inputfile.xls 
