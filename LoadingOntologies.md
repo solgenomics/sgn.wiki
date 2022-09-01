@@ -66,7 +66,7 @@ To create combinations of terms between two parent ontologies, such as combinati
 
 Both parent ontologies have to be loaded into the database. 
 
-The post-composed variables can currently be created on the post-composing page at ```/```.
+The post-composed variables can currently be created on the post-composing page at the URL ```/tools/compose```.
 
 To specify which terms can be post-composed, the ```cvprop``` table in the database has to be populated correctly. For example, in the fixture database, this table contains:
 
