@@ -11,34 +11,34 @@ From there, follow the steps below to provide your application access to the ins
 
 Below is an example of code for "your_url.com" to access cassavabase.org and acquire username information:
 
-`<script src="/static/js/node_modules/jquery/dist/jquery.js"></script>
+<script src="/static/js/node_modules/jquery/dist/jquery.js"></script>
 <script src="/static/js/node_modules/js-cookie/dist/js.cookie.js"></script>
 
-<script>
-var username;
-$( document ).ready(function(){
-    jQuery.ajax({
-        url : 'http://cassavabase.org/user/logged_in',
-    }).done(function(r){
-        var sgn_cookie = Cookies.get('sgn_session_id')
-        get_username(sgn_cookie)
-    });
-    jQuery('#login_button').on('click', function(){
-        window.location.href='http://cassavabase.org/brapi/authorize?redirect_uri=http://your_url.com'
-    })
-    function get_username(cookie){
-        jQuery.ajax( {
-            url : 'http://cassavabase.org/user/cookie_login/'+cookie,
-            success: function(response){
-                if(response.error){
-                    alert(response.error);
-                    return false;
-                    }
-                if(response.username){
-                    let username = response.username;
-                }
-            }
-        })
-    }
-});
-</script>`
+`<script>`
+`var username;`
+`$( document ).ready(function(){`
+    `jQuery.ajax({`
+        `url : 'http://cassavabase.org/user/logged_in',`
+    `}).done(function(r){`
+        `var sgn_cookie = Cookies.get('sgn_session_id')`
+        `get_username(sgn_cookie)`
+    `});`
+    `jQuery('#login_button').on('click', function(){`
+        `window.location.href='http://cassavabase.org/brapi/authorize?redirect_uri=http://your_url.com'`
+    `})`
+    `function get_username(cookie){`
+        `jQuery.ajax( {`
+            `url : 'http://cassavabase.org/user/cookie_login/'+cookie,`
+            `success: function(response){`
+                `if(response.error){`
+                    `alert(response.error);`
+                    `return false;`
+                    `}`
+                `if(response.username){`
+                    `let username = response.username;`
+                `}`
+            `}`
+        `})`
+    `}`
+`});`
+`</script>`
