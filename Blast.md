@@ -18,7 +18,7 @@ The `-parse_seqids` option is required to retrieve sequences from the database f
 
 
 
->!IMPORTANT
+!IMPORTANT
 >
 > Only use makeblastdb to format databases. formatdb is no longer supported.
 >
