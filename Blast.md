@@ -6,38 +6,38 @@ Most BLAST databases are stored on Bergamot at `/data/data1/prod/blast/databases
 
 In dockers, this is usually mounted into `/home/production/blast`.
 
-== Formatting BLAST databases ==
+## Formatting BLAST databases
 
-To format a BLAST database, use {{{makeblastdb}}} as follows:
+To format a BLAST database, use `makeblastdb` as follows:
 
-{{{
+```
 makeblastdb -in database.fasta -dbtype [prot|nucl] -parse_seqids
-}}}
+```
 
-The {{{-parse_seqids}}} option is required to retrieve sequences from the database file, and is used by the on-line BLAST system to display matches.
+The `-parse_seqids` option is required to retrieve sequences from the database file, and is used by the on-line BLAST system to display matches.
 
-{{{
 
-IMPORTANT
 
- Only use makeblastdb to format databases. formatdb is no longer supported.
+>!IMPORTANT
+>
+> Only use makeblastdb to format databases. formatdb is no longer supported.
+>
 
-}}}
 
-=== Troubleshooting ===
+### Troubleshooting
 
 If you see the error message:
 
-{{{
+```
 Error: mdb_env_open: No locks available
-}}}
+```
 
-it means that your NSF server lacks the {{{statd}}} package. Install it on the NFS host system using:
+it means that your NSF server lacks the `statd` package. Install it on the NFS host system using:
 
-{{{
+```
 sudo systemctl enable rpc-statd  # Enable statd on boot
 sudo systemctl start rpc-statd  # Start statd for the current session
-}}}
+```
 
 
 
