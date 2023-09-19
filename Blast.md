@@ -18,10 +18,11 @@ The `-parse_seqids` option is required to retrieve sequences from the database f
 
 
 
-!IMPORTANT
->
-> Only use makeblastdb to format databases. formatdb is no longer supported.
->
+```
+IMPORTANT
+
+Only use makeblastdb to format databases. formatdb is no longer supported.
+```
 
 
 ### Troubleshooting
@@ -43,39 +44,39 @@ sudo systemctl start rpc-statd  # Start statd for the current session
 
 
 
-== Adding BLAST databases to the database using a script ==
+## Adding BLAST databases to the database using a script
 
-You can use the script {{{load_blast.pl}}} in the `sgn` repo.
+You can use the script `load_blast.pl` in the `sgn` repo.
 
-You will need to prepare an Excel formatted file with the information to load into the database. See {{{perldoc bin/load_blast.pl}}} in the {{{sgn}}} repo.
+You will need to prepare an Excel formatted file with the information to load into the database. See `perldoc bin/load_blast.pl` in the `sgn` repo.
 
 
 
-== Adding BLAST databases to the database manually ==
+## Adding BLAST databases to the database manually
 
 
 Now we have to connect to the SGN database and insert the metadata for the new BLAST databases.
 
 Connect to postgres
-{{{
+```
 psql -h localhost -U postgres
-}}}
+```
 
 Connect to the database
-{{{
+```
 \c cxgn
-}}}
+```
 
 Lets take a look to the tables we are going to work with to see some examples
-{{{
+```
 \d sgn.blast_db
 select * from sgn.blast_db;
 select * from sgn.blast_db_group;
 select * from sgn. blast_db_blast_db_group;
-}}}
+```
 
 Find the blast_db_group where your database will be included and get the blast_db_group_id for future operations.
-{{{
+```
 cxgn=# select * from sgn.blast_db_group order by ordinal;
 
  blast_db_group_id |                   name                    | ordinal 
@@ -107,35 +108,35 @@ cxgn=# select * from sgn.blast_db_group order by ordinal;
                 13 | Gene Family Sets                          |     210
                  7 | NCBI Sets                                 |     220
                  4 | Arabidopsis (TAIR)                        |     230
-}}}
+```
 
 Lets insert the information about the BLAST db on the SGN database. It is stored on the sgn schema, on the table blast_db. Remember to use the right blast_db_group_id for your data
-{{{
+```
 BEGIN;
 
 INSERT INTO sgn.blast_db (file_base,title,type,source_url,update_freq,index_seqs,blast_db_group_id,web_interface_visible,description) VALUES ('tomato_genome/my_blast_db_file_name', 'my blast db name', 'nucleotide', 'ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/my_blast_db_file_name','manual','t','28','t','description of the dataset');
 
 COMMIT;
-}}}
+```
 
-If your blast_db belongs to a new group you can create it, adding an ordinal to sort the list of blast_db_groups on the BLAST interface on the website
-{{{
+If your `blast_db` belongs to a new group you can create it, adding an ordinal to sort the list of `blast_db_groups` on the BLAST interface on the website
+```
 BEGIN;
 
 INSERT INTO sgn.blast_db_group (name,ordinal) VALUES ('my blast db group',110);
 
 COMMIT;
-}}}
+```
 
 
 Link the blast_db and the blast_db_group tables
-{{{
+```
 BEGIN;
 
 INSERT INTO sgn.blast_db_blast_db_group (blast_db_id,blast_db_group_id) VALUES (333,28);
 
 COMMIT;
-}}}
+```
 
 If you are interested in creating a link to [wiki:SetUpJbrowseBlastLink connect BLAST output with JBrowse] you will need to insert the information for jbrowse_src on sgn.blast_db. For more information follow the next [wiki:SetUpJbrowseBlastLink link]
 
