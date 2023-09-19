@@ -2,7 +2,9 @@
 
 ## BLAST database location
 
-Most BLAST databases are stored on Bergamot at `/data/data1/prod/blast/databases/current`.
+>
+>On the BTI servers, most BLAST databases are stored on `bergamot` at `/data/data1/prod/blast/databases/current`.
+>
 
 In dockers, this is usually mounted into `/home/production/blast`.
 
