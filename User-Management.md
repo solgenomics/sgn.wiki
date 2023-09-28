@@ -70,7 +70,7 @@ This is because the `pg_crypto` extension is loaded in the sgn schema.
 Then, issue the update command:
 
 ```
-begin; 
+begin;  -- always run commands that modify the database in a transaction!
 update sgn_people.sp_person set password=crypt('the_password', gen_salt('bf')) where sp_person_id= <the sp_person_id> ; 
 commit;
 ```
