@@ -54,6 +54,28 @@ The user functionality is implemented in the controllers `SGN::Controller::User`
 
 ## Command-line interface
 
+Users can be managed through the command line interface using `psql`. In the database, the users are managed using the `sp_person` table in the `sgn_people` schema. 
+
+Passwords are stored hashed and salted in the `password` column. The encryption depends on the `pg_crypto` extension.
+
+## Password reset through the command line
+
+When connected to the database, you can change the password of a user using an SQL `update` command. Before issuing the command, the default schema has to be set to `sgn`, using:
+
+```
+set search_path=sgn
+```
+This is because the `pg_crypto` extension is loaded in the sgn schema.
+
+Then, issue the update command:
+
+```
+update sgn_people.sp_person set password=crypt('the_password', gen_salt('bf')) where sp_person_id= <the sp_person_id> ; 
+```
+## Deleting and adding users through the command line
+
+Deleting and adding users through the command line is not recommended, as users have many complex relationships with other tables. To effectively remove a user from the user interface, the `censor` column can be set to 1. The advantage of this method over hard deletion is that the relationships of all the data that the user added are conserved for the future.
+ 
 # Dependencies
 ## Postgres
 - `pg_crypto` extension
