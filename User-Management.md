@@ -70,7 +70,9 @@ This is because the `pg_crypto` extension is loaded in the sgn schema.
 Then, issue the update command:
 
 ```
+begin; 
 update sgn_people.sp_person set password=crypt('the_password', gen_salt('bf')) where sp_person_id= <the sp_person_id> ; 
+commit;
 ```
 ## Deleting and adding users through the command line
 
