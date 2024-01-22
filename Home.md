@@ -68,6 +68,9 @@
 - [Locations](LoadingLocations)
 - [Trials](LoadingTrials)
 
+## JavaScript 
+ - [JavaScript Setup](JavaScript)
+
 ## [Reference Sequence Annotation](Reference-Sequence-Annotation)
 
 ## [Brapi Implementation](Brapi-Implementation)
