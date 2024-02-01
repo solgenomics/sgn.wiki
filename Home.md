@@ -75,7 +75,7 @@
 
 ## [Brapi Implementation](Brapi-Implementation)
 
-## Updating the User Manual
+## [Updating the User Manual](Updating-the-User-Manual)
 
 ## [Writing Tests](Writing-Tests)
 
