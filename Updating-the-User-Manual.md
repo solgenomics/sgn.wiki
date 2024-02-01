@@ -45,3 +45,4 @@ Publishing Your Documentation:
     * Commit changes in `r_markdown_docs` folder and create pull request
     * Check if the GitHub Action test for building documentation passes.
     * Merge to master and check GitHub Action workflow result. 
+
