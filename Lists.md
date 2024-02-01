@@ -13,3 +13,9 @@ Clicking on the `lists` link brings up the list pane, which lists all the availa
 ## Using lists as variables
 
 A number of tools, such as the generation of new field layouts, require that a list of accessions be provided. In Breedbase, such lists are provided directly by the list manager. For example, the field layout tools shows all the current lists for the user in a drop down menu by name, and the user can simply select a list from the menu. 
+
+## List implementation
+
+Lists are stored in the ```sgn_people.list``` table, with list elements stored in ```sgn_people.list_item``` table. From backend code, the ```CXGN::List``` object should handle all list-related queries.
+
+For the user interface, a number of list menus can be generated from Javascript using the get_select_box() function in CXGN/BreedersToolbox/HTMLSelect.js. 
