@@ -41,7 +41,7 @@ rm temp
 
 There are a few limitations to this snippet of code you need to be aware of:
 
-    It only works on sequences that are owned by a table. If your sequences are not owned, run the following script first:
+It only works on sequences that are owned by a table. If your sequences are not owned, run the following script first:
 
 Fixing sequence ownership
 
@@ -71,9 +71,11 @@ group by seq_name having count(*)=1;
 
 This snippet finds orphaned sequences that aren't owned by any column. It can be helpful to run this, to double-check that the above query did its job right.
 
+```
 select ns.nspname as schema_name, seq.relname as seq_name
 from pg_class as seq
 join pg_namespace ns on (seq.relnamespace=ns.oid)
 where seq.relkind = 'S'
   and not exists (select * from pg_depend where objid=seq.oid and deptype='a' and classid = 'pg_class'::regclass)
 order by seq.relname;
+```
