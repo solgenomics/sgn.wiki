@@ -29,8 +29,8 @@ ORDER BY sequence_namespace.nspname, class_sequence.relname;
 
 Usage would typically work like this:
 
-    Save this to a file, say 'reset.sql'
-    Run the file and save its output in a way that doesn't include the usual headers, then run that output. Example:
+* Save this to a file, say 'reset.sql'
+* Run the file and save its output in a way that doesn't include the usual headers, then run that output. Example:
 
 ```
 psql -Atq -f reset.sql -o temp
