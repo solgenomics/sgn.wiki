@@ -27,7 +27,6 @@ FROM pg_depend
 ORDER BY sequence_namespace.nspname, class_sequence.relname;
 ```
 
-
 Usage would typically work like this:
 
     Save this to a file, say 'reset.sql'
