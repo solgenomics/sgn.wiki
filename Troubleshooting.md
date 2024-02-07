@@ -43,12 +43,13 @@ There are a few limitations to this snippet of code you need to be aware of:
 
 It only works on sequences that are owned by a table. If your sequences are not owned, run the following script first:
 
-Fixing sequence ownership
+## Fixing sequence ownership
 
 This script changes sequences with OWNED BY to the table and column they're referenced from. NB! Sequences that are referenced by multiple tables or columns are ignored.
 
 (Parts of query shamelessly stolen from OmniTI's [Tasty Treats repository](http://labs.omniti.com/labs/pgtreats/browser/trunk/functions/verify_serial_sequences.sql) by Robert Treat)
 
+```
 select 'ALTER SEQUENCE '|| quote_ident(min(schema_name)) ||'.'|| quote_ident(min(seq_name))
        ||' OWNED BY '|| quote_ident(min(table_name)) ||'.'|| quote_ident(min(column_name)) ||';'
 from (
@@ -68,6 +69,7 @@ from (
       and d.adsrc ~ '^nextval'
 ) seq
 group by seq_name having count(*)=1;
+```
 
 This snippet finds orphaned sequences that aren't owned by any column. It can be helpful to run this, to double-check that the above query did its job right.
 
