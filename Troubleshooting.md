@@ -5,8 +5,7 @@
 
 A common problem when copying or recreating a database is that database sequences are not updated just by inserting records in the table that sequence is used in. If you want to make your sequences all start just after whatever values are already there, it's possible to do that for most common configurations like this:
 
-```
-SELECT 
+```SELECT 
     'SELECT SETVAL(' ||
        quote_literal(quote_ident(sequence_namespace.nspname) || '.' || quote_ident(class_sequence.relname)) ||
        ', COALESCE(MAX(' ||quote_ident(pg_attribute.attname)|| '), 1) ) FROM ' ||
@@ -31,8 +30,7 @@ Usage would typically work like this:
     Save this to a file, say 'reset.sql'
     Run the file and save its output in a way that doesn't include the usual headers, then run that output. Example:
 
-```
-psql -Atq -f reset.sql -o temp
+```psql -Atq -f reset.sql -o temp
 psql -f temp
 rm temp ```
 
