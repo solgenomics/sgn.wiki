@@ -24,8 +24,7 @@ FROM pg_depend
         ON table_namespace.oid = class_table.relnamespace
     INNER JOIN pg_namespace AS sequence_namespace
         ON sequence_namespace.oid = class_sequence.relnamespace
-ORDER BY sequence_namespace.nspname, class_sequence.relname;
-```
+ORDER BY sequence_namespace.nspname, class_sequence.relname; ```
 
 Usage would typically work like this:
 
@@ -35,8 +34,9 @@ Usage would typically work like this:
 ```
 psql -Atq -f reset.sql -o temp
 psql -f temp
-rm temp
-```
+rm temp ```
+
+
 There are a few limitations to this snippet of code you need to be aware of:
 
     It only works on sequences that are owned by a table. If your sequences are not owned, run the following script first:
