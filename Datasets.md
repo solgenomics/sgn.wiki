@@ -10,6 +10,17 @@ The ```wizard``` and accordingly the ```dataset``` concept views the data in the
 
 Datasets are usually generated in the Wizard. In the Wizard, up to 4 dimensions can be selected, and among these dimensions, individual items can be selected, to specify, for example, accessions that have been grown in certain locations and seasons. The Dataset specifies the intersection of all the dimensions and selected items, and can calculate any of the unspecified dimensions.
 
+Dataset details can be view on the dataset detail page. In the upper right corner of the webpage, when logged in, a link to the dataset overview page is available. Clicking on the Dataset of interest will open the dataset detail page. The detail page shows all the selected criteria, and also the distribution of phenotypic data that is tied to this dataset, with the different traits chosen from a trait select box. 
+
+### Dataset outlier selection
+
+From the distribution of the phenotypic data, outliers can be selected using several different methods. 
+* A slider allows to exclude data that is a multiple of the standard deviation from the mean or from the median.
+* The outliers can be selected graphically by selecting areas on the graph.
+* The Rosner method of outlier select can be applied.
+
+Once outliers are selected, they can be stored in the dataset. In most analyses that accept datasets, the user can choose to include or disregard the outlier selections.
+
 ## Database implementation
 
 User defined datasets are stored in the sgn_people.sp_dataset table. The dataset info is stored as a jsonb string.
