@@ -16,8 +16,8 @@ Dataset details can be view on the dataset detail page. In the upper right corne
 
 From the distribution of the phenotypic data, outliers can be selected using several different methods. 
 * A slider allows to exclude data that is a multiple of the standard deviation from the mean or from the median.
-* The outliers can be selected graphically by selecting areas on the graph.
 * The Rosner method of outlier select can be applied.
+* [To Do] The outliers can be selected graphically by selecting areas on the graph.
 
 Once outliers are selected, they can be stored in the dataset. In most analyses that accept datasets, the user can choose to include or disregard the outlier selections.
 
