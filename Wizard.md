@@ -21,7 +21,7 @@ Each dimension of the Wizard can be saved directly into a list. Some tools and B
 
 ## Wizard and Datasets
 
-The Wizard allows the selection to be saved in the database, known as a ```[Dataset](Datasets)```. Datasets are named by the user and may be required in various tools across the Breedbase site to provide the data for the tool to operate on. See the Dataset pages for more information.
+The Wizard allows the selection to be saved in the database, known as a [Dataset](Datasets). Datasets are named by the user and may be required in various tools across the Breedbase site to provide the data for the tool to operate on. See the Dataset pages for more information.
 
 
 
