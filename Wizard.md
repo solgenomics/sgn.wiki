@@ -17,7 +17,7 @@ The Wizard is a d3 application that queries the backend with the help of the ```
 
 ## Wizard and lists
 
-Each dimension of the Wizard can be saved directly into a "[list](Lists)". Some tools and Breedbase require some of the input data to be provided in lists. For example, the trial creation workflow requires a list of accessions. See the List pages for more information.
+Each dimension of the Wizard can be saved directly into a "[list](Lists)". Some tools and Breedbase require some of the input data to be provided in lists. For example, the trial creation workflow requires a list of accessions. See the [List pages](Lists) for more information.
 
 ## Wizard and Datasets
 
