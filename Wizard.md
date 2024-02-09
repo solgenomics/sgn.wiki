@@ -17,11 +17,11 @@ The Wizard is a d3 application that queries the backend with the help of the ```
 
 ## Wizard and lists
 
-Each dimension of the Wizard can be saved directly into a list. Some tools and Breedbase require some of the input data to be provided in lists. For example, the trial creation workflow requires a list of accessions. See the List pages for more information.
+Each dimension of the Wizard can be saved directly into a "[list](Lists)". Some tools and Breedbase require some of the input data to be provided in lists. For example, the trial creation workflow requires a list of accessions. See the List pages for more information.
 
 ## Wizard and Datasets
 
-The Wizard allows the selection to be saved in the database, known as a [Dataset](Datasets). Datasets are named by the user and may be required in various tools across the Breedbase site to provide the data for the tool to operate on. See the Dataset pages for more information.
+The Wizard allows the selection to be saved in the database, known as a "[dataset](Datasets)". Datasets are named by the user and may be required in various tools across the Breedbase site to provide the data for the tool to operate on. See the Dataset pages for more information.
 
 
 
