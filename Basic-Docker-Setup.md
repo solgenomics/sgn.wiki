@@ -1,3 +1,37 @@
 # Overview
 
 The Docker setup is described on the Breedbase Docker Github page, https://github.com/solgenomics/breedbase_dockerfile/.
+
+## Setting up multiple docker systems on one host
+
+To connect a repo to GitHub, the following needs to be in place:
+
+1) generate a public/private keypair:
+
+   ssh-keygen
+
+   name the key according to the repo that you are connecting to,
+   for example, id_rsa_sgn.
+
+2) Add the key info to the config file, approximately like this:
+
+   Host id_rsa_sgn
+       HostName github.com
+       User git
+       IdentityFile ~/.ssh/id_rsa_sgn
+       IdentitiesOnly yes
+
+3) Add the ssh-key command to the .bashrc:
+
+   ssh-add /home/production/.ssh/id_rsa_sgn
+
+4) Clone the repo:
+
+   IMPORTANTLY, the host is now the name you used on the Host line,
+   so to clone this repo, use the following command line:
+
+   git clone id_rsa_sgn:solgenomics/sgn
+
+   (if the repo is on Github.com in the solenomics/sgn folder).
+
+
