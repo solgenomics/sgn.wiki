@@ -33,8 +33,8 @@ name the key according to the repo that you are connecting to, for example, id_r
 IMPORTANTLY, the host is now the name you used on the Host line, so to clone this repo, use the following command line:
 ```
 git clone id_rsa_sgn:solgenomics/sgn
-# if the repo is in the solgenomics/sgn dir
 ```
+(if the repo is in the solgenomics/sgn dir)
 
 
 
