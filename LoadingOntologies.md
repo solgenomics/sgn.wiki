@@ -8,16 +8,7 @@ If a suitable ontology is available, it can be loaded into Breedbase. Currently,
 
 The ontology consists of separate types of terms: traits, methods, scales, and variables. In Breedbase, often only the traits and variables are loaded. The traits are an abstract description of the character under consideration, whereas the variable is combination of a trait, method, and a scale. Variables are the only entities that can have associated measurements. 
 
-The loading script is in the Chado GitHub repo. Before the initial load, an entry has to be made in the cv table in the database:
-
-```
-   breedbase# insert into cv (name, description) values ('cvname', 'cvdescription');
-```
-
-as well as the db table:
-```
-    breedbase# insert into db (name, description) values ('dbname', 'dbdescription');
-```
+When the ```-u``` option is not used, the name and db name of the ontology will be read from the command line and inserted into the database (-n and -s options).
 
 The dbname is often of the form CO_NNN for CropOntology ontologies. The dbname is used as a prefix for the numeric code of the term, such as ```GO:0001234``` or ```CO_332:0063636```. 
 
