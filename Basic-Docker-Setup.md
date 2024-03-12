@@ -9,7 +9,7 @@ To connect to different repos on GitHub, the following needs to be in place for 
 
 1) generate a public/private keypair:
 
-``
+```
    ssh-keygen
 ```
 name the key according to the repo that you are connecting to, for example, id_rsa_sgn.
