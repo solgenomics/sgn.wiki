@@ -13,6 +13,7 @@
 - [Login for BrAPI](BrAPI-login)
 - [Lists](Lists)
 - [Datasets](Datasets)
+- [Database Schema](https://breedbase.org/schemaspy)
 
 ## [Ontologies](Ontologies)
 
