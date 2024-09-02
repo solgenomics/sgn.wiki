@@ -34,8 +34,9 @@ Go to the website of your github repo, choose settings -> Deploy keys -> add. Ad
 
 5) Clone the repo:
 
-IMPORTANTLY, the host is now the name you used on the Host line, so to clone this repo, use the following command line:
 ```
+### IMPORTANTLY, the host is now the name you used on the Host line, so to clone this repo, use the following command line:
+
 git clone id_rsa_sgn:solgenomics/sgn
 ```
 (if the repo is in the solgenomics/sgn dir)
