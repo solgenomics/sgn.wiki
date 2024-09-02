@@ -28,7 +28,11 @@ name the key according to the repo that you are connecting to, for example, id_r
 ```
    ssh-add /home/production/.ssh/id_rsa_sgn
 ```
-4) Clone the repo:
+
+4) Add the key to the github repo in question
+Go to the website of your github repo, choose settings -> Deploy keys -> add. Add the contents of the file ending in .pub .
+
+5) Clone the repo:
 
 IMPORTANTLY, the host is now the name you used on the Host line, so to clone this repo, use the following command line:
 ```
