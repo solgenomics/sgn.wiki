@@ -57,3 +57,34 @@ my $resp = $ua->post(
 };
 ```
 
+
+
+### Multi-object images
+
+Sometimes images contain multiple objects, such as multiple fruits, tissue extracts, roots, etc. that should be analyzed separately.
+
+As a discussion starting point, the workflow could be implemented with the submission of one image, but several images could be returned, along with several scores, as well as a composite score with standard errors; for each returned image, a new tissue sample would have to be created on the fly that is associated with the current observation unit. (Other workflows are possible).
+
+For the submission, the current observation unit should also be submitted.
+
+{
+               'image_name' => 'Sr9GHXyXCN_nrVV13r.JPG',
+               'trait_name' =>  'CBSDpct | CO_334:0002078',
+               'trait_value' => '33.75',
+               'trait_standard_error' => '3.8',
+               
+               results => {
+                  current_observation_unit_name_sample_1 => {
+                     'image_link' => 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
+                     'trait_value' => '32.10',
+                   },
+
+                   current_observation_unit_name_sample_2 => {
+                      ...
+                   },
+                },
+
+};
+
+
+
