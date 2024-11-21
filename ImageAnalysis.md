@@ -74,12 +74,12 @@ For the submission, the current observation unit should also be submitted.
                'trait_standard_error' => '3.8',
                
                results => {
-                  current_observation_unit_name_sample_1 => {
+                  <current_observation_unit_name>_sample_1 => {
                      'image_link' => 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
                      'trait_value' => '32.10',
                    },
 
-                   current_observation_unit_name_sample_2 => {
+                   <current_observation_unit_name>_sample_2 => {
                       ...
                    },
                 },
