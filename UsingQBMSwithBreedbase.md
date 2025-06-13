@@ -12,6 +12,8 @@ install.packages('QBMS', installdeps=true)
 
 ## Querying using QBMS
 
+from the QBMS R-documentation (see https://cran.r-project.org/web/packages/QBMS/vignettes/breedbase_example.html):
+
 ```
 # load the QBMS library
 library(QBMS)
