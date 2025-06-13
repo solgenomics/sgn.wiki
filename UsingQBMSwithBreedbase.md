@@ -1,6 +1,9 @@
 
 ## QBMS installation in R on Debian, Ubuntu, PopOS
 
+The QBMS system needs prerequisites installed on the system, otherwise the R package install will fail.
+
+The prerequisites can be installed using:
 
 ```
 sudo apt-get install libgdal-dev libgeos-dev libproj-dev libtbb-dev libnetcdf-dev
