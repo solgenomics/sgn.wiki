@@ -84,4 +84,6 @@
 
 ## [Troubleshooting](Troubleshooting)
 
+## [Using QBMS with Breedbase] (UsingQBMSwithBreedbase)
+
 
