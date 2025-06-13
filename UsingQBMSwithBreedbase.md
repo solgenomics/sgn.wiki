@@ -3,11 +3,13 @@
 
 The QBMS system needs prerequisites installed on the system, otherwise the R package install will fail.
 
-The prerequisites can be installed using:
+The prerequisites can be installed in the terminal:
 
 ```
 sudo apt-get install libgdal-dev libgeos-dev libproj-dev libtbb-dev libnetcdf-dev
 ```
+
+Then, in R:
 
 ```
 install.packages('QBMS', installdeps=true)
