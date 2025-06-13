@@ -12,7 +12,14 @@ sudo apt-get install libgdal-dev libgeos-dev libproj-dev libtbb-dev libnetcdf-de
 Then, in R:
 
 ```
-install.packages('QBMS', installdeps=true)
+## normally, you would install directly from CRAN:
+##install.packages('QBMS', installdeps=true)
+## but due to an issue you should install from github:
+
+if (!require("remotes")) install.packages("remotes")
+
+remotes::install_github("icarda-git/QBMS")
+
 ```
 
 ## Querying using QBMS
