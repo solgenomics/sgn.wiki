@@ -50,10 +50,10 @@ my $resp = $ua->post(
 
 ```
 {
-               'image_name' => 'Sr9GHXyXCN_nrVV13r.JPG',
-               'trait_value' => '33.75',
-               'image_link' => 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
-               'trait_name' => 'CBSDpct | CO_334:0002078'
+               'image_name' : 'Sr9GHXyXCN_nrVV13r.JPG',
+               'trait_value' : '33.75',
+               'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
+               'trait_name' : 'CBSDpct | CO_334:0002078'
 };
 ```
 
