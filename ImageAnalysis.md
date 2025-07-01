@@ -53,11 +53,80 @@ my $resp = $ua->post(
                'image_name' : 'Sr9GHXyXCN_nrVV13r.JPG',
                'trait_value' : '33.75',
                'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
-               'trait_name' : 'CBSDpct | CO_334:0002078'
+               'trait_name' : 'CBSDpct | CO_334:0002078',
+               'analysis_info': { 
+                    // any keys and values describing the analysis parameters
+               }
 };
 ```
 
+Here is an exmaple response from Makere University's Necrosis analysis service which works with Breedbase. It includes the necessary fields in addition to many more.
 
+```
+{
+    "results": [
+        {
+            "stock_uniquename": "C2_NaCRRI_CET_GWAS_2019_1_1_Root1_image22",
+            "image_description": null,
+            "stock_type_name": "tissue_sample",
+            "project_id": 6492,
+            "image_original_filename": "C2_NaCRRI_CET_GWAS_2019_1_1_Root1_image2_1_2020-10-12-10-21-25",
+            "observations_array": [],
+            "result": {
+                "value": "0.00",
+                "trait_id": 78811,
+                "analyzed_image_id": 58881,
+                "trait": "CBSDpct|CO_334:0002078",
+                "original_image": "https://cassavabase.org/data/images/image_files/be/ab/ee/59/740a92d844ea09cc95bf54bb/C2_NaCRRI_CET_GWAS_2019_1_1_Root1_image2_1_2020-10-12-10-21-25.jpg",
+                "analysis_info": {
+                    "ref-table": "https://virologyj.biomedcentral.com/articles/10.1186/s12985-014-0216-x",
+                    "publications": "https://arxiv.org/abs/2005.03367",
+                    "model-version": "v.3.1",
+                    "data-access": "https://doi.org/10.1016/j.dib.2020.106170",
+                    "parameters": {
+                        "epochs": "217",
+                        "images": "3428",
+                        "batch-size": "4"
+                    },
+                    "info": "Model version 3.1 trained in 12/2022. Image input size changed from 128 to 256 pixels",
+                    "architecture": "Unet-256",
+                    "results": {
+                        "trained": "12/2022",
+                        "IOU": "0.931",
+                        "Dice": "0.964"
+                    }
+                },
+                "image_link": "/data/images/image_files/71/a3/16/65/6357e28131425ad000909af8/imageDnOT.png"
+            },
+            "project_image_type_name": "phenotype_spreadsheet_associated_images",
+            "image_obsolete": 0,
+            "image_file_ext": ".jpg",
+            "project_md_image_id": 8899,
+            "image_name": null,
+            "image_md5sum": "beabee59740a92d844ea09cc95bf54bb",
+            "image_modified_date": "2020-10-17T08:32:05-04:00",
+            "image_id": 13164,
+            "tags_array": [
+                {
+                    "create_date": "2019-10-07T07:51:53.630545-04:00",
+                    "modified_date": "2019-10-07T07:51:53.630545-04:00",
+                    "tag_id": 4,
+                    "sp_person_id": 420,
+                    "obsolete": false,
+                    "description": "Upload phenotype spreadsheet with associated images: phenotype_spreadsheet_associated_images",
+                    "name": "phenotype_spreadsheet_associated_images"
+                }
+            ],
+            "image_username": "michealkanaabi",
+            "stock_id": 2386839,
+            "image_create_date": "2020-10-17T08:32:05-04:00",
+            "image_sp_person_id": 1137,
+            "project_name": "2019_C2_CET_GWAS_Namulonge"
+        }
+    ],
+    "success": 1
+}
+```
 
 ### Multi-object images (Data structure proposal)
 
