@@ -140,10 +140,11 @@ For the RESTful call, the current observation unit name should also be added as 
 {
                'image_name' : 'Sr9GHXyXCN_nrVV13r.JPG',
                'trait_name' :  'CBSDpct | CO_334:0002078',
+               'image_link' :  'http://unet.mcrops.org/api_results/Sr9asdfasdf3r.png',   # The composite of the analyzed image showing identified objects
                
                results : {
                   sample_1 : {
-                     'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
+                     'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',  # the masked image with the analysis marked
                      'trait_value' : '32.10',
                    },
 
