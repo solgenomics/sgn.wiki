@@ -137,6 +137,7 @@ As a discussion starting point, the workflow could be implemented with the submi
 For the RESTful call, the current observation unit name should also be added as a parameter.
 
 ```
+
 {
                'image_name' : 'Sr9GHXyXCN_nrVV13r.JPG',
                'trait_name' :  'CBSDpct | CO_334:0002078',
