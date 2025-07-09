@@ -143,7 +143,7 @@ For the RESTful call, the current observation unit name should also be added as 
                'trait_value' : '33.75',
                'trait_standard_error' : '3.8',
                
-               results => {
+               results : {
                   <current_observation_unit_name>_sample_1 : {
                      'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
                      'trait_value' : '32.10',
