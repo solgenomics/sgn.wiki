@@ -140,16 +140,14 @@ For the RESTful call, the current observation unit name should also be added as 
 {
                'image_name' : 'Sr9GHXyXCN_nrVV13r.JPG',
                'trait_name' :  'CBSDpct | CO_334:0002078',
-               'trait_value' : '33.75',
-               'trait_standard_error' : '3.8',
                
                results : {
-                  <current_observation_unit_name>_sample_1 : {
+                  sample_1 : {
                      'image_link' : 'http://unet.mcrops.org/api_results/Sr9GHXyXCN_nrVV13r.png',
                      'trait_value' : '32.10',
                    },
 
-                   <current_observation_unit_name>_sample_2 : {
+                   sample_2 : {
                       ...
                    },
                 },
