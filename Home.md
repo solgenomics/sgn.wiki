@@ -10,6 +10,7 @@
 ## [Database description](DatabaseDescription)
 
 - [User management](User-Management)
+- [SSO Login](SSOLogin)
 - [Login for BrAPI](BrAPI-login)
 - [Lists](Lists)
 - [Datasets](Datasets)
