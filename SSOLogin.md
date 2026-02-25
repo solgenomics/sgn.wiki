@@ -1,5 +1,6 @@
 # Breedbase SSO Login
 
+```
 <oidc_client>
     # Create OAuth client ID in the cloud console: https://console.cloud.google.com/apis/credentials
     # Authorized JavaScript origins: https://<BREEDBASE DOMAIN>
@@ -14,3 +15,4 @@
     <!-- potentially more OIDC clients here -->
 
 </oidc_client>
+```
