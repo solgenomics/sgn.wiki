@@ -1,6 +1,10 @@
 # Breedbase SSO Login
 
+SSO login can be configured in ```sgn_local.conf``` as follows:
+
 ```
+using_frontend_proxy 1
+
 <oidc_client>
     # Create OAuth client ID in the cloud console: https://console.cloud.google.com/apis/credentials
     # Authorized JavaScript origins: https://<BREEDBASE DOMAIN>
