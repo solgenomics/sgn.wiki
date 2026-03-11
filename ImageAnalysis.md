@@ -157,4 +157,8 @@ For the RESTful call, the current observation unit name should also be added as 
 };
 
 ```
+### Example docker that implements a single trait, multi-image service
 
+```
+docker pull hkmanchi/citrus_multi_object:latest
+```
