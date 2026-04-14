@@ -6,21 +6,15 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 
 
 |key name | explanation | typical values | comments |
-dbhost   localhost
-dbname   fixture
-dbuser   web_usr
-#dbpass   set_this_here
-
+-----------------------------------------------------
+| dbhost  | the host for the database |  localhost  |   |
+| dbname  | the name of the database  |  fixture     |   |
+| dbuser  | web_usr | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
+| dbpass  | XYZ   |  the postgres database password for the dbuser |  | 
 |production_server | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
+| ```rootpath``` | ```/home/production/cxgn/``` |   |   | 
 
 
-#default database connection info
-dbhost   localhost
-dbname   fixture
-dbuser   web_usr
-#dbpass   set_this_here
-
-rootpath /home/vagrant/cxgn
 basepath /home/vagrant/cxgn/sgn
 
 personalized_homepage  1
