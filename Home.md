@@ -7,6 +7,8 @@
 
 ## Database setup
 
+- [Configuration keys in sgn.conf](ConfigurationKeys)
+
 ## [Database description](DatabaseDescription)
 
 - [User management](User-Management)
