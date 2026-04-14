@@ -1,3 +1,5 @@
+
+***
 # Configuration keys
 
 All configuration keys are available in ```sgn.conf``` with their defaults. Do not change any values in that file, as it is git controlled. Instead, change the value in ```sgn_local.conf```, or add the key there with the new value. Values in ```sgn_local.conf``` supersede values specified in ```sgn.conf```. ```sgn_local.conf``` is not controlled in the default git repo.
