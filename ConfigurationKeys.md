@@ -8,7 +8,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 
 
 |key name | explanation | typical values | comments |
------------------------------------------------------
+|----------|------------|----------------|---------------|
 | dbhost  | the host for the database |  localhost  |   |
 | dbname  | the name of the database  |  fixture     |   |
 | dbuser  | web_usr | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
