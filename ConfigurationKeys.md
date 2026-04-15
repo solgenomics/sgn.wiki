@@ -15,25 +15,17 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | dbpass  | XYZ   |  the postgres database password for the dbuser |  | 
 |production_server | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
 | ```rootpath``` | the file path to the cxgn folder  | ```/home/production/cxgn/``` |   |  
-
-
 | ```basepath``` | the file path to the sgn folder  | ```/home/vagrant/cxgn/sgn``` |    |   
-
 | ```personalized_homepage``` |  display the personalized homepage | ```1``` |    |
 | ```show_transplanting_date``` | whether the transplanting date is shown in the trial creation/edit dialogs and trial info |  0 = hide; 1 = show |    |
-
 | ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
 | ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
-
 | ```exclude_phenotype_outliers``` | whether phenotype outliers should be excluded. DEPRECATED |  0 = include; 1 = exclude |  | 
-
-image_analysis_services  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }
-# image_analysis_services { "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }
-
-composable_cvs trait,object,tod,toy,unit,method,experiment_treatment
-composable_cvs_allowed_combinations Agronomic|trait+toy,Metabolic|trait+object+tod+toy+unit+method
-composable_cvterm_delimiter |
-composable_cvterm_format concise
+| ```image_analysis_services``` | the config for automated image analysis services | ```  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }``` | for tests: ```{ "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }``` |   | 
+| ```composable_cvs``` | which CVs can be post composed | ```trait,object,tod,toy,unit,method,experiment_treatment``` |   | 
+| ```composable_cvs_allowed_combinations``` | which combinations of CVs are allowed | ```Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method``` | 
+| ```composable_cvterm_delimiter``` | the delimiter used to separate different cvterms in composed terms | \| |  |
+| ```composable_cvterm_format```    | the composable cvterm format, either concise or |   concise | | 
 composable_variables 1 #display only variable terms in the post composing tool
 composable_tod_root_cvterm "time of day|TIME:0000001"
 composable_toy_root_cvterm "time of year|TIME:0000005"
