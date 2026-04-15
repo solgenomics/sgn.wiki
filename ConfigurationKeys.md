@@ -26,13 +26,13 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```composable_cvs_allowed_combinations``` | which combinations of CVs are allowed | ```Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method``` | 
 | ```composable_cvterm_delimiter``` | the delimiter used to separate different cvterms in composed terms | \| |  |
 | ```composable_cvterm_format```    | the composable cvterm format, either concise or |   concise | | 
-composable_variables 1 #display only variable terms in the post composing tool
-composable_tod_root_cvterm "time of day|TIME:0000001"
-composable_toy_root_cvterm "time of year|TIME:0000005"
-composable_gen_root_cvterm "generation|TIME:0000072"
-composable_evt_root_cvterm "event|TIME:0000477"
-composable_validation_check_name 0
-allow_observation_variable_submission_interface 0
+| ```composable_variables``` | display only variable terms in the post composing tool  |  1  | 
+| ```composable_tod_root_cvterm``` | the root term for the time of day ontology | "time of day\|TIME:0000001" |   |
+| ```composable_toy_root_cvterm```  | the root term for the time of year ontology | "time of year\|TIME:0000005" |  |
+| ```composable_gen_root_cvterm``` | the generation ontology root term | "generation|TIME:0000072" |  |
+| ```composable_evt_root_cvterm``` | the event root term |  "event|TIME:0000477" |
+| ```composable_validation_check_name``` |  | 0 |  |
+| ```allow_observation_variable_submission_interface``` | whether the observation variable submission interface should be displayed | 0 |  |
 trait_ontology_db_name SP
 trait_ontology_cv_name solanaceae_trait
 trait_ontology_cvterm_name Solanaceae trait ontology
