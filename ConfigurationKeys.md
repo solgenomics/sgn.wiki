@@ -32,16 +32,15 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```composable_gen_root_cvterm``` | the generation ontology root term | "generation|TIME:0000072" |  |
 | ```composable_evt_root_cvterm``` | the event root term |  "event|TIME:0000477" |
 | ```composable_validation_check_name``` |  | 0 |  |
-| ```allow_observation_variable_submission_interface``` | whether the observation variable submission interface should be displayed | 0 |  |
-trait_ontology_db_name SP
-trait_ontology_cv_name solanaceae_trait
-trait_ontology_cvterm_name Solanaceae trait ontology
-# For displaying ontologies in Ontology Browser
-onto_root_namespaces  GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), PATO (Phenotype and Trait Ontology), SP (Solanaceae Ontology), UO (Units), CASSTISS (Cass tissues)
-
-allow_trait_edits 1
-allow_treatment_edits 0
-# Marker Metadata Trait Categories
+| ```allow_observation_variable_submission_interface``` | whether the observation variable submission interface should be displayed | ```0``` |  |
+| ```trait_ontology_db_name``` | the db name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```SP``` | | 
+| ```trait_ontology_cv_name``` | the cv name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```solanaceae_trait``` |
+| ```trait_ontology_cvterm_name``` |  the name of the root term of the trait ontology | ```Solanaceae trait ontology```
+| #For displaying ontologies in Ontology Browser ||||
+| ```onto_root_namespaces``` | the db names followed by a description in parentheses for the ontologies to be displayed in the ontology browser |  ```GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), PATO (Phenotype and Trait Ontology), SP (Solanaceae Ontology), UO (Units), CASSTISS (Cass tissues)``` |  |
+| ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
+| ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
+| # Marker Metadata Trait Categories ||||
 # Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata
 marker_metadata_trait_ontology_root
 
