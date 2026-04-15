@@ -14,18 +14,18 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | dbuser  | web_usr | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
 | dbpass  | XYZ   |  the postgres database password for the dbuser |  | 
 |production_server | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
-| ```rootpath``` | ```/home/production/cxgn/``` |   |   | 
+| ```rootpath``` | the file path to the cxgn folder  | ```/home/production/cxgn/``` |   |  
 
 
-basepath /home/vagrant/cxgn/sgn
+| ```basepath``` | the file path to the sgn folder  | ```/home/vagrant/cxgn/sgn``` |    |   
 
-personalized_homepage  1
-show_transplanting_date 0
+| ```personalized_homepage``` |  display the personalized homepage | ```1``` |    |
+| ```show_transplanting_date``` | whether the transplanting date is shown in the trial creation/edit dialogs and trial info |  0 = hide; 1 = show |    |
 
-python_executable /home/vagrant/.virtualenvs/cv/bin/python3.5
-python_executable_maskrcnn_env /home/vagrant/.virtualenvs/cv/bin/python3.5
+| ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
+| ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
 
-exclude_phenotype_outliers 0
+| ```exclude_phenotype_outliers``` | whether phenotype outliers should be excluded. DEPRECATED |  0 = include; 1 = exclude |  | 
 
 image_analysis_services  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }
 # image_analysis_services { "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }
