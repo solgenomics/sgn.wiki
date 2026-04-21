@@ -7,14 +7,14 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 #is this a production server?
 
 
-|key name | explanation | typical values | comments |
+|key name | typical value | explanation | comments |
 |----------|------------|----------------|---------------|
 | # Database connection |||
-| dbhost  | the host for the database |  localhost  |   |
-| dbname  | the name of the database  |  fixture     |   |
-| dbuser  | web_usr | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
-| dbpass  | XYZ   |  the postgres database password for the dbuser |  | 
-|production_server | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
+| ```dbhost```  | ```localhost```|the host for the database |    |
+| ```dbname```  | ```fixture``` | the name of the database  |     |
+| ```dbuser```  | ```web_usr``` | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
+| ```dbpass```  | [REDACTED] |  the postgres database password for the dbuser |  | 
+| ```production_server``` | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
 | ```rootpath``` | the file path to the cxgn folder  | ```/home/production/cxgn/``` |   |  
 | ```basepath``` | the file path to the sgn folder  | ```/home/vagrant/cxgn/sgn``` |    |   
 | ```personalized_homepage``` |  display the personalized homepage | ```1``` |    |
