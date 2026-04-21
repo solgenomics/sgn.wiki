@@ -9,6 +9,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 
 |key name | explanation | typical values | comments |
 |----------|------------|----------------|---------------|
+| # Database connection |||
 | dbhost  | the host for the database |  localhost  |   |
 | dbname  | the name of the database  |  fixture     |   |
 | dbuser  | web_usr | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
@@ -53,36 +54,30 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | user_registration_admin_confirmation_email  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
 | disable_login  | 0 | 0 enables all logins; 1 disables all logins |  | 
 | default_login_janedoe |  0  |  default login enabled |   |
-require_login 0
-
-#### Report parameters
-report_engine phenotype_properties_check
-
-brapi_require_login 1seedlot material type options:
-brapi_observation_units_require_login 1
-brapi_observations_require_login 1
-brapi_post_variables 0
-brapi_put_variables  0
-brapi_images_require_login 1
-brapi_variables_require_login 1
-brapi_lists_require_login 1
-#brapi_default_user admin
-#brapi_default_user_role curator
-# temporary feature flag until breedbase is storing treatments properly through brapi
-brapi_treatments_no_management_factor 1
-brapi_GET any
-brapi_POST submitter,curator
-brapi_PUT submitter,curator
-brapi_OPTIONS any
-brapi_include_CO_xref 1
-brapi_ou_order_plot_num 0
-
-allow_repeat_measures 0
-
-#export trait names as synonyms (1) or the original trait name (0)
-fieldbook_trait_synonym 1
-
-list_trait_require_id 1
+| require_login |  0  | all pages required login if set to 1 |   |
+| # Report parameters ||||
+| report_engine phenotype_properties_check | |  |   |
+| # BrAPI related ||||
+| brapi_require_login  | 1 | if BrAPI calls require login |  | 
+| brapi_observation_units_require_login DEPRECATED | 1 |  |  | 
+| brapi_observations_require_login DEPRECATED | 1  |  |  |
+| brapi_post_variables DEPRECATED | 0 |  |  |
+| brapi_put_variables DEPRECATED | 0 |  |   |
+| brapi_images_require_login DEPRECATED | 1 |  |  |
+| brapi_variables_require_login | DEPRECATED | 1 |  | 
+| brapi_lists_require_login | 1 |  |  |
+| brapi_default_user | admin |  |  |
+| brapi_default_user_role DEPRECATED | curator |  | should use role of actual default user |
+| brapi_treatments_no_management_factor DEPRECATED  | 1 |  | temporary feature flag until breedbase is storing treatments properly through brapi |
+| brapi_GET  DEPRECATED | any |  |  | 
+| brapi_POST  DEPRECATED |  submitter,curator | | |
+| brapi_PUT DEPRECATED | submitter,curator |  |  | 
+| brapi_OPTIONS DEPRECATED | any |  |  |
+| brapi_include_CO_xref  | 1 |  | |
+| brapi_ou_order_plot_num  | 0 |  |  |
+| allow_repeat_measures DEPRECATED| 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
+| fieldbook_trait_synonym | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
+| list_trait_require_id | 1 |  |   | 
 
 # Cluster backend
 backend Slurm
