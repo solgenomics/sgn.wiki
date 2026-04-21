@@ -42,45 +42,43 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
 | ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
 | # Marker Metadata Trait Categories ||||
-
-| marker_metadata_trait_ontology_root |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
-|seedlot_maintenance_event_ontology_root |  |  Seedlot Maintenance Events  |  | 
-| seedlot_maintenance_event_ontology_root  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
-| seedlot_maintenance_info_cvterms |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
-| default_seedlot_material_type seed | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
-| project_name  | SGN | String used on some pages to identify the website |   |
-| user_registration_join_breeding_programs  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
-| user_registration_admin_confirmation  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
-| user_registration_admin_confirmation_email  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
-| disable_login  | 0 | 0 enables all logins; 1 disables all logins |  | 
-| default_login_janedoe |  0  |  default login enabled |   |
-| require_login |  0  | all pages required login if set to 1 |   |
+| ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
+| ```seedlot_maintenance_event_ontology_root``` |  |  Seedlot Maintenance Events  |  | 
+| ```seedlot_maintenance_event_ontology_root```  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
+| ```seedlot_maintenance_info_cvterms``` |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
+| ```default_seedlot_material_type``` | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
+| ```project_name```  | SGN | String used on some pages to identify the website |   |
+| ```user_registration_join_breeding_programs```  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
+| ```user_registration_admin_confirmation```  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
+| ```user_registration_admin_confirmation_email```  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
+| ```disable_login```  | 0 | 0 enables all logins; 1 disables all logins |  | 
+| ```default_login_janedoe``` |  0  |  default login enabled |   |
+| ```require_login``` |  0  | all pages required login if set to 1 |   |
 | # Report parameters ||||
-| report_engine phenotype_properties_check | |  |   |
+| ```report_engine``` | phenotype_properties_check | |  |
 | # BrAPI related ||||
-| brapi_require_login  | 1 | if BrAPI calls require login |  | 
-| brapi_observation_units_require_login DEPRECATED | 1 |  |  | 
-| brapi_observations_require_login DEPRECATED | 1  |  |  |
-| brapi_post_variables DEPRECATED | 0 |  |  |
-| brapi_put_variables DEPRECATED | 0 |  |   |
-| brapi_images_require_login DEPRECATED | 1 |  |  |
-| brapi_variables_require_login | DEPRECATED | 1 |  | 
-| brapi_lists_require_login | 1 |  |  |
-| brapi_default_user | admin |  |  |
-| brapi_default_user_role DEPRECATED | curator |  | should use role of actual default user |
-| brapi_treatments_no_management_factor DEPRECATED  | 1 |  | temporary feature flag until breedbase is storing treatments properly through brapi |
-| brapi_GET  DEPRECATED | any |  |  | 
-| brapi_POST  DEPRECATED |  submitter,curator | | |
-| brapi_PUT DEPRECATED | submitter,curator |  |  | 
-| brapi_OPTIONS DEPRECATED | any |  |  |
-| brapi_include_CO_xref  | 1 |  | |
-| brapi_ou_order_plot_num  | 0 |  |  |
-| allow_repeat_measures DEPRECATED| 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
-| fieldbook_trait_synonym | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
-| list_trait_require_id | 1 |  |   | 
+| ```brapi_require_login```  | 1 | if BrAPI calls require login |  | 
+| ```brapi_observation_units_require_login``` DEPRECATED | 1 |  |  | 
+| ```brapi_observations_require_login``` DEPRECATED | 1  |  |  |
+| ```brapi_post_variables``` DEPRECATED | 0 |  |  |
+| ```brapi_put_variables``` DEPRECATED | 0 |  |   |
+| ```brapi_images_require_login``` DEPRECATED | 1 |  |  |
+| ```brapi_variables_require_login``` | DEPRECATED | 1 |  | 
+| ```brapi_lists_require_login``` | 1 |  |  |
+| ```brapi_default_user``` | admin |  |  |
+| ```brapi_default_user_role``` DEPRECATED | curator |  | should use role of actual default user |
+| ```brapi_treatments_no_management_factor``` DEPRECATED  | 1 |  | temporary feature flag until breedbase is storing treatments properly through brapi |
+| ```brapi_GET```  DEPRECATED | any |  |  | 
+| ```brapi_POST```  DEPRECATED |  submitter,curator | | |
+| ```brapi_PUT``` DEPRECATED | submitter,curator |  |  | 
+| ```brapi_OPTIONS``` DEPRECATED | any |  |  |
+| ```brapi_include_CO_xref```  | 1 |  | |
+| ```brapi_ou_order_plot_num```  | 0 |  |  |
+| ```allow_repeat_measures``` DEPRECATED | 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
+| ```fieldbook_trait_synonym``` | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
+| ```list_trait_require_id``` | 1 |  |   | 
 
-# Cluster backend
-backend Slurm
+| ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
 cache_file_path /home/production/volume/cache
 job_finish_log  /home/production/volume/logs/job_finish.log
 
@@ -95,7 +93,7 @@ preferred_species
 
 # who is the web server user for chowning and emailing.  need to set
 # these manually under Apache mod_perl for example, because the server
-# runs under a different user than when it starts.
+# runs under a different u`ser than when it starts.
 www_user                 __USERNAME__
 www_group                __GROUPNAME__
 
