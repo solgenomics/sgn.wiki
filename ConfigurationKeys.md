@@ -88,7 +88,8 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```show_grafting_interface``` | 0 | show the grafting interface |  | 
 | ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
-| ```dbsearchpath``` | ```sgn``` |  |  | 
+| ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas |
+```  
 dbsearchpath   public
 dbsearchpath   annotation
 dbsearchpath   genomic
@@ -101,7 +102,10 @@ dbsearchpath   tomato_gff
 dbsearchpath   biosource
 dbsearchpath   gem
 dbsearchpath   sgn_people
-
+```
+| 
+| 
+```
 <DatabaseConnection sgn_test>
         #password   set_this_please
         dsn   dbi:Pg:host=localhost;dbname=cxgn
@@ -120,21 +124,17 @@ dbsearchpath   sgn_people
         search_path   gem
 	search_path   sgn_people
 </DatabaseConnection>
-
-### Cview configuration parameters
+``` | The test connection for the testing |  |
+| ```
 <Controller::Cview>
         cview_default_map_id 9
 </Controller::Cview>
-
-##Github access token used for contact form posting of issues
-github_access_token NULL
-
-##NOAA National Climatic Data Center Access token
-noaa_ncdc_access_token NULL
-
-## captcha keys for the production site
-#captcha_private_key  6Lc__9YSAAAAANcTczARhRnZRkKmzWjnhipyqI6f
-#captcha_public_key   6Lc__9YSAAAAAH2ODL2FlR8jKa2Ms9i9d_0ziBWr
+```
+| the Cview config for the default map |  | 
+| ```github_access_token``` | [REDACTED] | Github access token used for contact form posting of issues |  |
+| ```noaa_ncdc_access_token``` | [REDACTED] | NOAA National Climatic Data Center Access token | | 
+| ```captcha_private_key``` | [REDACTED] |  The captcha private key |  | 
+| ```captcha_public_key``` | [REDACTED] |  The captcha public key |   | 
 
 ### backcompat variables for the various static content types
 # relative URL and absolute path for static datasets
