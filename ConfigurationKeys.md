@@ -41,17 +41,12 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
 | ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
 | # Marker Metadata Trait Categories ||||
-# Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata
-marker_metadata_trait_ontology_root
 
-# Seedlot Maintenance Events
-#
-# seedlot_maintenance_event_ontology_root
-# The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values
-# seedlot_maintenance_event_ontology_root SEEDLOT_MAINTENANCE:0000000
-seedlot_maintenance_event_ontology_root
-#
-# seedlot_maintenance_info_cvterms
+| marker_metadata_trait_ontology_root |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
+|seedlot_maintenance_event_ontology_root |  |  Seedlot Maintenance Events  |  | 
+| seedlot_maintenance_event_ontology_root  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
+
+seedlot_maintenance_info_cvterms
 # The cvterm_id(s) of event(s) displayed as seedlot information on the record page
 # seedlot_maintenance_info_cvterms 78211,78168
 seedlot_maintenance_info_cvterms
