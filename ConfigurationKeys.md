@@ -45,28 +45,20 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | marker_metadata_trait_ontology_root |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
 |seedlot_maintenance_event_ontology_root |  |  Seedlot Maintenance Events  |  | 
 | seedlot_maintenance_event_ontology_root  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
-
-seedlot_maintenance_info_cvterms
-# The cvterm_id(s) of event(s) displayed as seedlot information on the record page
-# seedlot_maintenance_info_cvterms 78211,78168
-seedlot_maintenance_info_cvterms
-
-###### seedlot material type options: seed, root, clone, plant, tissue culture or gametophyte
-#default_seedlot_material_type seed
-
-project_name SGN
-
-user_registration_join_breeding_programs 0  # when enabled, a new user can choose which breeding programs to join during registration
-user_registration_admin_confirmation 0      # when enabled, the new user confirmation message will be sent to the address(es) below instead of the user
-user_registration_admin_confirmation_email  # a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled
-disable_login 0
-default_login_janedoe 0
+| seedlot_maintenance_info_cvterms |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
+| default_seedlot_material_type seed | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
+| project_name  | SGN | String used on some pages to identify the website |   |
+| user_registration_join_breeding_programs  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
+| user_registration_admin_confirmation  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
+| user_registration_admin_confirmation_email  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
+| disable_login  | 0 | 0 enables all logins; 1 disables all logins |  | 
+| default_login_janedoe |  0  |  default login enabled |   |
 require_login 0
 
 #### Report parameters
 report_engine phenotype_properties_check
 
-brapi_require_login 1
+brapi_require_login 1seedlot material type options:
 brapi_observation_units_require_login 1
 brapi_observations_require_login 1
 brapi_post_variables 0
