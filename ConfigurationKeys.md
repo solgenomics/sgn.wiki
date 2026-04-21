@@ -81,20 +81,14 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```cache_file``` | _```/home/production/volume/cache``` | file path to cache dir |  | 
 | ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
 | ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
-| ```preferred_species```` | Manihot esculenta | the species that should be preselected in a list of species | |
+| ```preferred_species``` | Manihot esculenta | the species that should be preselected in a list of species | |
 | ```www_user``` | ```www-data```  | who is the web server user for chowning and emailing.  need to set | set to __USERNAME__ for current user 
 | ```www_group```  | ```www-data``` | the group of the webserver process | set to  __GROUPNAME__ for group of executing user | 
-
-# when true, server removes its tempfiles when the app is started
-clear_tempfiles_on_restart  1
-
-show_grafting_interface 0
-graft_separator_string "_on_"
-
-solqtl /export/prod/tmp/solqtl/__USERNAME__
-##### other config variables #####
-
-dbsearchpath   sgn
+| ```clear_tempfiles_on_restart``` | 1 | when true, server removes its tempfiles when the app is started
+| ```show_grafting_interface``` | 0 | show the grafting interface |  | 
+| ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
+| ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
+| ```dbsearchpath``` | ```sgn``` |  |  | 
 dbsearchpath   public
 dbsearchpath   annotation
 dbsearchpath   genomic
