@@ -77,25 +77,13 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```allow_repeat_measures``` DEPRECATED | 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
 | ```fieldbook_trait_synonym``` | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
 | ```list_trait_require_id``` | 1 |  |   | 
-
 | ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
-cache_file_path /home/production/volume/cache
-job_finish_log  /home/production/volume/logs/job_finish.log
-
-# crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam)
-# if yes, provide the name of the variable that is used to score the sex of the plant
-#
-plant_sex_variable_name  "Plant sex estimation 0-4"
-
-# the species that should be preselected in a list of species
-#
-preferred_species
-
-# who is the web server user for chowning and emailing.  need to set
-# these manually under Apache mod_perl for example, because the server
-# runs under a different u`ser than when it starts.
-www_user                 __USERNAME__
-www_group                __GROUPNAME__
+| ```cache_file``` | _```/home/production/volume/cache``` | file path to cache dir |  | 
+| ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
+| ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
+| ```preferred_species```` | Manihot esculenta | the species that should be preselected in a list of species | |
+| ```www_user``` | ```www-data```  | who is the web server user for chowning and emailing.  need to set | set to __USERNAME__ for current user 
+| ```www_group```  | ```www-data``` | the group of the webserver process | set to  __GROUPNAME__ for group of executing user | 
 
 # when true, server removes its tempfiles when the app is started
 clear_tempfiles_on_restart  1
