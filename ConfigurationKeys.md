@@ -88,8 +88,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```show_grafting_interface``` | 0 | show the grafting interface |  | 
 | ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
-| ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas |
-```  
+| ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas |```  
 dbsearchpath   public
 dbsearchpath   annotation
 dbsearchpath   genomic
@@ -102,10 +101,8 @@ dbsearchpath   tomato_gff
 dbsearchpath   biosource
 dbsearchpath   gem
 dbsearchpath   sgn_people
-```
-| 
-| 
-```
+```| 
+| ```
 <DatabaseConnection sgn_test>
         #password   set_this_please
         dsn   dbi:Pg:host=localhost;dbname=cxgn
