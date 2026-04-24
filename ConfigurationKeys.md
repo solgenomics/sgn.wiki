@@ -88,41 +88,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```show_grafting_interface``` | 0 | show the grafting interface |  | 
 | ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
-| ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas |```  
-dbsearchpath   public
-dbsearchpath   annotation
-dbsearchpath   genomic
-dbsearchpath   insitu
-dbsearchpath   metadata
-dbsearchpath   pheno_population
-dbsearchpath   phenome
-dbsearchpath   physical
-dbsearchpath   tomato_gff
-dbsearchpath   biosource
-dbsearchpath   gem
-dbsearchpath   sgn_people
-```| 
-| ```
-<DatabaseConnection sgn_test>
-        #password   set_this_please
-        dsn   dbi:Pg:host=localhost;dbname=cxgn
-        user   postgres
-        search_path   public
-        search_path   sgn
-        search_path   annotation
-        search_path   genomic
-        search_path   insitu
-        search_path   metadata
-        search_path   pheno_population
-        search_path   phenome
-        search_path   physical
-        search_path   tomato_gff
-        search_path   biosource
-        search_path   gem
-	search_path   sgn_people
-</DatabaseConnection>
-``` | The test connection for the testing |  |
-| ```
+| ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas 
 <Controller::Cview>
         cview_default_map_id 9
 </Controller::Cview>
@@ -132,105 +98,44 @@ dbsearchpath   sgn_people
 | ```noaa_ncdc_access_token``` | [REDACTED] | NOAA National Climatic Data Center Access token | | 
 | ```captcha_private_key``` | [REDACTED] |  The captcha private key |  | 
 | ```captcha_public_key``` | [REDACTED] |  The captcha public key |   | 
-
-### backcompat variables for the various static content types
-# relative URL and absolute path for static datasets
-static_datasets_url       /data
-static_datasets_path      /export/prod/public
-
-# relative URL and absoluate path for static site content
-static_content_url        /static_content
-static_content_path       /export/prod/public/sgn_static_content
-homepage_files_dir        /export/prod/public/sgn_static_content/homepage
-
-# this needs to be here rather than in the CGI controller itself to
-# work around a bug in all but the most recent
-# Catalyst::Controller::CGIBin
-<Controller::CGI>
-    cgi_dir   __path_to(cgi-bin)__
-</Controller::CGI>
-
-<Controller::Genomes::Tomato>
-   bac_publish_subdir tomato_genome/bacs
-</Controller::Genomes::Tomato>
-
-<Plugin::SmartURI>
-               disposition host-header   # application-wide
-               uri_class   URI::SmartURI # by default
-</Plugin::SmartURI>
-
-
-<View::Email::ErrorEmail>
-    <default>
-        content_type  text/plain
-        to            sgn-bugs@solgenomics.net
-        from          sgn-bugs@solgenomics.net
-        charset       utf-8
-    </default>
-    dump_skip_class   Catalyst Catalyst::Stats DBIx::Class::Schema DBIx::Class::ResultSet  DBIx::Class::Row  HTML::Mason::Interp
-</View::Email::ErrorEmail>
-
-# should we send emails, if we are a production server? this can be
+| ```static_datasets_url``` | ```/data```  |  relative URL for static datasets |  |
+| ```static_datasets_path``` | ```/export/prod/public``` | absolute path for static datasets |  |
+| ```static_content_url``` | ```/static_content``` | relative URL for static site content  |   | 
+| ```static_content_path``` | ```/export/prod/public/sgn_static_content``` | absolute path for static site content |  |
+| ```homepage_files_dir``` | ```/export/prod/public/sgn_static_content/homepage``` | absoluate path for homepage content |  |
+| # should we send emails, if we are a production server? this can be
 # used to turn off emails if we are being bombarded.
-admin_email              sgn-feedback@solgenomics.net
-feedback_email           sgn-feedback@solgenomics.net
-bugs_email               sgn-bugs@solgenomics.net
-email                    sgn-feedback@solgenomics.net
-contact_form_email	 contactform@solgenomics.net
-cluster_job_email	 cluster-jobs@solgenomics.net
-tokn_email		 scp78@cornell.edu
-disable_emails           0
-
-# External SMTP Server to send emails
-smtp_server
-smtp_layer  ssl
-smtp_auth   AUTO
-smtp_port
-smtp_login
-smtp_pass
-smtp_from
-
-# URL of the canonical, main production site
-main_production_site_url  http://solgenomics.net
-
-#is there a system message text file somewhere we should be displaying?
-system_message_file       __HOME__/system_message.txt
-# defaults to /tmp/<user>/SGN-site
-#tempfiles_base
-
-
-tempfiles_base            ""
-#
-
-# where to run cluster jobs - nothing means "batch" queue
-#web_cluster_queue
-
-
-# where to run cluster jobs
-web_cluster_queue	 batch
-
-
-#is this a mirror of SGN, or the real thing?
-is_mirror                 0
-#
-# how to find cosii_files for markerinfo.pl
-cosii_files               /export/cosii2
-#
-# log files, ABSOLUTE PATHS
-error_log                 /var/log/sgn-site/error.log
-access_log                /var/log/sgn-site/access.log
-rewrite_log               /var/log/sgn-site/rewrite.log
-blast_log                 /export/prod/tmp/blast/blast.log
-image_analysis_log        /tmp/image_analysis.log
-
-#
-# paths to stuff
-hmmsearch_location        hmmsearch
-intron_finder_database    /export/prod/public/intron_finder_database
-#
-trace_path                /export/prod/public/chromatograms
-image_dir                 /images/image_files
-image_path                /export/prod/public/images
+| ```admin_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |  |  
+| ```feedback_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |   |
+| ```bugs_email``` | ```sgn-bugs@solgenomics.net``` | where error messages are being sent to |  | 
+| ```email``` | ```sgn-feedback@solgenomics.net``` |  |   |
+| ```contact_form_email``` | ```contactform@solgenomics.net``` | The email that the contact form uses |  | 
+| ```cluster_job_email``` | ```cluster-jobs@solgenomics.net``` | This may not be used. Check! |  | 
+| ```tokn_email``` | ```scp78@cornell.edu``` | contact email for the tokn sub-site. Review for appropriateness. |  | 
+| ```disable_emails``` | ```0``` | 0 = site does not send emails, 1 = it does |  |
+| ```smtp_server``` |   |  specifies the mail server to be used |   | 
+| ```smtp_layer``` | ```ssl``` | the smtp layer used for communicating the the mail server |  | 
+| ```smtp_auth``` | ```AUTO``` | the authorization used with the mail server |  | 
+| ```smtp_port``` |   | the port used with the mail server |  | 
+| ```smtp_login``` |   | the username associated with the mail server account |  | 
+| ```smtp_pass``` |    | the password associated with the mail server account |   |
+| ```smtp_from``` |     | the from field to be used with messages |  | 
+| ```main_production_site_url``` | ```http://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
+| ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
+| ```tempfiles_base``` |  defaults to /tmp/<user>/SGN-site |  |  | 
+| ```web_cluster_queue``` | ```batch``` | where to run cluster jobs - nothing means "batch" queue |  |
+| ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
+| ```cosii_files``` | ```/export/cosii2``` | where to find cosii_files for markerinfo.pl |  |
+| ```error_log``` | ```/var/log/sgn-site/error.log``` | the location of the error log |  |
+| ```access_log``` | ```/var/log/sgn-site/access.log``` | the location of the access log |  | 
+| ```rewrite_log``` | ```/var/log/sgn-site/rewrite.log``` | the rewrite log. May not be used (Check this) |  | 
+| ```blast_log``` | ```/export/prod/tmp/blast/blast.log``` | the blast log. May not be used (check this) |  | 
+| ```image_analysis_log``` | ```/tmp/image_analysis.log``` | the image analysis log. |  | 
+| ```hmmsearch_location``` | ```hmmsearch``` | location of the hmmsearch tool |  | 
+| ```intron_finder_database``` | ```/export/prod/public/intron_finder_database``` | the location of the intron finder database |  |
+| ```trace_path``` | ```/export/prod/public/chromatograms``` | where the chromatograms are stored (for Sanger sequences) |  | 
+| ```image_dir``` | ```/images/image_files``` | the image subdir |  | 
+| ```image_path``` DEPRECATED | ```/export/prod/public/images``` | This is not used. The image path is constructed from 
 tempfiles_subdir          /static/documents/tempfiles
 submit_dir                /data/shared/submit-uploads
 programs_subdir           /programs
@@ -491,3 +396,29 @@ version_updated 2021-12-23T19:04:41Z
 # </oidc_client>
 root@b8da7160b875:~/cxgn/sgn# 
 
+# this needs to be here rather than in the CGI controller itself to
+# work around a bug in all but the most recent
+# Catalyst::Controller::CGIBin
+<Controller::CGI>
+    cgi_dir   __path_to(cgi-bin)__
+</Controller::CGI>
+
+<Controller::Genomes::Tomato>
+   bac_publish_subdir tomato_genome/bacs
+</Controller::Genomes::Tomato>
+
+<Plugin::SmartURI>
+               disposition host-header   # application-wide
+               uri_class   URI::SmartURI # by default
+</Plugin::SmartURI>
+
+
+<View::Email::ErrorEmail>
+    <default>
+        content_type  text/plain
+        to            sgn-bugs@solgenomics.net
+        from          sgn-bugs@solgenomics.net
+        charset       utf-8
+    </default>
+    dump_skip_class   Catalyst Catalyst::Stats DBIx::Class::Schema DBIx::Class::ResultSet  DBIx::Class::Row  HTML::Mason::Interp
+</View::Email::ErrorEmail>
