@@ -89,10 +89,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
 | ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas 
-<Controller::Cview>
-        cview_default_map_id 9
-</Controller::Cview>
-```
 | the Cview config for the default map |  | 
 | ```github_access_token``` | [REDACTED] | Github access token used for contact form posting of issues |  |
 | ```noaa_ncdc_access_token``` | [REDACTED] | NOAA National Climatic Data Center Access token | | 
@@ -103,8 +99,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```static_content_url``` | ```/static_content``` | relative URL for static site content  |   | 
 | ```static_content_path``` | ```/export/prod/public/sgn_static_content``` | absolute path for static site content |  |
 | ```homepage_files_dir``` | ```/export/prod/public/sgn_static_content/homepage``` | absoluate path for homepage content |  |
-| # should we send emails, if we are a production server? this can be
-# used to turn off emails if we are being bombarded.
 | ```admin_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |  |  
 | ```feedback_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |   |
 | ```bugs_email``` | ```sgn-bugs@solgenomics.net``` | where error messages are being sent to |  | 
@@ -136,30 +130,21 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```trace_path``` | ```/export/prod/public/chromatograms``` | where the chromatograms are stored (for Sanger sequences) |  | 
 | ```image_dir``` | ```/images/image_files``` | the image subdir |  | 
 | ```image_path``` DEPRECATED | ```/export/prod/public/images``` | This is not used. The image path is constructed from 
-tempfiles_subdir          /static/documents/tempfiles
-submit_dir                /data/shared/submit-uploads
-programs_subdir           /programs
-documents_subdir          /documents
-conf_subdir               /conf
-support_data_subdir       /support_data
-#
-#stock tempfiles (for downloading phenotype and genotype raw data)
-stock_tempfiles           /static/documents/tempfiles/stock
-#weblogo tempfiles for motifs finder tools
-
-tmp_weblogo_path          /static/documents/tempfiles/
-tempfiles_base_motifs_finder /home/production/tmp
-cluster_motifs_finder /home/production/cluster/bin
-#
-#currently our cookies encrypt stuff, so this is just a random string to use to do that
-cookie_encryption_key     bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8
-#
-# where the genefamily info is stored
-genefamily_dir            /export/prod/private/genomes/genefamily/
-genefamily_format	  Orthomcl   # or orthofinder
+| ```tempfiles_subdir``` | ```/static/documents/tempfiles``` | the location of the temp dir, relative to the basepath. |  |
+| ```submit_dir``` (DEPRECATED) | ```/data/shared/submit-uploads``` | the submit directory of a deprecated submission system |  | 
+| ```programs_subdir``` | ```/programs``` | relative to basepath, where some home grown executables are located |  | 
+| ```documents_subdir``` | ```/documents``` | relative to basepath, where ```documents``` dir is located. |   | 
+| ```conf_subdir``` (DEPRECATED) | ```/conf``` | old location of a conf dir, replaced by ```sgn.conf``` and ```sgn_local.conf``` |  |
+| ```support_data_subdir``` | ```/support_data``` | where support data is located. Likely deprecated. |  | 
+| ```stock_tempfiles``` | ```/static/documents/tempfiles/stock``` | stock tempfiles (for downloading phenotype and genotype raw data) |   | 
+| ```tmp_weblogo_path``` | ```/static/documents/tempfiles/``` | location of weblogo tempfiles for motifs finder tools |  |
+| ```tempfiles_base_motifs_finder``` | ```/home/production/tmp``` | the temp file dir for the base motifs finder |   | 
+| ```cluster_motifs_finder``` |  ```/home/production/cluster/bin``` |    |    |
+| ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
+| ```genefamily_dir``` | ```/export/prod/private/genomes/genefamily/``` | where the genefamily info is stored |   |
+| ```genefamily_format``` | ```Orthomcl``` | or orthofinder  |   |
 #
 
-##
 # stock properties that should be displayed and allowed to be edited in the "additional information" section and can be used in the accession file upload
 
 editable_stock_props variety,released_variety_name,donor,donor institute,donor PUI,country of origin,state,institute code,institute name,biological status of accession code,notes,accession number,PUI,seed source,type of germplasm storage code,acquisition date,organization,location_code,ploidy_level,genome_structure,ncbi_taxonomy_id,transgenic,introgression_parent,introgression_backcross_parent,introgression_map_version,introgression_chromosome,introgression_start_position_bp,introgression_end_position_bp,number_of_insertions,GenbankRecord
@@ -422,3 +407,9 @@ root@b8da7160b875:~/cxgn/sgn#
     </default>
     dump_skip_class   Catalyst Catalyst::Stats DBIx::Class::Schema DBIx::Class::ResultSet  DBIx::Class::Row  HTML::Mason::Interp
 </View::Email::ErrorEmail>
+
+
+<Controller::Cview>
+        cview_default_map_id 9
+</Controller::Cview>
+```
