@@ -10,7 +10,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 |key name | typical value | explanation | comments |
 |----------|------------|----------------|---------------|
 | Database connection ||     ||
-| ```dbhost```  | ```localhost```|the host for the database |    |
+| ```dbhost```  | ```localhost``` |the host for the database |    |
 | ```dbname```  | ```fixture``` | the name of the database  |     |
 | ```dbuser```  | ```web_usr``` | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
 | ```dbpass```  | [REDACTED] |  the postgres database password for the dbuser |  | 
