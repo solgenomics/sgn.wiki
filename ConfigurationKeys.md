@@ -143,84 +143,33 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
 | ```genefamily_dir``` | ```/export/prod/private/genomes/genefamily/``` | where the genefamily info is stored |   |
 | ```genefamily_format``` | ```Orthomcl``` | or orthofinder  |   |
-#
-
-# stock properties that should be displayed and allowed to be edited in the "additional information" section and can be used in the accession file upload
-
-editable_stock_props variety,released_variety_name,donor,donor institute,donor PUI,country of origin,state,institute code,institute name,biological status of accession code,notes,accession number,PUI,seed source,type of germplasm storage code,acquisition date,organization,location_code,ploidy_level,genome_structure,ncbi_taxonomy_id,transgenic,introgression_parent,introgression_backcross_parent,introgression_map_version,introgression_chromosome,introgression_start_position_bp,introgression_end_position_bp,number_of_insertions,GenbankRecord
-
-
-editable_stock_props_definitions released_variety_name:offical variety name of the accession or stock,location_code:location code(s) for the accession,ploidy:a number(s) indicating the ploidy (e.g. 2 for diploid or 3 for triploid),genome_structure:genome structure(s) for accession which take into account ploidy and ancestral genome info e.g. AAA or AB,variety:variety(s) can be defined as a group of individuals or plants having similar traits that can be reproduced true to type from generation to generation,donor:the accession_name(s) of the donor accession and should be used in conjunction with donor institute and donor PUI,donor institute:the institute(s) of the donor accession(s),donor PUI:the permanent unique identifier(s) of the donor accession,country of origin:the country(s) of origin,state:the state(s) of origin,institute code: the institute code(s) of origin,institute name:the institute name(s) of origin,biological status of accession code:code(s) indicating the state of accession,notes:free text for notes,accession number:accession number(s) for accession from germplasm bank,PUI:permanent unique identifier(s) of the accession,seed source:origin(s) of seed source,type of germplasm storage code:code(s) indicating the type of germplasm storage,acquisition date:date(s) of acquisition YYYYMMDD for accession,transgenic:indicates if accession is transgenic. Please indicate 1 if transgenic and empty if otherwise.,introgression_parent:if the accession you are adding has an introgression that originated from one of the parents you can specify the parent here,introgression_backcross_parent:the backcross parent for introducing an introgression into the accession being added,introgression_map_version:the map version for identifying the start and stop position of the introgression. e.g. AGPv2,introgression_chromosome:the chromosome number that the introgression is on,introgression_start_position_bp:the start position of the introgression in base pairs,introgression_end_position_bp:the end position of the introgression in base pairs,number_of_insertions:number of transgene insertions in a transgenic plant,organization:the name(s) of the organization(s) which use this accession e.g. NARO,IITA
-
-
-editable_vector_props Strain,CloningOrganism,InherentMarker,Backbone,SelectionMarker,CassetteName,VectorType,Gene,Promotors,Terminators,GenbankRecord,PlantAntibioticResistantMarker,BacterialResistantMarker
-
-##
-
-## Cross properties that should be displayed and allowed to be added to crosses on cross detail page.
-## Cross properties for cassavabase
-cross_properties Tag Number,Pollination Date,Number of Bags,Number of Flowers,Number of Fruits,Number of Seeds
-
-##Cross properties for yambase
-##cross_properties Number of Flowers,Pollination Date,Harvest Date,Number of Seeds Harvested,Days to Maturity,Seed Extraction Date,Number of Seeds Extracted,Number of Viable Seeds,Number of Nonviable Seeds, Days from Harvest to Extraction
-
-##Cross properties for musabase
-##cross_properties First Pollination Date,Repeat Pollination Date,Harvest Date,Seed Extraction Date,Number of Seeds Extracted,Embryo Rescue Good Seeds,Embryo Rescue Bad Seeds,Embryo Rescue Total Seeds,Embryo Rescue Date,Subculture Date,Subcultures Count,Subcultures Multiplication Number,Rooting Date,Rooting Plantlet,Germinating After 2 Weeks Date,Active Germinating After 2 Weeks,Germinating Afte 8 Weeks Date,Active Germinating After 8 Weeks,Screenhouse Transfer Date,Hardening Date
-
-
-## Cross additional info
-cross_additional_info female_focus_trait,male_focus_trait,female_source_trial,male_source_trial
-cross_additional_info_header Female Focus Trait,Male Focus Trait,Female Source Trial,Male Source Trial
-
-##
-genotyping_facilities None,Cornell IGD,DArT,Intertek,IBRC Japan,BGI
-##
-##
-sampling_facilities In-lab,Cornell IGD,DArT,Intertek,IBRC Japan,BGI
-##
-
-##
-management_factor_types Fertilizer,Fungicide,Irrigation,Drought,Herbicide,Weeding,Pruning,Hormone treatment,Light treatment
-##
-
-##
-design_types Completely Randomized,Complete Block,Resolvable Row-Column,Doubly-Resolvable Row-Column,Un-Replicated Diagonal Design, Augmented Row-Column,Alpha Lattice,Lattice,Augmented,Modified Augmented Design,Nursery/Greenhouse,Split Plot,Strip Plot,Partially Replicated,Westcott
-##
-
-##
-trial_activities Started Phenotyping, Phenotyping Completed, Data Cleaning Completed, Data Analysis Completed
-##
-
-### properties for ordering system (required 2 sets of order properties: order_properties and order_properties_dialog)
+| ```editable_stock_props``` | ```variety,released_variety_name,donor,donor institute,donor PUI,country of origin,state,institute code,institute name,biological status of accession code,notes,accession number,PUI,seed source,type of germplasm storage code,acquisition,date,organization,location_code,ploidy_level,genome_structure,ncbi_taxonomy_id,transgenic,introgression_parent,introgression_backcross_parent,introgression_map_version,introgression_chromosome,introgression_start_position_bp,introgression_end_position_bp,number_of_insertions,GenbankRecord``` | stock properties that should be displayed and allowed to be edited in the "additional information" section and can be used in the accession file upload |  |
+| ```editable_stock_props_definitions``` | ```released_variety_name:offical variety name of the accession or stock,location_code:location code(s) for the accession,ploidy:a number(s) indicating the ploidy (e.g. 2 for diploid or 3 for triploid),genome_structure:genome structure(s) for accession which take into account ploidy and ancestral genome info e.g. AAA or AB,variety:variety(s) can be defined as a group of individuals or plants having similar traits that can be reproduced true to type from generation to generation,donor:the accession_name(s) of the donor accession and should be used in conjunction with donor institute and donor PUI,donor institute:the institute(s) of the donor accession(s),donor PUI:the permanent unique identifier(s) of the donor accession,country of origin:the country(s) of origin,state:the state(s) of origin,institute code: the institute code(s) of origin,institute name:the institute name(s) of origin,biological status of accession code:code(s) indicating the state of accession,notes:free text for notes,accession number:accession number(s) for accession from germplasm bank,PUI:permanent unique identifier(s) of the accession,seed source:origin(s) of seed source,type of germplasm storage code:code(s) indicating the type of germplasm storage,acquisition date:date(s) of acquisition YYYYMMDD for accession,transgenic:indicates if accession is transgenic. Please indicate 1 if transgenic and empty if otherwise.,introgression_parent:if the accession you are adding has an introgression that originated from one of the parents you can specify the parent here,introgression_backcross_parent:the backcross parent for introducing an introgression into the accession being added,introgression_map_version:the map version for identifying the start and stop position of the introgression. e.g. AGPv2,introgression_chromosome:the chromosome number that the introgression is on,introgression_start_position_bp:the start position of the introgression in base pairs,introgression_end_position_bp:the end position of the introgression in base pairs,number_of_insertions:number of transgene insertions in a transgenic plant,organization:the name(s) of the organization(s) which use this accession e.g. NARO,IITA``` | "additional information" section and can be used in the accession file upload |  |
+| ```editable_vector_props``` | ``` Strain,CloningOrganism,InherentMarker,Backbone,SelectionMarker,CassetteName,VectorType,Gene,Promotors,Terminators,GenbankRecord,PlantAntibioticResistantMarker,BacterialResistantMarker``` | editable vector properties
+| ```cross_properties``` | ```Tag Number,Pollination Date,Number of Bags,Number of Flowers,Number of Fruits,Number of Seeds``` | (cross properties for Cassavabase) | |
+| ```cross_additional_info``` | ```female_focus_trait,male_focus_trait,female_source_trial,male_source_trial``` | cross additional info |   | 
+| ```cross_additional_info_header``` | ```Female Focus Trait,Male Focus Trait,Female Source Trial,Male Source Trial``` | header info |  | 
+| ```genotyping_facilities``` | ```None,Cornell IGD,DArT,Intertek,IBRC Japan,BGI``` | which genotype facilities to show for plate submission |   | 
+| ```sampling_facilities``` | ```In-lab,Cornell IGD,DArT,Intertek,IBRC Japan,BGI``` | sampling facilities to display in genotype submission |   | 
+| ```management_factor_types``` (DEPRECATED) | ```Fertilizer,Fungicide,Irrigation,Drought,Herbicide,Weeding,Pruning,Hormone treatment,Light treatment``` | Note: Use new treatment interface to create management factors |  | 
+| ```design_types``` | ```Completely Randomized,Complete Block,Resolvable Row-Column,Doubly-Resolvable Row-Column,Un-Replicated Diagonal Design, Augmented Row-Column,Alpha Lattice,Lattice,Augmented,Modified Augmented Design,Nursery/Greenhouse,Split Plot,Strip Plot,Partially Replicated,Westcott``` | available design types when creating a trial |  | 
+| ```trial_activities``` | ```Started Phenotyping, Phenotyping Completed, Data Cleaning Completed, Data Analysis Completed``` | possible values for trial activities section |   | 
 ### customized dropdown menu can be included in the order_properties_dialog. Dropdown menu can be linked with each property by using ":"
 ### for example Facility and Experiment Type properties have customized dropdown menu:
-#order_properties Quantity,Facility,Scientist,Required by Date,Experiment Name,Experiment Type
-#order_properties_dialog Quantity,Facility:green house:growth chamber,Scientist,Required by Date,Experiment Name,Experiment Type:seed production:experimentation
-
-###for setting up a single step submission use the following:
-#ordering_type single_step
-##two steps (adding to your cart first) is by default
-
-order_properties Quantity,Comments
-order_properties_dialog Quantity,Comments
-
-##for connecting orders with tracking activity project
-tracking_order_activity 0
-
-##for connecting transformation with tracking activity project
-tracking_transformation 0
-
-tracking_activities subculture_count,rooted_count,hardened_count
-tracking_activities_header Subculture Count,Rooted Count,Hardened Count
-
-tracking_transformation_info coculture_date,number_of_transformants
-tracking_transformation_info_header Co-culture Date, Number of Transformants
-
-tracking_tissue_culture_info subculture_count,rooted_count,hardened_count
-tracking_tissue_culture_info_header Subculture Count,Rooted Count,Hardened Count
-
-##Whether obsoleted accessions are allowed to include in new trials
-allow_obsoleted_accessions 0
+| ```order_properties``` | ```Quantity,Facility,Scientist,Required by Date,Experiment Name,Experiment Type``` | properties for ordering system (required 2 sets of order properties: order_properties and order_properties_dialog) |  | 
+| ```order_properties_dialog``` | ```Quantity,Facility:green house:growth chamber,Scientist,Required by Date,Experiment Name,Experiment Type:seed production:experimentation``` | what's displayed on the order dialog for properties |  | 
+| ```ordering_type``` | ```single_step``` | for setting up a single step submission | the other value, ```two steps``` (adding to your cart first) is the default |  |
+| ```order_properties``` |  ```Quantity,Comments``` |  |   |
+| ```order_properties_dialog``` | ```Quantity,Comments``` |  |   | 
+| ```tracking_order_activity``` | ```0``` | for connecting orders with tracking activity project |   | 
+| ```tracking_transformation``` | ```0``` | for connecting transformation with tracking activity project |   | 
+| ```tracking_activities``` | ```subculture_count,rooted_count,hardened_count``` |  |   |
+| ```tracking_activities_header``` | ```Subculture Count,Rooted Count,Hardened Count``` |  |   |
+| ```tracking_transformation_info``` | ```coculture_date,number_of_transformants``` |  |  |
+| ```tracking_transformation_info_header``` | ```Co-culture Date, Number of Transformants``` |  |   |
+| ```tracking_tissue_culture_info``` | ```subculture_count,rooted_count,hardened_count``` |  |  |
+| ```tracking_tissue_culture_info_header``` | ```Subculture Count,Rooted Count,Hardened Count``` |  |   |
+| ```allow_obsoleted_accessions``` | ```0``` | Whether obsoleted accessions are allowed to include in new trials |  |
 ##
 
 <feature SGN::Feature::FeaturePages>
@@ -413,3 +362,11 @@ root@b8da7160b875:~/cxgn/sgn#
         cview_default_map_id 9
 </Controller::Cview>
 ```
+
+
+##Cross properties for yambase
+##cross_properties Number of Flowers,Pollination Date,Harvest Date,Number of Seeds Harvested,Days to Maturity,Seed Extraction Date,Number of Seeds Extracted,Number of Viable Seeds,Number of Nonviable Seeds, Days from Harvest to Extraction
+
+##Cross properties for musabase
+##cross_properties First Pollination Date,Repeat Pollination Date,Harvest Date,Seed Extraction Date,Number of Seeds Extracted,Embryo Rescue Good Seeds,Embryo Rescue Bad Seeds,Embryo Rescue Total Seeds,Embryo Rescue Date,Subculture Date,Subcultures Count,Subcultures Multiplication Number,Rooting Date,Rooting Plantlet,Germinating After 2 Weeks Date,Active Germinating After 2 Weeks,Germinating Afte 8 Weeks Date,Active Germinating After 8 Weeks,Screenhouse Transfer Date,Hardening Date
+
