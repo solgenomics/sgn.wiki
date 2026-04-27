@@ -179,24 +179,17 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```gbs_temp_data``` | ```/export/prod/public``` | the temp data storage for gbs data (deprecated?) |  | 
 | ```cluster_host``` | ```""``` | the domain name or IP address of the cluster host. Cluster commands will be sent there using an ssh connection, which needs ssh keys to be set up. Empty string denotes execution on the local host. |   | 
 | ```verbose_warnings``` (DEPRECATED) | ```1``` | how verbose we want the warnings to be in the apache error log |   | 
-|||| # Insitu file locations |
+| Insitu file locations |
 | ```insitu_fullsize_dir``` | ```/export/prod/public/images/insitu/processed``` | only used on SGN |  | 
 | ```insitu_fullsize_url``` | ```/export/images/insitu/processed``` | only used on SGN |  | 
-insitu_display_dir        /export/prod/public/images/insitu/display
-insitu_display_url        /export/images/insitu/display
-insitu_input_dir          /export/prod/public/images/insitu/incoming
-#
-#path to our production_ftp site
-ftpsite_root              /export/prod/public
-ftpsite_url               ftp://ftp.solgenomics.net
-#path to the pucebaboon temperature sensor file:
-pucebaboon_file	       /export/prod/public/digitemp.out
-#
-#path for archving uploaded files
-archive_path     /export/prod/sgn_archive
-
-#path for Cache::File system. used by CXGN::Dataset::Cache
-# cache_file_path /export/prod/sgn_cache
+| ```insitu_display_dir```  | ```/export/prod/public/images/insitu/display``` | only used on SGN |  | 
+| ```insitu_display_url``` | ```/export/images/insitu/display``` | only used on SGN |  | 
+| ```insitu_input_dir``` | ```/export/prod/public/images/insitu/incoming``` | only used on SGN |  | 
+| ```ftpsite_root``` | ```/export/prod/public``` | path to production_ftp site |  | 
+| ```ftpsite_url``` | ```ftp://ftp.solgenomics.net``` | url of the ftp site |  | 
+| ```pucebaboon_file``` (DEPRECATED) | ```/export/prod/public/digitemp.out``` | the path to the output of the temp sensor |  | 
+| ```archive_path``` | ```/export/prod/sgn_archive``` | every file uploaded to the site should be path archived in this dir, with the original upload filename concatenated with the current time | |
+| ```cache_file_path``` | ```/export/prod/sgn_cache``` | where cache files can be stored |  | 
 
 #site overall identifier prefix used for site specific data
 #such as stocks, unignes (yet to be implemented) and other datatypes
