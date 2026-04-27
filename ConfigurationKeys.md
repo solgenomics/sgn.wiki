@@ -154,8 +154,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```management_factor_types``` (DEPRECATED) | ```Fertilizer,Fungicide,Irrigation,Drought,Herbicide,Weeding,Pruning,Hormone treatment,Light treatment``` | Note: Use new treatment interface to create management factors |  | 
 | ```design_types``` | ```Completely Randomized,Complete Block,Resolvable Row-Column,Doubly-Resolvable Row-Column,Un-Replicated Diagonal Design, Augmented Row-Column,Alpha Lattice,Lattice,Augmented,Modified Augmented Design,Nursery/Greenhouse,Split Plot,Strip Plot,Partially Replicated,Westcott``` | available design types when creating a trial |  | 
 | ```trial_activities``` | ```Started Phenotyping, Phenotyping Completed, Data Cleaning Completed, Data Analysis Completed``` | possible values for trial activities section |   | 
-### customized dropdown menu can be included in the order_properties_dialog. Dropdown menu can be linked with each property by using ":"
-### for example Facility and Experiment Type properties have customized dropdown menu:
 | ```order_properties``` | ```Quantity,Facility,Scientist,Required by Date,Experiment Name,Experiment Type``` | properties for ordering system (required 2 sets of order properties: order_properties and order_properties_dialog) |  | 
 | ```order_properties_dialog``` | ```Quantity,Facility:green house:growth chamber,Scientist,Required by Date,Experiment Name,Experiment Type:seed production:experimentation``` | what's displayed on the order dialog for properties |  | 
 | ```ordering_type``` | ```single_step``` | for setting up a single step submission | the other value, ```two steps``` (adding to your cart first) is the default |  |
@@ -170,62 +168,20 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```tracking_tissue_culture_info``` | ```subculture_count,rooted_count,hardened_count``` |  |  |
 | ```tracking_tissue_culture_info_header``` | ```Subculture Count,Rooted Count,Hardened Count``` |  |   |
 | ```allow_obsoleted_accessions``` | ```0``` | Whether obsoleted accessions are allowed to include in new trials |  |
-##
-
-<feature SGN::Feature::FeaturePages>
-    enabled      1
-</feature>
-<feature SGN::Feature::LocusPages>
-    enabled      1
-</feature>
-#
-# default GBrowse2 configuration, for a Debian gbrowse2 installation
-<feature SGN::Feature::GBrowse2>
-    enabled      1
-    perl_inc     /usr/local/share/website/gbrowse/lib/perl5
-    tmp_dir      /usr/local/share/website/tmp/gbrowse
-    cgi_url      /gbrowse/bin
-    static_url   /gbrowse/static
-    run_mode     fastcgi
-    cgi_bin      /usr/lib/cgi-bin/gbrowse
-    static_dir   /usr/local/share/website/gbrowse/htdocs
-</feature>
-#
-# default ITAG config
-<feature SGN::Feature::ITAG>
-    enabled         1
-    pipeline_base   /export/shared/tomato_genome/itagpipeline/itag
-    releases_base   /export/prod/private/genomes/solanum_lycopersicum/annotation
-</feature>
-#
-cview_db_backend    cxgn
-
-#how to find blast stuff
-blast_path                ""
-blast_db_path             /export/prod/blast/databases/current
-preselected_blastdb       224
-jbrowse_path              /jbrowse_solgenomics/?data=data/json
-
-# Set the the Blast DB (by species and reference genome) used for getting the marker flanking sequence
-# flanking_sequence_blast_db  Triticum aestivum|RefSeq_v1|4,Triticum durum|Triticum durum|5
-flanking_sequence_blast_db
-
-#bin directory used by cluster nodes
-cluster_shared_bindir /export/prod/bin
-#
-#the shared temp directory used by cluster nodes
-cluster_shared_tempdir    /export/prod/tmp
-gbs_temp_data  /export/prod/public
-
-cluster_host ""
-
-#
-#how verbose we want the warnings to be in the apache error log
-verbose_warnings          1
-#
-# Insitu file locations
-insitu_fullsize_dir       /export/prod/public/images/insitu/processed
-insitu_fullsize_url       /export/images/insitu/processed
+| ```cview_db_backend``` | ```cxgn``` | ```cassava``` is the other possible value |  | 
+| ```blast_path``` | "" | empty string for blast executable in $PATH |  |
+| ```blast_db_path``` | ```/export/prod/blast/databases/current``` | where the blast databases are located |  | 
+| ```preselected_blastdb``` | ```224``` | the blast_db_id of the preselected blast database when opening the tools/blast page |
+| ```jbrowse_path``` | ```/jbrowse_solgenomics/?data=data/json``` | where to forward for jbrowse | this is mostly handled by nginx |
+| ```flanking_sequence_blast_db``` | ```Triticum aestivum|RefSeq_v1|4,Triticum durum|Triticum durum|5``` | the location of the flanking sequence blast dbs | |
+| ```cluster_shared_bindir``` | ```/export/prod/bin``` | the bin directory shared between cluster nodes |   | 
+| ```cluster_shared_tempdir``` | ```/export/prod/tmp``` | the tmp directory shared between cluster nodes |  | 
+| ```gbs_temp_data``` | ```/export/prod/public``` | the temp data storage for gbs data (deprecated?) |  | 
+| ```cluster_host``` | ```""``` | the domain name or IP address of the cluster host. Cluster commands will be sent there using an ssh connection, which needs ssh keys to be set up. Empty string denotes execution on the local host. |   | 
+| ```verbose_warnings``` (DEPRECATED) | ```1``` | how verbose we want the warnings to be in the apache error log |   | 
+|||| # Insitu file locations |
+| ```insitu_fullsize_dir``` | ```/export/prod/public/images/insitu/processed``` | only used on SGN |  | 
+| ```insitu_fullsize_url``` | ```/export/images/insitu/processed``` | only used on SGN |  | 
 insitu_display_dir        /export/prod/public/images/insitu/display
 insitu_display_url        /export/images/insitu/display
 insitu_input_dir          /export/prod/public/images/insitu/incoming
@@ -362,7 +318,44 @@ root@b8da7160b875:~/cxgn/sgn#
         cview_default_map_id 9
 </Controller::Cview>
 ```
+<feature SGN::Feature::FeaturePages>
+    enabled      1
+</feature>
+<feature SGN::Feature::LocusPages>
+    enabled      1
+</feature>
+#
+# default GBrowse2 conf##
 
+<feature SGN::Feature::FeaturePages>
+    enabled      1
+</feature>
+<feature SGN::Feature::LocusPages>
+    enabled      1
+</feature>
+#
+# default GBrowse2 configuration, for a Debian gbrowse2 installation
+<feature SGN::Feature::GBrowse2>
+    enabled      1
+    periguration, for a Debian gbrowse2 installation
+<feature SGN::Feature::GBrowse2>
+    enabled      1
+    perl_inc     /usr/local/share/website/gbrowse/lib/perl5
+    tmp_dir      /usr/local/share/website/tmp/gbrowse
+    cgi_url      /gbrowse/bin
+    static_url   /gbrowse/static
+    run_mode     fastcgi
+    cgi_bin      /usr/lib/cgi-bin/gbrowse
+    static_dir   /usr/local/share/website/gbrowse/htdocs
+</feature>
+#
+# default ITAG config
+<feature SGN::Feature::ITAG>
+    enabled         1
+    pipeline_base   /export/shared/tomato_genome/itagpipeline/itag
+    releases_base   /export/prod/private/genomes/solanum_lycopersicum/annotation
+</feature>
+#
 
 ##Cross properties for yambase
 ##cross_properties Number of Flowers,Pollination Date,Harvest Date,Number of Seeds Harvested,Days to Maturity,Seed Extraction Date,Number of Seeds Extracted,Number of Viable Seeds,Number of Nonviable Seeds, Days from Harvest to Extraction
