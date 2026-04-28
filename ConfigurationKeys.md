@@ -218,35 +218,18 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```odk_phenotyping_data_service_password``` | ```SMAPPASS``` |  |  | 
 | ```crontab_file``` | ```NULL``` |  |   |
 | ```crontab_log_filepath``` | ```NULL``` |  |   |
-
-#Transcriptomics protocol options
-library_method_options 3RNA-Seq, Small RNA-seq, Poly(A)-Enriched Methods (mRNA-Seq), Total RNA-Seq (ribo-depleted), Single-Cell RNA-Seq (scRNA-Seq), Iso-Seq, Spatial Transcriptomics , Extracellular RNA-Seq
+| ```library_method_options``` | ```3RNA-Seq, Small RNA-seq, Poly(A)-Enriched Methods (mRNA-Seq), Total RNA-Seq (ribo-depleted), Single-Cell RNA-Seq (scRNA-Seq), Iso-Seq, Spatial Transcriptomics , Extracellular RNA-Seq
 instrument_model_options NovaSeq X Plus, NovaSeq X, NovaSeq 6000, NextSeq 2000, NextSeq 1000, NextSeq 500, NextSeq 550, MiSeq, HiSeq 2500, HiSeq 3000/4000, HiSeq X, Sequel IIe, REvio, PacBio RSII, PromethION 48, PromethION 24, GridION X5, MinION Mk1C, MinION Mk1B,Flongle, Chromium iX, Chromium X, Visium, DNBSEQ-T7, DNBSEQ-G400 (MGISEQ-2000), DNBSEQ-G50 (MGISEQ-200), Evercode, GEXSCOPE, Ion Proton, Ion S5, Ion S5 XL
 layout_options Single-end, Paired-end, mate-paire, single-molecule, single-cell, long-read, exon capture
 mapping_software_options HISAT2, STAR, TopHat2, Bowtie2, Subjunc, GATK, MapSplice
 sequencing_platform_options Illumina, PacBio, Oxford Nanopore Technologies, 10C genomics Chromium, BGI/MGI, Element Biosciences (AVITI), Parse Biiosciences(Evercode), Singleron (GEXSCOPE), Slide-seq, MERFISH/seqFISH, Thermo Fisher Ion Torrent , BGI Small RNA-`seq,
-na_extraction_method_options RNeasy Mini Kit, RNeasy Plus Mini Kit, RNeasy Plant Mini Kit, Thermo Fisher GeneJET RNA Purification Kit, TRIzol (Invitrogen), Zymo Quick-RNA Plant Kit, Zymo Quick-RNA Fungal/Bacterial Kit, Nucleospin RNA Plant Kit, Biozym RNAprep Plant Kit, CTAB Method, LiCl Method, TRIzol, Dynabeads mRNA DIRECT Kit , Dynabeads mRNA Purification Kit, Beckman Coulter Agencourt RNAClean XP Kit, Nucleospin RNA Kit
-
-
-#Authorized Clients for SSO
-
-authorized_clients_JSON {"TEST://":"TEST","fieldbook://":"Field Book App","https://apps.cipotato.org/hidap_sbase/":"HIDAP","https://phenoapps.org/field-book":"Field Book App","https://fieldbook.phenoapps.org/": "Field Book App","https://phenoapps.org/coordinate":"Coordinate App","https://phenoapps.org/intercross":"Intercross App","https://snpsnapp.breedbase.org":"snpsnapp","https://climmob.net":"ClimMob", "https://synonyms.triticeaetoolbox.org":"BrAPI Synonym Search Tool"}
-
-simsearch_datadir /home/production/simsearch_data
-
-version sgn-311.0-236
-version_updated 2021-12-23T19:04:41Z
-
-# <oidc_client>
-#     # Create OAuth client ID in the cloud console: https://console.cloud.google.com/apis/credentials
-#     # Authorized JavaScript origins: https://<BREEDBASE DOMAIN>
-#     # Authorized redirect URIs: https://<BREEDBASE DOMAIN>/authenticate/oidc/google/callback
-#     <google>
-#         client_id         <YOUR CLIENT_ID HERE>.apps.googleusercontent.com             # [REQUIRED] Client ID in google (XXX.apps.googleusercontent.com)
-#         client_secret     <YOUR CLIENT_SECRET HERE>                                    # [REQUIRED] Client Secret in google
-#         well_known_url    https://accounts.google.com/.well-known/openid-configuration # [REQUIRED] Well Known Configuration
-#         auto_provision    0                                                            # [OPTIONAL] If email does not exist in database, don't create new user
-#     </google>
+na_extraction_method_options RNeasy Mini Kit, RNeasy Plus Mini Kit, RNeasy Plant Mini Kit, Thermo Fisher GeneJET RNA Purification Kit, TRIzol (Invitrogen), Zymo Quick-RNA Plant Kit, Zymo Quick-RNA Fungal/Bacterial Kit, Nucleospin RNA Plant Kit, Biozym RNAprep Plant Kit, CTAB Method, LiCl Method, TRIzol, Dynabeads mRNA DIRECT Kit , Dynabeads mRNA Purification Kit, Beckman Coulter Agencourt RNAClean XP Kit, Nucleospin RNA Kit``` | Transcriptomics protocol options |  |
+| ```authorized_clients_JSON``` |  ```{"TEST://":"TEST","fieldbook://":"Field Book App","https://apps.cipotato.org/hidap_sbase/":"HIDAP","https://phenoapps.org/field-book":"Field Book App","https://fieldbook.phenoapps.org/": "Field Book App","https://phenoapps.org/coordinate":"Coordinate App","https://phenoapps.org/intercross":"Intercross App","https://snpsnapp.breedbase.org":"snpsnapp","https://climmob.net":"ClimMob", "https://synonyms.triticeaetoolbox.org":"BrAPI Synonym Search Tool"}``` | authorized clients for SSO |  |
+| ```simsearch_datadir``` | ```/home/production/simsearch_data``` | data dir for the simsearch tool |  |
+| ```version``` (DEPRECATED) | ```sgn-311.0-236``` | the version string of the software  |  |
+| ```version_updated``` | ```2021-12-23T19:04:41Z``` | the last update date``` |  | 
+| OIDC Client Configuration | ```<oidc_client>\n#Create OAuth client ID in the cloud console: https://console.cloud.google.com/apis/credentials\n#Authorized JavaScript origins: https://<BREEDBASE DOMAIN>\n# Authorized redirect URIs: https://<BREEDBASE DOMAIN>/authenticate/oidc/google/callback\n<google>\nclient_id         <YOUR CLIENT_ID HERE>.apps.googleusercontent.com ([REQUIRED] Client ID in google (XXX.apps.googleusercontent.com)\nclient_secret <YOUR CLIENT_SECRET HERE>  [REQUIRED] Client Secret in google\nwell_known_url    https://accounts.google.com/.well-known/openid-configuration # [REQUIRED] Well Known Configuration\nauto_provision    0  email does not exist in database, don't create new user\n</google>
+|  |  |
 #
 #     <keycloak>
 #         client_id              <KEYCLOAK CLIENT ID>                                                            # [REQUIRED] Client ID in keycloak
