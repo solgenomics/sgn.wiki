@@ -190,62 +190,41 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```pucebaboon_file``` (DEPRECATED) | ```/export/prod/public/digitemp.out``` | the path to the output of the temp sensor |  | 
 | ```archive_path``` | ```/export/prod/sgn_archive``` | every file uploaded to the site should be path archived in this dir, with the original upload filename concatenated with the current time | |
 | ```cache_file_path``` | ```/export/prod/sgn_cache``` | where cache files can be stored |  | 
-
-#site overall identifier prefix used for site specific data
-#such as stocks, unignes (yet to be implemented) and other datatypes
-#for example, uploading barcode phenotyping data will not work without this key (see L<CXGN::Stock::StockBarcode> )
-identifier_prefix   SGN
-
-#default genotyping protocol to use:
-default_genotyping_protocol undefined(set this in sgn_local.conf)
-
-genotyping_server_host NULL
-genotyping_server_username NULL
-genotyping_server_password NULL
-genotyping_server_token NULL
-
-#HIDAP Shiny Server Support
-hidap_enabled    0
-
-#BrAPI params
-supportedCrop    Cassava
-
-#Expression Atlas Connection
-has_expression_atlas    0
-expression_atlas_url	0
-
-#Sampling trial tissue types
-sample_tissue_types leaf,root,stem,seed,fruit,tuber
-
-#Homepage controller customization
-homepage_display_phenotype_uploads 0
-
-## banana ordering system
-ordering_service_name NULL
-ordering_service_url https://ona.io
-ordering_service_username ONAUSER
-ordering_service_password ONAPASS
-
-#ODK Services
-odk_crossing_data_service_name NULL
-odk_crossing_data_service_url https://ona.io
-odk_crossing_data_service_username ONAUSER
-odk_crossing_data_service_password ONAPASS
-odk_crossing_data_test_form_name NULL
-odk_crossing_data_separate_wishlist_by_location 0
-odk_phenotyping_data_service_name NULL
-odk_phenotyping_data_service_url https://bio.smap.com.au
-odk_phenotyping_data_service_username SMAPUSER
-odk_phenotyping_data_service_password SMAPPASS
-crontab_file NULL
-crontab_log_filepath NULL
+| ```identifier_prefix``` | ```SGN``` | a prefix that is appended to certain identifiers |  |
+| ```default_genotyping_protocol``` | ```undefined``` | the name of the default genotyping protocol to use |  |
+| ```genotyping_server_host``` (DEPRECATED) | NULL |  |   |
+| ```genotyping_server_username``` (DEPRECATED) | NULL |  |   |
+| ```genotyping_server_password``` | NULL |  |  |
+| ```genotyping_server_token``` | NULL |  |  |
+| ```hidap_enabled``` | ```0``` | HIDAP Shiny Server Support (is this for Musabase?) |  |
+| ```supportedCrop``` | ```Cassava``` | the supported crop, can be a comma separated list |  |
+| ```has_expression_atlas``` | ```0``` | whether this instance has a companion expression atlas |  |
+| ```expression_atlas_url``` | ```0``` | the URL of the companion expression atlas |  |
+| ```sample_tissue_types``` | ```leaf,root,stem,seed,fruit,tuber``` | comma separated list of sample tissue types in sampling trials |   |
+| ```homepage_display_phenotype_uploads``` (DEPRECATED) | ```0``` | whether to show the recent phenotype uploads |  |
+| ```ordering_service_name``` | NULL | banana ordering system |  |
+| ```ordering_service_url``` | ```https://ona.io``` | the ordering URL |  | 
+| ```ordering_service_username``` | ```ONAUSER``` | |  | 
+| ```ordering_service_password``` | ```ONAPASS``` |  |  |
+| ```odk_crossing_data_service_name``` | NULL |  |  |
+| ```odk_crossing_data_service_url``` | ```https://ona.io``` |   |  |
+| ```odk_crossing_data_service_username``` | ```ONAUSER``` |  |  |
+| ```odk_crossing_data_service_password``` | ```ONAPASS``` |  |  |
+| ```odk_crossing_data_test_form_name``` | ```NULL``` |  |  |
+| ```odk_crossing_data_separate_wishlist_by_location``` | ```0``` |  |  |
+| ```odk_phenotyping_data_service_name``` | ```NULL``` |  |   |
+| ```odk_phenotyping_data_service_url``` | ```https://bio.smap.com.au``` |  |  |
+| ```odk_phenotyping_data_service_username``` | ```SMAPUSER``` |  |  |
+| ```odk_phenotyping_data_service_password``` | ```SMAPPASS``` |  |  | 
+| ```crontab_file``` | ```NULL``` |  |   |
+| ```crontab_log_filepath``` | ```NULL``` |  |   |
 
 #Transcriptomics protocol options
 library_method_options 3RNA-Seq, Small RNA-seq, Poly(A)-Enriched Methods (mRNA-Seq), Total RNA-Seq (ribo-depleted), Single-Cell RNA-Seq (scRNA-Seq), Iso-Seq, Spatial Transcriptomics , Extracellular RNA-Seq
 instrument_model_options NovaSeq X Plus, NovaSeq X, NovaSeq 6000, NextSeq 2000, NextSeq 1000, NextSeq 500, NextSeq 550, MiSeq, HiSeq 2500, HiSeq 3000/4000, HiSeq X, Sequel IIe, REvio, PacBio RSII, PromethION 48, PromethION 24, GridION X5, MinION Mk1C, MinION Mk1B,Flongle, Chromium iX, Chromium X, Visium, DNBSEQ-T7, DNBSEQ-G400 (MGISEQ-2000), DNBSEQ-G50 (MGISEQ-200), Evercode, GEXSCOPE, Ion Proton, Ion S5, Ion S5 XL
 layout_options Single-end, Paired-end, mate-paire, single-molecule, single-cell, long-read, exon capture
 mapping_software_options HISAT2, STAR, TopHat2, Bowtie2, Subjunc, GATK, MapSplice
-sequencing_platform_options Illumina, PacBio, Oxford Nanopore Technologies, 10C genomics Chromium, BGI/MGI, Element Biosciences (AVITI), Parse Biiosciences(Evercode), Singleron (GEXSCOPE), Slide-seq, MERFISH/seqFISH, Thermo Fisher Ion Torrent , BGI Small RNA-seq,
+sequencing_platform_options Illumina, PacBio, Oxford Nanopore Technologies, 10C genomics Chromium, BGI/MGI, Element Biosciences (AVITI), Parse Biiosciences(Evercode), Singleron (GEXSCOPE), Slide-seq, MERFISH/seqFISH, Thermo Fisher Ion Torrent , BGI Small RNA-`seq,
 na_extraction_method_options RNeasy Mini Kit, RNeasy Plus Mini Kit, RNeasy Plant Mini Kit, Thermo Fisher GeneJET RNA Purification Kit, TRIzol (Invitrogen), Zymo Quick-RNA Plant Kit, Zymo Quick-RNA Fungal/Bacterial Kit, Nucleospin RNA Plant Kit, Biozym RNAprep Plant Kit, CTAB Method, LiCl Method, TRIzol, Dynabeads mRNA DIRECT Kit , Dynabeads mRNA Purification Kit, Beckman Coulter Agencourt RNAClean XP Kit, Nucleospin RNA Kit
 
 
