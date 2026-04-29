@@ -20,7 +20,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | Basic Website Configuration |
 | ```production_server``` | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
 | ```project_name```  | SGN | String used on some pages to identify the website |   |
-| ```main_production_site_url``` | ```http://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
+| ```main_production_site_url``` | ```https://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
 | ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
 | ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
 | ```preferred_species``` | Manihot esculenta | the species that should be preselected in a list of species | |
