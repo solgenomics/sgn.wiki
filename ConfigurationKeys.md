@@ -23,6 +23,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```main_production_site_url``` | ```http://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
 | ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
 | ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
+| ```preferred_species``` | Manihot esculenta | the species that should be preselected in a list of species | |
 | Logins |
 | ```user_registration_join_breeding_programs```  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
 | ```user_registration_admin_confirmation```  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
@@ -30,7 +31,9 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```disable_login```  | 0 | 0 enables all logins; 1 disables all logins |  | 
 | ```default_login_janedoe``` |  0  |  default login enabled |   |
 | ```require_login``` |  0  | all pages required login if set to 1 |   |
-| File system config |
+| File System and Process Configuration |
+| ```www_user``` | ```www-data```  | who is the web server user for chowning and emailing.  need to set | set to __USERNAME__ for current user 
+| ```www_group```  | ```www-data``` | the group of the webserver process | set to  __GROUPNAME__ for group of executing user | 
 | ```error_log``` | ```/var/log/sgn-site/error.log``` | the location of the error log |  |
 | ```access_log``` | ```/var/log/sgn-site/access.log``` | the location of the access log |  | 
 | ```rewrite_log``` | ```/var/log/sgn-site/rewrite.log``` | the rewrite log. May not be used (Check this) |  | 
@@ -64,9 +67,14 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```genefamily_dir``` | ```/export/prod/private/genomes/genefamily/``` | where the genefamily info is stored |   |
 | ```genefamily_format``` | ```Orthomcl``` | or orthofinder  |   |
 | Trait and Variable Configuration |
+| ```onto_root_namespaces``` | the db names followed by a description in parentheses for the ontologies to be displayed in the ontology browser |  ```GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), PATO (Phenotype and Trait Ontology), SP (Solanaceae Ontology), UO (Units), CASSTISS (Cass tissues)``` |  |
+| ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
+| ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
 | ```allow_repeat_measures``` DEPRECATED | 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
 | ```fieldbook_trait_synonym``` | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
 | ```list_trait_require_id``` | 1 |  |   | 
+| ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
+| ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
 | Post Composing Configuration |
 | ```composable_cvs``` | which CVs can be post composed | ```trait,object,tod,toy,unit,method,experiment_treatment``` |   | 
 | ```composable_cvs_allowed_combinations``` | which combinations of CVs are allowed | ```Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method``` | 
@@ -83,9 +91,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```trait_ontology_cv_name``` | the cv name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```solanaceae_trait``` |
 | ```trait_ontology_cvterm_name``` |  the name of the root term of the trait ontology | ```Solanaceae trait ontology```
 | #For displaying ontologies in Ontology Browser ||||
-| ```onto_root_namespaces``` | the db names followed by a description in parentheses for the ontologies to be displayed in the ontology browser |  ```GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), PATO (Phenotype and Trait Ontology), SP (Solanaceae Ontology), UO (Units), CASSTISS (Cass tissues)``` |  |
-| ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
-| ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
+
 | BrAPI configuration |
 | ```brapi_require_login```  | 1 | if BrAPI calls require login |  | 
 | ```brapi_observation_units_require_login``` DEPRECATED | 1 |  |  | 
@@ -104,36 +110,34 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```brapi_OPTIONS``` DEPRECATED | any |  |  |
 | ```brapi_include_CO_xref```  | 1 |  | |
 | ```brapi_ou_order_plot_num```  | 0 |  |  |
-
-
-
+| Encryption Key Configuration |
 | ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
-| ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
-| ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
+| Analysis and Cluster Configuration |
+| ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
+| ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
 | ```exclude_phenotype_outliers``` | whether phenotype outliers should be excluded. DEPRECATED |  0 = include; 1 = exclude |  | 
 | ```image_analysis_services``` | the config for automated image analysis services | ```  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }``` | for tests: ```{ "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }``` |   | 
-
+| ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
+| ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
+| Trial Configuration |
 | ```show_transplanting_date``` | whether the transplanting date is shown in the trial creation/edit dialogs and trial info |  0 = hide; 1 = show |    |
-| Marker Metadata Trait Categories |
-| ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
+| ```show_grafting_interface``` | 0 | show the grafting interface |  | 
+| ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
+| Seedlot Configuration |
 | ```seedlot_maintenance_event_ontology_root``` |  |  Seedlot Maintenance Events  |  | 
 | ```seedlot_maintenance_event_ontology_root```  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
 | ```seedlot_maintenance_info_cvterms``` |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
 | ```default_seedlot_material_type``` | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
-| # Report parameters ||||
+| Report parameters |
 | ```report_engine``` | phenotype_properties_check | |  |
 
 
 
-| ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
 
-| ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
-| ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
-| ```preferred_species``` | Manihot esculenta | the species that should be preselected in a list of species | |
-| ```www_user``` | ```www-data```  | who is the web server user for chowning and emailing.  need to set | set to __USERNAME__ for current user 
-| ```www_group```  | ```www-data``` | the group of the webserver process | set to  __GROUPNAME__ for group of executing user | 
-| ```show_grafting_interface``` | 0 | show the grafting interface |  | 
-| ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
+
+
+
+
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
 | ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas 
 | the Cview config for the default map |  | 
