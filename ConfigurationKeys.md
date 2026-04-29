@@ -209,7 +209,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```ftpsite_root``` | ```/export/prod/public``` | path to production_ftp site |  | 
 | ```ftpsite_url``` | ```ftp://ftp.solgenomics.net``` | url of the ftp site |  | 
 | ```pucebaboon_file``` (DEPRECATED) | ```/export/prod/public/digitemp.out``` | the path to the output of the temp sensor |  | 
-
 | ```identifier_prefix``` | ```SGN``` | a prefix that is appended to certain identifiers |  |
 | ```default_genotyping_protocol``` | ```undefined``` | the name of the default genotyping protocol to use |  |
 | ```genotyping_server_host``` (DEPRECATED) | NULL |  |   |
