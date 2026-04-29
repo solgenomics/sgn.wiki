@@ -91,7 +91,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```trait_ontology_cv_name``` | the cv name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```solanaceae_trait``` |
 | ```trait_ontology_cvterm_name``` |  the name of the root term of the trait ontology | ```Solanaceae trait ontology```
 | #For displaying ontologies in Ontology Browser ||||
-
 | BrAPI configuration |
 | ```brapi_require_login```  | 1 | if BrAPI calls require login |  | 
 | ```brapi_observation_units_require_login``` DEPRECATED | 1 |  |  | 
@@ -130,14 +129,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```default_seedlot_material_type``` | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
 | Report parameters |
 | ```report_engine``` | phenotype_properties_check | |  |
-
-
-
-
-
-
-
-
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
 | ```dbsearchpath``` | ```sgn``` | the search path that will be set in the database. Can be repeated for specifying several schemas 
 | the Cview config for the default map |  | 
@@ -145,7 +136,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```noaa_ncdc_access_token``` | [REDACTED] | NOAA National Climatic Data Center Access token | | 
 | ```captcha_private_key``` | [REDACTED] |  The captcha private key |  | 
 | ```captcha_public_key``` | [REDACTED] |  The captcha public key |   | 
-
 | ```admin_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |  |  
 | ```feedback_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |   |
 | ```bugs_email``` | ```sgn-bugs@solgenomics.net``` | where error messages are being sent to |  | 
@@ -163,7 +153,6 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```smtp_from``` |     | the from field to be used with messages |  | 
 | ```tempfiles_base``` |  defaults to /tmp/<user>/SGN-site |  |  | 
 | ```web_cluster_queue``` | ```batch``` | where to run cluster jobs - nothing means "batch" queue |  |
-
 | ```editable_stock_props``` | ```variety,released_variety_name,donor,donor institute,donor PUI,country of origin,state,institute code,institute name,biological status of accession code,notes,accession number,PUI,seed source,type of germplasm storage code,acquisition,date,organization,location_code,ploidy_level,genome_structure,ncbi_taxonomy_id,transgenic,introgression_parent,introgression_backcross_parent,introgression_map_version,introgression_chromosome,introgression_start_position_bp,introgression_end_position_bp,number_of_insertions,GenbankRecord``` | stock properties that should be displayed and allowed to be edited in the "additional information" section and can be used in the accession file upload |  |
 | ```editable_stock_props_definitions``` | ```released_variety_name:offical variety name of the accession or stock,location_code:location code(s) for the accession,ploidy:a number(s) indicating the ploidy (e.g. 2 for diploid or 3 for triploid),genome_structure:genome structure(s) for accession which take into account ploidy and ancestral genome info e.g. AAA or AB,variety:variety(s) can be defined as a group of individuals or plants having similar traits that can be reproduced true to type from generation to generation,donor:the accession_name(s) of the donor accession and should be used in conjunction with donor institute and donor PUI,donor institute:the institute(s) of the donor accession(s),donor PUI:the permanent unique identifier(s) of the donor accession,country of origin:the country(s) of origin,state:the state(s) of origin,institute code: the institute code(s) of origin,institute name:the institute name(s) of origin,biological status of accession code:code(s) indicating the state of accession,notes:free text for notes,accession number:accession number(s) for accession from germplasm bank,PUI:permanent unique identifier(s) of the accession,seed source:origin(s) of seed source,type of germplasm storage code:code(s) indicating the type of germplasm storage,acquisition date:date(s) of acquisition YYYYMMDD for accession,transgenic:indicates if accession is transgenic. Please indicate 1 if transgenic and empty if otherwise.,introgression_parent:if the accession you are adding has an introgression that originated from one of the parents you can specify the parent here,introgression_backcross_parent:the backcross parent for introducing an introgression into the accession being added,introgression_map_version:the map version for identifying the start and stop position of the introgression. e.g. AGPv2,introgression_chromosome:the chromosome number that the introgression is on,introgression_start_position_bp:the start position of the introgression in base pairs,introgression_end_position_bp:the end position of the introgression in base pairs,number_of_insertions:number of transgene insertions in a transgenic plant,organization:the name(s) of the organization(s) which use this accession e.g. NARO,IITA``` | "additional information" section and can be used in the accession file upload |  |
 | ```editable_vector_props``` | ``` Strain,CloningOrganism,InherentMarker,Backbone,SelectionMarker,CassetteName,VectorType,Gene,Promotors,Terminators,GenbankRecord,PlantAntibioticResistantMarker,BacterialResistantMarker``` | editable vector properties
