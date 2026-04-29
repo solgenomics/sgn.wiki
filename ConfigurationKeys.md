@@ -14,15 +14,60 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```dbname```  | ```fixture``` | the name of the database  |     |
 | ```dbuser```  | ```web_usr``` | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
 | ```dbpass```  | [REDACTED] |  the postgres database password for the dbuser |  | 
-| ```production_server``` | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
 | ```rootpath``` | the file path to the cxgn folder  | ```/home/production/cxgn/``` |   |  
 | ```basepath``` | the file path to the sgn folder  | ```/home/vagrant/cxgn/sgn``` |    |   
 | ```personalized_homepage``` |  display the personalized homepage | ```1``` |    |
-| ```show_transplanting_date``` | whether the transplanting date is shown in the trial creation/edit dialogs and trial info |  0 = hide; 1 = show |    |
-| ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
-| ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
-| ```exclude_phenotype_outliers``` | whether phenotype outliers should be excluded. DEPRECATED |  0 = include; 1 = exclude |  | 
-| ```image_analysis_services``` | the config for automated image analysis services | ```  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }``` | for tests: ```{ "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }``` |   | 
+| Basic Website Configuration |
+| ```production_server``` | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
+| ```project_name```  | SGN | String used on some pages to identify the website |   |
+| ```main_production_site_url``` | ```http://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
+| ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
+| ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
+| Logins |
+| ```user_registration_join_breeding_programs```  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
+| ```user_registration_admin_confirmation```  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
+| ```user_registration_admin_confirmation_email```  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
+| ```disable_login```  | 0 | 0 enables all logins; 1 disables all logins |  | 
+| ```default_login_janedoe``` |  0  |  default login enabled |   |
+| ```require_login``` |  0  | all pages required login if set to 1 |   |
+| File system config |
+| ```error_log``` | ```/var/log/sgn-site/error.log``` | the location of the error log |  |
+| ```access_log``` | ```/var/log/sgn-site/access.log``` | the location of the access log |  | 
+| ```rewrite_log``` | ```/var/log/sgn-site/rewrite.log``` | the rewrite log. May not be used (Check this) |  | 
+| ```blast_log``` | ```/export/prod/tmp/blast/blast.log``` | the blast log. May not be used (check this) |  | 
+| ```cache_file``` | _```/home/production/volume/cache``` | file path to cache dir |  | 
+| ```archive_path``` | ```/export/prod/sgn_archive``` | every file uploaded to the site should be path archived in this dir, with the original upload filename concatenated with the current time | |
+| ```cache_file_path``` | ```/export/prod/sgn_cache``` | where cache files can be stored |  | 
+| ```clear_tempfiles_on_restart``` | 1 | when true, server removes its tempfiles when the app is started |  |
+| ```image_analysis_log``` | ```/tmp/image_analysis.log``` | the image analysis log. |  | 
+| ```hmmsearch_location``` | ```hmmsearch``` | location of the hmmsearch tool |  | 
+| ```intron_finder_database``` | ```/export/prod/public/intron_finder_database``` | the location of the intron finder database |  |
+| ```trace_path``` | ```/export/prod/public/chromatograms``` | where the chromatograms are stored (for Sanger sequences) |  | 
+| ```image_dir``` | ```/images/image_files``` | the image subdir |  | 
+| ```image_path``` DEPRECATED | ```/export/prod/public/images``` | This is not used. The image path is constructed from 
+| ```tempfiles_subdir``` | ```/static/documents/tempfiles``` | the location of the temp dir, relative to the basepath. |  |
+| ```static_datasets_url``` | ```/data```  |  relative URL for static datasets |  |
+| ```static_datasets_path``` | ```/export/prod/public``` | absolute path for static datasets |  |
+| ```static_content_url``` | ```/static_content``` | relative URL for static site content  |   | 
+| ```static_content_path``` | ```/export/prod/public/sgn_static_content``` | absolute path for static site content |  |
+| ```homepage_files_dir``` | ```/export/prod/public/sgn_static_content/homepage``` | absoluate path for homepage content |  |
+| ```submit_dir``` (DEPRECATED) | ```/data/shared/submit-uploads``` | the submit directory of a deprecated submission system |  | 
+| ```programs_subdir``` | ```/programs``` | relative to basepath, where some home grown executables are located |  | 
+| ```documents_subdir``` | ```/documents``` | relative to basepath, where ```documents``` dir is located. |   | 
+| ```conf_subdir``` (DEPRECATED) | ```/conf``` | old location of a conf dir, replaced by ```sgn.conf``` and ```sgn_local.conf``` |  |
+| ```cosii_files``` | ```/export/cosii2``` | where to find cosii_files for markerinfo.pl |  |
+| ```support_data_subdir``` | ```/support_data``` | where support data is located. Likely deprecated. |  | 
+| ```stock_tempfiles``` | ```/static/documents/tempfiles/stock``` | stock tempfiles (for downloading phenotype and genotype raw data) |   | 
+| ```tmp_weblogo_path``` | ```/static/documents/tempfiles/``` | location of weblogo tempfiles for motifs finder tools |  |
+| ```tempfiles_base_motifs_finder``` | ```/home/production/tmp``` | the temp file dir for the base motifs finder |   | 
+| ```cluster_motifs_finder``` |  ```/home/production/cluster/bin``` |    |    |
+| ```genefamily_dir``` | ```/export/prod/private/genomes/genefamily/``` | where the genefamily info is stored |   |
+| ```genefamily_format``` | ```Orthomcl``` | or orthofinder  |   |
+| Trait and Variable Configuration |
+| ```allow_repeat_measures``` DEPRECATED | 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
+| ```fieldbook_trait_synonym``` | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
+| ```list_trait_require_id``` | 1 |  |   | 
+| Post Composing Configuration |
 | ```composable_cvs``` | which CVs can be post composed | ```trait,object,tod,toy,unit,method,experiment_treatment``` |   | 
 | ```composable_cvs_allowed_combinations``` | which combinations of CVs are allowed | ```Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method``` | 
 | ```composable_cvterm_delimiter``` | the delimiter used to separate different cvterms in composed terms | \| |  |
@@ -41,22 +86,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```onto_root_namespaces``` | the db names followed by a description in parentheses for the ontologies to be displayed in the ontology browser |  ```GO (Gene Ontology), PO (Plant Ontology), SO (Sequence Ontology), PATO (Phenotype and Trait Ontology), SP (Solanaceae Ontology), UO (Units), CASSTISS (Cass tissues)``` |  |
 | ```allow_trait_edits``` | whether variable attribute edits should be allowed | 1 = yes, 0 = no | | 
 | ```allow_treatment_edits``` | whether treatment edits should be allowed | 1 = yes, 0 = no | |
-| # Marker Metadata Trait Categories ||||
-| ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
-| ```seedlot_maintenance_event_ontology_root``` |  |  Seedlot Maintenance Events  |  | 
-| ```seedlot_maintenance_event_ontology_root```  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
-| ```seedlot_maintenance_info_cvterms``` |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
-| ```default_seedlot_material_type``` | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
-| ```project_name```  | SGN | String used on some pages to identify the website |   |
-| ```user_registration_join_breeding_programs```  | 0  |  when enabled, a new user can choose which breeding programs to join during registration |  
-| ```user_registration_admin_confirmation```  | 0  | when enabled, the new user confirmation message will be sent to the address(es) below instead of the user |  |
-| ```user_registration_admin_confirmation_email```  | fred@sanger.com |  a comma-separated list of email addresses to send new user confirmation messages to, when the above is enabled  |   |
-| ```disable_login```  | 0 | 0 enables all logins; 1 disables all logins |  | 
-| ```default_login_janedoe``` |  0  |  default login enabled |   |
-| ```require_login``` |  0  | all pages required login if set to 1 |   |
-| # Report parameters ||||
-| ```report_engine``` | phenotype_properties_check | |  |
-| # BrAPI related ||||
+| BrAPI configuration |
 | ```brapi_require_login```  | 1 | if BrAPI calls require login |  | 
 | ```brapi_observation_units_require_login``` DEPRECATED | 1 |  |  | 
 | ```brapi_observations_require_login``` DEPRECATED | 1  |  |  |
@@ -74,17 +104,34 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```brapi_OPTIONS``` DEPRECATED | any |  |  |
 | ```brapi_include_CO_xref```  | 1 |  | |
 | ```brapi_ou_order_plot_num```  | 0 |  |  |
-| ```allow_repeat_measures``` DEPRECATED | 0 |  | replaced by repetitive measure interfaces (set on level of each variable) |
-| ```fieldbook_trait_synonym``` | 1 | export trait names as synonyms (1) or the original trait name (0) |  |
-| ```list_trait_require_id``` | 1 |  |   | 
+
+
+
+| ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
+| ```python_executable```  |  location of the python executable |  ```/usr/bin/python3.5``` | used for drone data analysis  | 
+| ```python_executable_maskrcnn_env``` |  locaction of python executable for maskrcnn | ```/usr/bin/python3.5``` |  | 
+| ```exclude_phenotype_outliers``` | whether phenotype outliers should be excluded. DEPRECATED |  0 = include; 1 = exclude |  | 
+| ```image_analysis_services``` | the config for automated image analysis services | ```  { "necrosis" : { "server_endpoint" : "http://unet.mcrops.org/api/", "image_type_name" : "image_analysis_necrosis_solomon_nsumba", "description" : "Necrosis Analysis, Makerere University", "service_traits" : { "CBSDpct|CO_334:0002078" : "Cassava" }  },  "whitefly_count" : { "server_endpoint" :  "http://18.216.149.204/home/api2/", "image_type_name" : "image_analysis_white_fly_count_solomon_nsumba", "description": "Whitefly count, Makarere University"  }, "count_contours" : { "image_type_name" :  "image_analysis_contours", "trait_name" : "count_contours", "script" : "GetContours.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Count Contours"  }, "largest_contour_percent" : { "image_type_name" : "image_analysis_largest_contour", "trait_name" : "percent_largest_contour", "script" : "GetLargestContour.py", "input_image" : "image_path", "outfile_image" : "outfile_path", "results_outfile" : "results_outfile_path", "description" : "Largest Contour Percent" }, "count_sift" : { "image_type_name" : "image_analysis_sift", "trait_name" : "count_sift", "script" : "ImageProcess/CalculatePhenotypeSift.py", "input_image" : "image_paths", "outfile_image" : "outfile_paths", "results_outfile" : "results_outfile_path", "description" : "SIFT analysis" } }``` | for tests: ```{ "plantcv_citrus_app": { "server_endpoint": "http://fake-image-analysis-service/", "image_type_name": "image_analysis_contours", "description": "Citrus Image Analysis (Mocked)", "service_traits": { "Fruit Diameter|INV:0000118": "INV" } } }``` |   | 
+
+| ```show_transplanting_date``` | whether the transplanting date is shown in the trial creation/edit dialogs and trial info |  0 = hide; 1 = show |    |
+| Marker Metadata Trait Categories |
+| ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
+| ```seedlot_maintenance_event_ontology_root``` |  |  Seedlot Maintenance Events  |  | 
+| ```seedlot_maintenance_event_ontology_root```  |  SEEDLOT_MAINTENANCE:0000000  |  The DB:Accession of the root term of the ontology used to define the Seedlot Maintenance categories, events, and values  |  |
+| ```seedlot_maintenance_info_cvterms``` |  78211,78168 | The cvterm_id(s) of event(s) displayed as seedlot information on the record page 
+| ```default_seedlot_material_type``` | seed, root, clone, plant, tissue culture or gametophyte | seedlot material type options| |
+| # Report parameters ||||
+| ```report_engine``` | phenotype_properties_check | |  |
+
+
+
 | ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
-| ```cache_file``` | _```/home/production/volume/cache``` | file path to cache dir |  | 
+
 | ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
 | ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
 | ```preferred_species``` | Manihot esculenta | the species that should be preselected in a list of species | |
 | ```www_user``` | ```www-data```  | who is the web server user for chowning and emailing.  need to set | set to __USERNAME__ for current user 
 | ```www_group```  | ```www-data``` | the group of the webserver process | set to  __GROUPNAME__ for group of executing user | 
-| ```clear_tempfiles_on_restart``` | 1 | when true, server removes its tempfiles when the app is started
 | ```show_grafting_interface``` | 0 | show the grafting interface |  | 
 | ```graft_separator_string``` |  "_on_" | the string to connect the rootstock from the scion names, forming the name of the graft |   |
 | ```solqtl``` | ```/export/prod/tmp/solqtl/__USERNAME__``` |   |   |
@@ -94,11 +141,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```noaa_ncdc_access_token``` | [REDACTED] | NOAA National Climatic Data Center Access token | | 
 | ```captcha_private_key``` | [REDACTED] |  The captcha private key |  | 
 | ```captcha_public_key``` | [REDACTED] |  The captcha public key |   | 
-| ```static_datasets_url``` | ```/data```  |  relative URL for static datasets |  |
-| ```static_datasets_path``` | ```/export/prod/public``` | absolute path for static datasets |  |
-| ```static_content_url``` | ```/static_content``` | relative URL for static site content  |   | 
-| ```static_content_path``` | ```/export/prod/public/sgn_static_content``` | absolute path for static site content |  |
-| ```homepage_files_dir``` | ```/export/prod/public/sgn_static_content/homepage``` | absoluate path for homepage content |  |
+
 | ```admin_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |  |  
 | ```feedback_email``` DEPRECATED | ```sgn-feedback@solgenomics.net``` | Deprecated. Users are expected to use the Google Issues linked contact form |   |
 | ```bugs_email``` | ```sgn-bugs@solgenomics.net``` | where error messages are being sent to |  | 
@@ -114,35 +157,9 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```smtp_login``` |   | the username associated with the mail server account |  | 
 | ```smtp_pass``` |    | the password associated with the mail server account |   |
 | ```smtp_from``` |     | the from field to be used with messages |  | 
-| ```main_production_site_url``` | ```http://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
-| ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
 | ```tempfiles_base``` |  defaults to /tmp/<user>/SGN-site |  |  | 
 | ```web_cluster_queue``` | ```batch``` | where to run cluster jobs - nothing means "batch" queue |  |
-| ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
-| ```cosii_files``` | ```/export/cosii2``` | where to find cosii_files for markerinfo.pl |  |
-| ```error_log``` | ```/var/log/sgn-site/error.log``` | the location of the error log |  |
-| ```access_log``` | ```/var/log/sgn-site/access.log``` | the location of the access log |  | 
-| ```rewrite_log``` | ```/var/log/sgn-site/rewrite.log``` | the rewrite log. May not be used (Check this) |  | 
-| ```blast_log``` | ```/export/prod/tmp/blast/blast.log``` | the blast log. May not be used (check this) |  | 
-| ```image_analysis_log``` | ```/tmp/image_analysis.log``` | the image analysis log. |  | 
-| ```hmmsearch_location``` | ```hmmsearch``` | location of the hmmsearch tool |  | 
-| ```intron_finder_database``` | ```/export/prod/public/intron_finder_database``` | the location of the intron finder database |  |
-| ```trace_path``` | ```/export/prod/public/chromatograms``` | where the chromatograms are stored (for Sanger sequences) |  | 
-| ```image_dir``` | ```/images/image_files``` | the image subdir |  | 
-| ```image_path``` DEPRECATED | ```/export/prod/public/images``` | This is not used. The image path is constructed from 
-| ```tempfiles_subdir``` | ```/static/documents/tempfiles``` | the location of the temp dir, relative to the basepath. |  |
-| ```submit_dir``` (DEPRECATED) | ```/data/shared/submit-uploads``` | the submit directory of a deprecated submission system |  | 
-| ```programs_subdir``` | ```/programs``` | relative to basepath, where some home grown executables are located |  | 
-| ```documents_subdir``` | ```/documents``` | relative to basepath, where ```documents``` dir is located. |   | 
-| ```conf_subdir``` (DEPRECATED) | ```/conf``` | old location of a conf dir, replaced by ```sgn.conf``` and ```sgn_local.conf``` |  |
-| ```support_data_subdir``` | ```/support_data``` | where support data is located. Likely deprecated. |  | 
-| ```stock_tempfiles``` | ```/static/documents/tempfiles/stock``` | stock tempfiles (for downloading phenotype and genotype raw data) |   | 
-| ```tmp_weblogo_path``` | ```/static/documents/tempfiles/``` | location of weblogo tempfiles for motifs finder tools |  |
-| ```tempfiles_base_motifs_finder``` | ```/home/production/tmp``` | the temp file dir for the base motifs finder |   | 
-| ```cluster_motifs_finder``` |  ```/home/production/cluster/bin``` |    |    |
-| ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
-| ```genefamily_dir``` | ```/export/prod/private/genomes/genefamily/``` | where the genefamily info is stored |   |
-| ```genefamily_format``` | ```Orthomcl``` | or orthofinder  |   |
+
 | ```editable_stock_props``` | ```variety,released_variety_name,donor,donor institute,donor PUI,country of origin,state,institute code,institute name,biological status of accession code,notes,accession number,PUI,seed source,type of germplasm storage code,acquisition,date,organization,location_code,ploidy_level,genome_structure,ncbi_taxonomy_id,transgenic,introgression_parent,introgression_backcross_parent,introgression_map_version,introgression_chromosome,introgression_start_position_bp,introgression_end_position_bp,number_of_insertions,GenbankRecord``` | stock properties that should be displayed and allowed to be edited in the "additional information" section and can be used in the accession file upload |  |
 | ```editable_stock_props_definitions``` | ```released_variety_name:offical variety name of the accession or stock,location_code:location code(s) for the accession,ploidy:a number(s) indicating the ploidy (e.g. 2 for diploid or 3 for triploid),genome_structure:genome structure(s) for accession which take into account ploidy and ancestral genome info e.g. AAA or AB,variety:variety(s) can be defined as a group of individuals or plants having similar traits that can be reproduced true to type from generation to generation,donor:the accession_name(s) of the donor accession and should be used in conjunction with donor institute and donor PUI,donor institute:the institute(s) of the donor accession(s),donor PUI:the permanent unique identifier(s) of the donor accession,country of origin:the country(s) of origin,state:the state(s) of origin,institute code: the institute code(s) of origin,institute name:the institute name(s) of origin,biological status of accession code:code(s) indicating the state of accession,notes:free text for notes,accession number:accession number(s) for accession from germplasm bank,PUI:permanent unique identifier(s) of the accession,seed source:origin(s) of seed source,type of germplasm storage code:code(s) indicating the type of germplasm storage,acquisition date:date(s) of acquisition YYYYMMDD for accession,transgenic:indicates if accession is transgenic. Please indicate 1 if transgenic and empty if otherwise.,introgression_parent:if the accession you are adding has an introgression that originated from one of the parents you can specify the parent here,introgression_backcross_parent:the backcross parent for introducing an introgression into the accession being added,introgression_map_version:the map version for identifying the start and stop position of the introgression. e.g. AGPv2,introgression_chromosome:the chromosome number that the introgression is on,introgression_start_position_bp:the start position of the introgression in base pairs,introgression_end_position_bp:the end position of the introgression in base pairs,number_of_insertions:number of transgene insertions in a transgenic plant,organization:the name(s) of the organization(s) which use this accession e.g. NARO,IITA``` | "additional information" section and can be used in the accession file upload |  |
 | ```editable_vector_props``` | ``` Strain,CloningOrganism,InherentMarker,Backbone,SelectionMarker,CassetteName,VectorType,Gene,Promotors,Terminators,GenbankRecord,PlantAntibioticResistantMarker,BacterialResistantMarker``` | editable vector properties
@@ -188,8 +205,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```ftpsite_root``` | ```/export/prod/public``` | path to production_ftp site |  | 
 | ```ftpsite_url``` | ```ftp://ftp.solgenomics.net``` | url of the ftp site |  | 
 | ```pucebaboon_file``` (DEPRECATED) | ```/export/prod/public/digitemp.out``` | the path to the output of the temp sensor |  | 
-| ```archive_path``` | ```/export/prod/sgn_archive``` | every file uploaded to the site should be path archived in this dir, with the original upload filename concatenated with the current time | |
-| ```cache_file_path``` | ```/export/prod/sgn_cache``` | where cache files can be stored |  | 
+
 | ```identifier_prefix``` | ```SGN``` | a prefix that is appended to certain identifiers |  |
 | ```default_genotyping_protocol``` | ```undefined``` | the name of the default genotyping protocol to use |  |
 | ```genotyping_server_host``` (DEPRECATED) | NULL |  |   |
