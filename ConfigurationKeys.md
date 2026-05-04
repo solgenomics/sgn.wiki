@@ -107,7 +107,7 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```brapi_include_CO_xref```  | 1 |  | |
 | ```brapi_ou_order_plot_num```  | 0 |  |  |
 | Encryption Key Configuration |
-| ```cookie_encryption_key``` | ```bo9yie2JeeVee6ouAhch9aomeesieJ3iShae8aa8``` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
+| `cookie_encryption_key` | `[REDACTED]` | currently our cookies encrypt stuff, so this is just a random string to use to do that | may be deprecated | 
 | Analysis and Cluster Configuration |
 | ```backend``` |  Slurm | Cluster backend | the only valid option is slurm right now | 
 | ```job_finish_log```  | ```/home/production/volume/logs/job_finish.log``` |  |   |
