@@ -4,9 +4,6 @@
 
 All configuration keys are available in ```sgn.conf``` with their defaults. Do not change any values in that file, as it is git controlled. Instead, change the value in ```sgn_local.conf```, or add the key there with the new value. Values in ```sgn_local.conf``` supersede values specified in ```sgn.conf```. ```sgn_local.conf``` is not controlled in the default git repo.
 
-#is this a production server?
-
-
 |key name | typical value | explanation | comments |
 |----------|------------|----------------|---------------|
 | Database connection ||     ||
@@ -14,12 +11,12 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```dbname```  | ```fixture``` | the name of the database  |     |
 | ```dbuser```  | ```web_usr``` | the name of the postgres database user | usually either ```web_usr``` or ```postgres``` |  |
 | ```dbpass```  | [REDACTED] |  the postgres database password for the dbuser |  | 
-| ```rootpath``` | the file path to the cxgn folder  | ```/home/production/cxgn/``` |   |  
-| ```basepath``` | the file path to the sgn folder  | ```/home/vagrant/cxgn/sgn``` |    |   
-| ```personalized_homepage``` |  display the personalized homepage | ```1``` |    |
+| `rootpath` | `/home/production/cxgn/`| the file path to the cxgn folder   |   |  
+| `basepath` | `/home/vagrant/cxgn/sgn`| the file path to the sgn folder   |    |   
+| `personalized_homepage` | `1` |  display the personalized homepage |    |
 | Basic Website Configuration |
-| ```production_server``` | is this a production server? |  0 (not a production server), 1 (production server) | production servers do not send out emails for example |
-| ```project_name```  | SGN | String used on some pages to identify the website |   |
+| `production_server` |   0 (not a production server), 1 (production server) | is this a production server? | production servers do not send out emails for example |
+| ```project_name```  | `SGN` | String used on some pages to identify the website |   |
 | ```main_production_site_url``` | ```https://solgenomics.net``` | the URL of the canonical, main production site. Used to construct certain links, such as in the password resetting process |  | 
 | ```is_mirror``` | ```0``` | is this a mirror of SGN, or the real thing? | | 
 | ```system_message_file``` | ```__HOME__/system_message.txt``` | file that contains a system message displayed as a system message in the page header |  | 
