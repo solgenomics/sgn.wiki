@@ -237,29 +237,9 @@ na_extraction_method_options RNeasy Mini Kit, RNeasy Plus Mini Kit, RNeasy Plant
 | ```version``` (DEPRECATED) | ```sgn-311.0-236``` | the version string of the software  |  |
 | ```version_updated``` | ```2021-12-23T19:04:41Z``` | the last update date``` |  | 
 | OIDC Client Configuration | `<oidc_client>`<br />#Create OAuth client ID in the cloud console: https://console.cloud.google.com/apis/credentials<br />#Authorized JavaScript origins: https://<BREEDBASE DOMAIN><br /># Authorized redirect URIs: https://<BREEDBASE DOMAIN>/authenticate/oidc/google/callback\n<google><br />`client_id <YOUR CLIENT_ID HERE>.apps.googleusercontent.com` ([REQUIRED] Client ID in google (XXX.apps.googleusercontent.com)<br />client_secret <YOUR CLIENT_SECRET HERE>  [REQUIRED] Client Secret in google<br />`well_known_url https://accounts.google.com/.well-known/openid-configuration` # [REQUIRED] Well Known Configuration<br />auto_provision    0  email does not exist in database, don't create new user<br /></google><br />
-|  |  |
-#
-#     <keycloak>
-#         client_id              <KEYCLOAK CLIENT ID>                                                            # [REQUIRED] Client ID in keycloak
-#         client_secret          <KEYCLOAK CLIENT SECRET>                                                        # [REQUIRED] Client ID in keycloak
-#         well_known_url         https://<KEYCLOAK DOMAIN>/auth/realms/<REALM>/.well-known/openid-configuration  # [REQUIRED] Well Known Configuration
-#         code_challenge_method  S256                                                                            # [OPTIONAL] PKCE code challenge method
-#         auto_provision         1                                                                               # [OPTIONAL] If email does not exist in database, do create new user
-#     </keycloak>
-# </oidc_client>
-root@b8da7160b875:~/cxgn/sgn# 
-
-# this needs to be here rather than in the CGI controller itself to
-# work around a bug in all but the most recent
-# Catalyst::Controller::CGIBin
-<Controller::CGI>
-    cgi_dir   __path_to(cgi-bin)__
-</Controller::CGI>
-
-<Controller::Genomes::Tomato>
-   bac_publish_subdir tomato_genome/bacs
-</Controller::Genomes::Tomato>
-
+| Keycloak config | |  |  |
+| `client_id`  |  `<KEYCLOAK CLIENT ID>`  # [REQUIRED] Client ID in keycloak<br />client_secret <KEYCLOAK CLIENT SECRET>                                                # [REQUIRED] Client ID in keycloak<br />`well_known_url`  `https://<KEYCLOAK DOMAIN>/auth/realms/<REALM>/.well-known/openid-configuration`  # [REQUIRED] Well Known Configuration<br />`code_challenge_method`  `S256` # [OPTIONAL] PKCE code challenge method<br />`auto_provision` `1` # [OPTIONAL] If email does not exist in database, do create new user<br /></keycloak><br /></oidc_client><br /> |   |   | 
+| `Catalyst::Controller::CGIBin` | `<Controller::CGI>`<br />`cgi_dir` `__path_to(cgi-bin)__`<br /></Controller::CGI><br /> | cgi-bin config |   |
 <Plugin::SmartURI>
                disposition host-header   # application-wide
                uri_class   URI::SmartURI # by default
