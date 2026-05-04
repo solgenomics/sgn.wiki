@@ -73,33 +73,33 @@ All configuration keys are available in ```sgn.conf``` with their defaults. Do n
 | ```marker_metadata_trait_ontology_root``` |  | Set the DB:Accession of the root term of the ontology used to define trait categories for marker metadata |  | 
 | ```plant_sex_variable_name``` |  "Plant sex estimation 0-4" | for crossing prediction tool - should the sex of the plants be taken into account? (for diecieous plants such as Yam) |  | 
 | Post Composing Configuration |
-| ```composable_cvs``` | which CVs can be post composed | ```trait,object,tod,toy,unit,method,experiment_treatment``` |   | 
-| ```composable_cvs_allowed_combinations``` | which combinations of CVs are allowed | ```Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method``` | 
-| ```composable_cvterm_delimiter``` | the delimiter used to separate different cvterms in composed terms | \| |  |
-| ```composable_cvterm_format```    | the composable cvterm format, either concise or |   concise | | 
-| ```composable_variables``` | display only variable terms in the post composing tool  |  1  | 
-| ```composable_tod_root_cvterm``` | the root term for the time of day ontology | "time of day\|TIME:0000001" |   |
-| ```composable_toy_root_cvterm```  | the root term for the time of year ontology | "time of year\|TIME:0000005" |  |
-| ```composable_gen_root_cvterm``` | the generation ontology root term | "generation|TIME:0000072" |  |
-| ```composable_evt_root_cvterm``` | the event root term |  "event|TIME:0000477" |
-| ```composable_validation_check_name``` |  | 0 |  |
-| ```allow_observation_variable_submission_interface``` | whether the observation variable submission interface should be displayed | ```0``` |  |
-| ```trait_ontology_db_name``` | the db name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```SP``` | | 
-| ```trait_ontology_cv_name``` | the cv name of the trait ontology DEPRECATED (should be specified in cvprop table) | ```solanaceae_trait``` |
-| ```trait_ontology_cvterm_name``` |  the name of the root term of the trait ontology | ```Solanaceae trait ontology```
+| `composable_cvs`  | `trait,object,tod,toy,unit,method,experiment_treatment` | which CVs can be post composed |   | 
+| `composable_cvs_allowed_combinations`  | `Agronomic|trait+toy,Metabolic\|trait+object+tod+toy+unit+method` | which combinations of CVs are allowed | 
+| `composable_cvterm_delimiter` | \| | | the delimiter used to separate different cvterms in composed terms  |
+| `composable_cvterm_format`    |   `concise`  | the composable cvterm format, either concise or |   |
+| `composable_variables`   |  `1`  | display only variable terms in the post composing tool |  |
+| `composable_tod_root_cvterm` | `"time of day\|TIME:0000001"` | the root term for the time of day ontology  |  |
+| `composable_toy_root_cvterm`   | `"time of year\|TIME:0000005"` | the root term for the time of year ontology |  |
+| `composable_gen_root_cvterm`  | `"generation|TIME:0000072"` | the generation ont rooology root term |  |
+| `composable_evt_root_cvterm` |  `"event|TIME:0000477"` |the event root term |  |
+| `composable_validation_check_name` | `0` |  |  |
+| `allow_observation_variable_submission_interface` |  `0` | whether the observation variable submission interface should be displayed | |
+| `trait_ontology_db_name` |  `SP` | the db name of the trait ontology DEPRECATED (should be specified in cvprop table) || 
+| `trait_ontology_cv_name` | `solanaceae_trait` | the cv name of the trait ontology DEPRECATED (should be specified in cvprop table) | |
+| `trait_ontology_cvterm_name` |  `Solanaceae trait ontology` | the name of the root term of the trait ontology |  |
 | #For displaying ontologies in Ontology Browser ||||
 | BrAPI configuration |
-| ```brapi_require_login```  | 1 | if BrAPI calls require login |  | 
-| ```brapi_observation_units_require_login``` DEPRECATED | 1 |  |  | 
-| ```brapi_observations_require_login``` DEPRECATED | 1  |  |  |
-| ```brapi_post_variables``` DEPRECATED | 0 |  |  |
-| ```brapi_put_variables``` DEPRECATED | 0 |  |   |
-| ```brapi_images_require_login``` DEPRECATED | 1 |  |  |
-| ```brapi_variables_require_login``` | DEPRECATED | 1 |  | 
-| ```brapi_lists_require_login``` | 1 |  |  |
-| ```brapi_default_user``` | admin |  |  |
-| ```brapi_default_user_role``` DEPRECATED | curator |  | should use role of actual default user |
-| ```brapi_treatments_no_management_factor``` DEPRECATED  | 1 |  | temporary feature flag until breedbase is storing treatments properly through brapi |
+| `brapi_require_login` | `1` | if BrAPI calls require login |  | 
+| `brapi_observation_units_require_login` (DEPRECATED) | `1` |  |  | 
+| `brapi_observations_require_login` (DEPRECATED) | `1`  |  |  |
+| `brapi_post_variables` (DEPRECATED) | `0` |  |  |
+| `brapi_put_variables` DEPRECATED | `0` |  |   |
+| `brapi_images_require_login` (DEPRECATED) | `1` |  |  |
+| `brapi_variables_require_login`  (DEPRECATED) | `1` |  |   | 
+| `brapi_lists_require_login` | `1` |  |  |
+| `brapi_default_user` | `admin` |  |  |
+| `brapi_default_user_role` (DEPRECATED) | `curator` |  | should use role of actual default user |
+| `brapi_treatments_no_management_factor` (DEPRECATED  | 1 |  | temporary feature flag until breedbase is storing treatments properly through brapi |
 | ```brapi_GET```  DEPRECATED | any |  |  | 
 | ```brapi_POST```  DEPRECATED |  submitter,curator | | |
 | ```brapi_PUT``` DEPRECATED | submitter,curator |  |  | 
