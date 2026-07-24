@@ -89,8 +89,33 @@ name the key according to the repo that you are connecting to, for example, id_r
        IdentitiesOnly yes
 ```
 
-3) Add the ssh-key command to the .bashrc:
+3) Add the ssh agent configuration and ssh-key command to the .bashrc:
 ```
+SSH_ENV="$HOME/.ssh/agent-environment"
+
+function start_agent {
+    echo "Initialising new SSH agent..."
+    /usr/bin/ssh-agent | sed 's/^echo/#echo/' > "${SSH_ENV}"
+    echo succeeded
+    chmod 600 "${SSH_ENV}"
+    . "${SSH_ENV}" > /dev/null
+    /usr/bin/ssh-add;
+}
+
+# Source SSH settings, if applicable
+
+if [ -f "${SSH_ENV}" ]; then
+    . "${SSH_ENV}" > /dev/null
+    #ps ${SSH_AGENT_PID} doesn't work under cywgin
+    ps -ef | grep ${SSH_AGENT_PID} | grep ssh-agent$ > /dev/null || {
+        start_agent;
+    }
+else
+    start_agent;
+fi
+
+# Then list all the keys that you would like to use on the server
+
    ssh-add /home/production/.ssh/id_rsa_sgn
 ```
 
