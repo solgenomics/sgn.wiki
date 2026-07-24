@@ -18,6 +18,12 @@
 - [Datasets](Datasets)
 - [Database Schema](https://breedbase.org/schemaspy)
 
+## Optional Integrations
+
+- OAuth integration
+- FigShare integration
+- Captcha integration
+
 ## [Ontologies](Ontologies)
 
 ## [Searches](Searches)
