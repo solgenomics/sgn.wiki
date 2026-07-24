@@ -3,6 +3,13 @@
 The Docker setup for development is described on the Breedbase Docker Github page, https://github.com/solgenomics/breedbase_dockerfile/.
 To run the docker, you can use the config files in the GitHub repot at https://github.com/solgenomics/breedbase_site/ .
 
+## Downloading the docker
+
+[ coming soon ]
+
+## Installing an nginx proxy server
+
+[ coming soon ]
 
 ## Setting up multiple docker systems on one host
 
