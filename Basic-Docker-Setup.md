@@ -5,7 +5,24 @@ To run the docker, you can use the config files in the GitHub repot at https://g
 
 ## Downloading the docker
 
-[ coming soon ]
+For development work, the GitHub repo at https://github.com/solgenomics/breedbase_dockerfile should be cloned. 
+Running the docker should download the image and start it.
+```
+git clone --recursive https://github.com/solgenomics/breedbase_dockerfile
+cd breedbase_dockerfile
+docker compose up -d
+```
+
+For production work, the GitHub repo at https://github.com/solgenomics/breedbase_site should be cloned. Starting the docker should download it and run it:
+```
+git clone https://github.com/solgenomics/breedbase_site
+cd breedbase_site
+# ... edit sgn_local.conf and docker-compose.yml for your preferences...
+# then:
+docker compose up -d
+```
+
+
 
 ## Installing an nginx proxy server
 
