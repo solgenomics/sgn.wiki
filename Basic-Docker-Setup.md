@@ -29,7 +29,7 @@ docker compose up -d
 
 ## Installing an nginx proxy server and Let's encrypt
 
-On the host, the Breedbase instance can be proxied by a webserver such as ``nginx``. The basic configuration is available in the GitHub repos in the file ``breedbase_nginx.conf`` . This file should be copied to ``/etc/nginx/sites-available/`` and a soft link created to it in ``/etc/nginx/sites-enabled/`` .
+On the host, it is a good practice to proxy the Breedbase app using a webserver such as ``nginx``. The basic configuration is available in the GitHub repos in the file ``breedbase_nginx.conf`` . This file should be copied to ``/etc/nginx/sites-available/`` and a soft link created to it in ``/etc/nginx/sites-enabled/`` .
 
 Edit the file to customize. You can install a site password using the following directives in the file:
 ```
