@@ -33,14 +33,14 @@ On the host, the Breedbase instance can be proxied by a webserver such as ``ngin
 
 Edit the file to customize. You can install a site password using the following directives in the file:
 ```
-        auth_basic "Restricted - Authorized Users Only";
-            auth_basic_user_file /etc/nginx/.htpasswd;
+auth_basic "Restricted - Authorized Users Only";
+auth_basic_user_file /etc/nginx/.htpasswd;
 ```
 
-You need to add the password using the ``htpasswd`` utility, which is in the ``apache2-util`` Debian package. 
+You need to add the password using the ``htpasswd`` utility, which is in the ``apache2-utils`` Debian package. 
 ```
-# install the apache2-util package
-apt install apache2-util
+# install the apache2-utils package
+apt install apache2-utils
 
 # add a password to the /etc/nginx/.htpasswd file
 htpasswd -c -b /etc/nginx/.htpasswd siteuser sitepass
