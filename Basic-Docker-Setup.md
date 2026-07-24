@@ -64,7 +64,9 @@ Then, configure your server for https:
 ```
 sudo certbot --nginx -d yourdomain
 ```
-This will modify your nginx configuration files with support for https. 
+Answer a few questions on the command line; the nginx config will be reloaded automatically, as this will modify your nginx configuration. Check the web interface for the presence of the lock in the URL bar, indicating secure http.
+
+ 
 ## Setting up multiple docker systems on one host
 
 When multiple dockers are installed on one system, usually access to more than one GitHub repo using keys needs to be provided.
