@@ -6,10 +6,12 @@ To run the docker, you can use the config files in the GitHub repot at https://g
 ## Downloading the docker
 
 For development work, the GitHub repo at https://github.com/solgenomics/breedbase_dockerfile should be cloned. 
-Running the docker should download the image and start it.
+Running the docker should download the image and start it. The `/home/production/cxgn` dir in the docker will be mounted from the `cxgn` subrepository directory in the checkout. You can edit files on the host and the server should restart to reflect the changes. By default, the server web interface appears at `localhost:8080`. You can change this in the `docker-compose.yml` file. 
 ```
 git clone --recursive https://github.com/solgenomics/breedbase_dockerfile
 cd breedbase_dockerfile
+# edit your preferences in `sgn_local.conf` and `docker-compose.override.yml` .
+# ...then:
 docker compose up -d
 ```
 
