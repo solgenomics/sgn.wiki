@@ -27,7 +27,25 @@ docker compose up -d
 
 
 
-## Installing an nginx proxy server
+## Installing an nginx proxy server and Let's encrypt
+
+On the host, the Breedbase instance can be proxied by a webserver such as ``nginx``. The basic configuration is available in the GitHub repos in the file ``breedbase_nginx.conf`` . This file should be copied to ``/etc/nginx/sites-available/`` and a soft link created to it in ``/etc/nginx/sites-enabled/`` .
+
+Edit the file to customize. You can install a site password using the following directives in the file:
+```
+        auth_basic "Restricted - Authorized Users Only";
+            auth_basic_user_file /etc/nginx/.htpasswd;
+```
+
+You need to add the password using the ``htpasswd`` utility, which is in the ``apache2-util`` Debian package. 
+```
+# install the apache2-util package
+apt install apache2-util
+
+# add a password to the /etc/nginx/.htpasswd file
+htpasswd -c -b /etc/nginx/.htpasswd siteuser sitepass
+```
+
 
 [ coming soon ]
 
