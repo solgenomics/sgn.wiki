@@ -45,10 +45,19 @@ apt install apache2-utils
 # add a password to the /etc/nginx/.htpasswd file
 htpasswd -c -b /etc/nginx/.htpasswd siteuser sitepass
 ```
+### Let's encrypt
 
+Optionally, but highly recommended, is the installation of Let's encrypt secure https, if your installation is accessible through a world-routable ip address.
 
-[ coming soon ]
-
+Install Let's encrypt apt packages:
+```
+sudo apt install certbot python3-certbot-nginx -y
+```
+Then, configure your server for https:
+```
+sudo certbot --nginx -d yourdomain
+```
+This will modify your nginx configuration files with support for https. 
 ## Setting up multiple docker systems on one host
 
 When multiple dockers are installed on one system, usually access to more than one GitHub repo using keys needs to be provided.
