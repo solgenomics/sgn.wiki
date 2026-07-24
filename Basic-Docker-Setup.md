@@ -45,6 +45,8 @@ apt install apache2-utils
 # add a password to the /etc/nginx/.htpasswd file
 htpasswd -c -b /etc/nginx/.htpasswd siteuser sitepass
 ```
+If a site password is not desired, comment out the auth-related lines in the configuration using a comment character (#) at the beginning of each line.
+
 ### Let's encrypt
 
 Optionally, but highly recommended, is the installation of Let's encrypt secure https, if your installation is accessible through a world-routable ip address.
